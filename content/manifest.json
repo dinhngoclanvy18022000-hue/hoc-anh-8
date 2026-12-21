@@ -1,0 +1,99 @@
+{
+  "content_version": "2026.12.21",
+  "book": "Tiếng Anh 8 Global Success",
+  "units": [
+    {
+      "unit": 1,
+      "title": "Leisure time",
+      "title_vi": "Thời gian rảnh rỗi",
+      "semester": 1,
+      "folder": null
+    },
+    {
+      "unit": 2,
+      "title": "Life in the countryside",
+      "title_vi": "Cuộc sống ở nông thôn",
+      "semester": 1,
+      "folder": null
+    },
+    {
+      "unit": 3,
+      "title": "Teenagers",
+      "title_vi": "Tuổi thiếu niên",
+      "semester": 1,
+      "folder": null
+    },
+    {
+      "unit": 4,
+      "title": "Ethnic groups of Viet Nam",
+      "title_vi": "Các dân tộc Việt Nam",
+      "semester": 1,
+      "folder": null
+    },
+    {
+      "unit": 5,
+      "title": "Our customs and traditions",
+      "title_vi": "Phong tục và truyền thống",
+      "semester": 1,
+      "folder": null
+    },
+    {
+      "unit": 6,
+      "title": "Lifestyles",
+      "title_vi": "Lối sống",
+      "semester": 1,
+      "folder": "u06"
+    },
+    {
+      "unit": 7,
+      "title": "Environmental protection",
+      "title_vi": "Bảo vệ môi trường",
+      "semester": 2,
+      "folder": null
+    },
+    {
+      "unit": 8,
+      "title": "Shopping",
+      "title_vi": "Mua sắm",
+      "semester": 2,
+      "folder": null
+    },
+    {
+      "unit": 9,
+      "title": "Natural disasters",
+      "title_vi": "Thiên tai",
+      "semester": 2,
+      "folder": null
+    },
+    {
+      "unit": 10,
+      "title": "Communication in the future",
+      "title_vi": "Giao tiếp trong tương lai",
+      "semester": 2,
+      "folder": null
+    },
+    {
+      "unit": 11,
+      "title": "Science and technology",
+      "title_vi": "Khoa học và công nghệ",
+      "semester": 2,
+      "folder": null
+    },
+    {
+      "unit": 12,
+      "title": "Life on other planets",
+      "title_vi": "Sự sống trên các hành tinh khác",
+      "semester": 2,
+      "folder": null
+    }
+  ],
+  "exams": [
+    {
+      "id": "HK1-D1",
+      "file": "exams/hk1-de-1.json",
+      "title_vi": "Đề ôn cuối học kỳ 1 – số 1",
+      "semester": 1
+    }
+  ],
+  "diagnostic": "exams/chan-doan.json"
+}

@@ -1,0 +1,1855 @@
+{
+ "id": "HK1-D1",
+ "title_vi": "Đề ôn cuối học kỳ 1 – số 1",
+ "intro_vi": "45 câu theo cấu trúc đề trên lớp, phạm vi Unit 1–6. Làm cả đề trong 45 phút, hoặc chia 2 lần: phần 1 (câu 1–25) và phần 2 (câu 26–45).",
+ "minutes": 45,
+ "semester": 1,
+ "halves": [
+  [
+   0,
+   1,
+   2
+  ],
+  [
+   3,
+   4,
+   5,
+   6
+  ]
+ ],
+ "sections": [
+  {
+   "id": "L",
+   "title": "I. Listening (câu 1–5)",
+   "intro_vi": "Nghe đoạn hội thoại giữa Minh và Laura. Câu 1–3 chọn True/False; câu 4–5 điền không quá 1 từ hoặc số.",
+   "passage_id": "HK1D1-L1",
+   "question_ids": [
+    "HK1-Q0001",
+    "HK1-Q0002",
+    "HK1-Q0003",
+    "HK1-Q0004",
+    "HK1-Q0005"
+   ]
+  },
+  {
+   "id": "P",
+   "title": "II. Pronunciation (câu 6–9)",
+   "intro_vi": "Câu 6–7: chọn từ có phần gạch chân phát âm khác. Câu 8–9: chọn từ có trọng âm khác.",
+   "question_ids": [
+    "HK1-Q0006",
+    "HK1-Q0007",
+    "HK1-Q0008",
+    "HK1-Q0009"
+   ]
+  },
+  {
+   "id": "V",
+   "title": "III. Vocabulary and grammar (câu 10–25)",
+   "intro_vi": "Chọn đáp án đúng.",
+   "question_ids": [
+    "HK1-Q0010",
+    "HK1-Q0011",
+    "HK1-Q0012",
+    "HK1-Q0013",
+    "HK1-Q0014",
+    "HK1-Q0015",
+    "HK1-Q0016",
+    "HK1-Q0017",
+    "HK1-Q0018",
+    "HK1-Q0019",
+    "HK1-Q0020",
+    "HK1-Q0021",
+    "HK1-Q0022",
+    "HK1-Q0023",
+    "HK1-Q0024",
+    "HK1-Q0025"
+   ]
+  },
+  {
+   "id": "E",
+   "title": "IV. Error identification (câu 26–30)",
+   "intro_vi": "Chọn phần gạch chân cần sửa.",
+   "question_ids": [
+    "HK1-Q0026",
+    "HK1-Q0027",
+    "HK1-Q0028",
+    "HK1-Q0029",
+    "HK1-Q0030"
+   ]
+  },
+  {
+   "id": "C",
+   "title": "V. Reading: cloze (câu 31–35)",
+   "intro_vi": "Đọc đoạn văn, chọn từ đúng cho mỗi chỗ trống.",
+   "passage_id": "HK1D1-R1",
+   "question_ids": [
+    "HK1-Q0031",
+    "HK1-Q0032",
+    "HK1-Q0033",
+    "HK1-Q0034",
+    "HK1-Q0035"
+   ]
+  },
+  {
+   "id": "R",
+   "title": "VI. Reading comprehension (câu 36–40)",
+   "intro_vi": "Đọc thư của Linh rồi trả lời.",
+   "passage_id": "HK1D1-R2",
+   "question_ids": [
+    "HK1-Q0036",
+    "HK1-Q0037",
+    "HK1-Q0038",
+    "HK1-Q0039",
+    "HK1-Q0040"
+   ]
+  },
+  {
+   "id": "W",
+   "title": "VII. Writing (câu 41–45)",
+   "intro_vi": "Viết lại câu sao cho nghĩa không đổi, dùng từ gợi ý.",
+   "question_ids": [
+    "HK1-Q0041",
+    "HK1-Q0042",
+    "HK1-Q0043",
+    "HK1-Q0044",
+    "HK1-Q0045"
+   ]
+  }
+ ],
+ "passages": [
+  {
+   "id": "HK1D1-L1",
+   "unit": 0,
+   "kind": "listening",
+   "level": "C",
+   "title": "A trip to Ha Giang",
+   "genre": "dialogue",
+   "speakers": [
+    {
+     "id": "minh",
+     "name": "Minh",
+     "voice": "male"
+    },
+    {
+     "id": "laura",
+     "name": "Laura",
+     "voice": "female"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "minh",
+     "text": "Hi Laura. How was your trip to Ha Giang?"
+    },
+    {
+     "speaker": "laura",
+     "text": "It was amazing! We stayed with a Hmong family for three nights."
+    },
+    {
+     "speaker": "minh",
+     "text": "What did you do there?"
+    },
+    {
+     "speaker": "laura",
+     "text": "In the morning, we helped them feed the pigs and the chickens. In the afternoon, the mother taught me how to embroider. It's harder than I thought!"
+    },
+    {
+     "speaker": "minh",
+     "text": "Did you try the local food?"
+    },
+    {
+     "speaker": "laura",
+     "text": "Yes. We ate corn cakes and drank hot ginger tea every evening."
+    },
+    {
+     "speaker": "minh",
+     "text": "Sounds great. Was it cold?"
+    },
+    {
+     "speaker": "laura",
+     "text": "Very cold at night, about eight degrees. But the family was so hospitable. They lent me a thick blanket."
+    },
+    {
+     "speaker": "minh",
+     "text": "Would you go back?"
+    },
+    {
+     "speaker": "laura",
+     "text": "Definitely. I'm going to visit them again next summer with my sister."
+    }
+   ],
+   "glossary": [
+    {
+     "word": "embroider",
+     "meaning_vi": "thêu"
+    },
+    {
+     "word": "corn cake",
+     "meaning_vi": "bánh ngô"
+    },
+    {
+     "word": "ginger",
+     "meaning_vi": "gừng"
+    },
+    {
+     "word": "blanket",
+     "meaning_vi": "cái chăn"
+    }
+   ],
+   "question_ids": [
+    "HK1-Q0001",
+    "HK1-Q0002",
+    "HK1-Q0003",
+    "HK1-Q0004",
+    "HK1-Q0005"
+   ],
+   "word_count": 111
+  },
+  {
+   "id": "HK1D1-R1",
+   "unit": 0,
+   "kind": "reading",
+   "level": "C",
+   "title": "Teenagers and free time",
+   "genre": "article",
+   "lines": [
+    {
+     "text": "Nowadays, many teenagers spend their free time (31) ______ the Internet. They chat with friends, play games and watch videos. However, too much screen time is not good (32) ______ their health."
+    },
+    {
+     "text": "Experts say teenagers should spend more time (33) ______. For example, they can play sports, help their parents (34) ______ the housework, or join a club at school. If teenagers (35) ______ a balanced lifestyle, they will feel happier and study better."
+    }
+   ],
+   "glossary": [
+    {
+     "word": "screen time",
+     "meaning_vi": "thời gian dùng màn hình"
+    },
+    {
+     "word": "balanced",
+     "meaning_vi": "cân bằng"
+    }
+   ],
+   "question_ids": [
+    "HK1-Q0031",
+    "HK1-Q0032",
+    "HK1-Q0033",
+    "HK1-Q0034",
+    "HK1-Q0035"
+   ],
+   "word_count": 69
+  },
+  {
+   "id": "HK1D1-R2",
+   "unit": 0,
+   "kind": "reading",
+   "level": "C",
+   "title": "An email from Linh",
+   "genre": "email",
+   "lines": [
+    {
+     "text": "Dear Emma,"
+    },
+    {
+     "text": "Last month, my class went on a trip to a Tay village in Lang Son. We stayed in a stilt house for two days. The house was made of wood and bamboo, and the space under the floor was used for keeping tools and firewood."
+    },
+    {
+     "text": "The family was very hospitable. The grandmother showed us how to weave colourful cloth, and the grandfather played a musical instrument called the tinh. I tried to play it, but it was not easy at all! In the evening, we sat around the fire and listened to old stories."
+    },
+    {
+     "text": "Life in the village is simpler than life in Ha Noi. People get up early and work in the fields all day. There is no shopping centre, but there is a busy market every Sunday morning."
+    },
+    {
+     "text": "I really want to go back next year. Have you ever stayed with a family in the countryside? Write back soon."
+    },
+    {
+     "text": "Love, Linh"
+    }
+   ],
+   "glossary": [
+    {
+     "word": "stilt house",
+     "meaning_vi": "nhà sàn"
+    },
+    {
+     "word": "firewood",
+     "meaning_vi": "củi"
+    },
+    {
+     "word": "musical instrument",
+     "meaning_vi": "nhạc cụ"
+    }
+   ],
+   "question_ids": [
+    "HK1-Q0036",
+    "HK1-Q0037",
+    "HK1-Q0038",
+    "HK1-Q0039",
+    "HK1-Q0040"
+   ],
+   "word_count": 155
+  }
+ ],
+ "questions": [
+  {
+   "id": "HK1-Q0001",
+   "unit": 4,
+   "skill": "listening",
+   "type": "true_false",
+   "topic": "L-DETAIL",
+   "difficulty": 1,
+   "passage_id": "HK1D1-L1",
+   "prompt": "Laura stayed with a Hmong family for three nights.",
+   "options": [
+    {
+     "id": "A",
+     "text": "True"
+    },
+    {
+     "id": "B",
+     "text": "False",
+     "error_code": "L-DETAIL",
+     "feedback_vi": "Laura nói: We stayed with a Hmong family for three nights."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "We stayed with a Hmong family for three nights.",
+   "evidence": "We stayed with a Hmong family for three nights."
+  },
+  {
+   "id": "HK1-Q0002",
+   "unit": 4,
+   "skill": "listening",
+   "type": "true_false",
+   "topic": "L-DETAIL",
+   "difficulty": 1,
+   "passage_id": "HK1D1-L1",
+   "prompt": "Laura helped the family feed the animals in the afternoon.",
+   "options": [
+    {
+     "id": "A",
+     "text": "True",
+     "error_code": "L-DETAIL",
+     "feedback_vi": "Cho lợn, gà ăn là việc buổi sáng; buổi chiều Laura học thêu."
+    },
+    {
+     "id": "B",
+     "text": "False"
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "Việc cho vật nuôi ăn diễn ra vào buổi sáng (In the morning).",
+   "evidence": "In the morning, we helped them feed the pigs and the chickens."
+  },
+  {
+   "id": "HK1-Q0003",
+   "unit": 4,
+   "skill": "listening",
+   "type": "true_false",
+   "topic": "L-DETAIL",
+   "difficulty": 1,
+   "passage_id": "HK1D1-L1",
+   "prompt": "Laura found embroidery easy.",
+   "options": [
+    {
+     "id": "A",
+     "text": "True",
+     "error_code": "L-DETAIL",
+     "feedback_vi": "Laura nói thêu khó hơn cô nghĩ (harder than I thought)."
+    },
+    {
+     "id": "B",
+     "text": "False"
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "It's harder than I thought! → thêu không dễ.",
+   "evidence": "It's harder than I thought!"
+  },
+  {
+   "id": "HK1-Q0004",
+   "unit": 4,
+   "skill": "listening",
+   "type": "gap_fill",
+   "topic": "L-NUM",
+   "difficulty": 1,
+   "passage_id": "HK1D1-L1",
+   "prompt": "At night, the temperature was about ______ degrees. (số)",
+   "answer": {
+    "accepted": [
+     "eight",
+     "8"
+    ]
+   },
+   "error_code": "L-NUM",
+   "common_wrong": [
+    {
+     "text": "eighteen",
+     "error_code": "L-NUM",
+     "feedback_vi": "Bài nói eight (8), không phải eighteen (18)."
+    },
+    {
+     "text": "18",
+     "error_code": "L-NUM",
+     "feedback_vi": "Bài nói eight (8), không phải eighteen (18)."
+    }
+   ],
+   "explanation_vi": "Very cold at night, about eight degrees.",
+   "evidence": "Very cold at night, about eight degrees."
+  },
+  {
+   "id": "HK1-Q0005",
+   "unit": 4,
+   "skill": "listening",
+   "type": "gap_fill",
+   "topic": "L-DETAIL",
+   "difficulty": 1,
+   "passage_id": "HK1D1-L1",
+   "prompt": "Laura is going to visit the family again next summer with her ______. (1 từ)",
+   "answer": {
+    "accepted": [
+     "sister"
+    ]
+   },
+   "error_code": "L-DETAIL",
+   "common_wrong": [
+    {
+     "text": "sisters",
+     "error_code": "L-ENDING",
+     "feedback_vi": "Bài nói số ít: with my sister."
+    }
+   ],
+   "explanation_vi": "I'm going to visit them again next summer with my sister.",
+   "evidence": "I'm going to visit them again next summer with my sister."
+  },
+  {
+   "id": "HK1-Q0006",
+   "unit": 1,
+   "skill": "pron",
+   "type": "odd_sound",
+   "topic": "P-VOWEL",
+   "difficulty": 1,
+   "prompt": "Choose the word whose underlined part is pronounced differently.",
+   "options": [
+    {
+     "id": "A",
+     "text": "c[oo]l",
+     "error_code": "P-VOWEL",
+     "feedback_vi": "cool đọc /kuːl/ với âm /uː/ dài."
+    },
+    {
+     "id": "B",
+     "text": "f[oo]d",
+     "error_code": "P-VOWEL",
+     "feedback_vi": "food đọc /fuːd/ với âm /uː/ dài."
+    },
+    {
+     "id": "C",
+     "text": "f[oo]t"
+    },
+    {
+     "id": "D",
+     "text": "sch[oo]l",
+     "error_code": "P-VOWEL",
+     "feedback_vi": "school đọc /skuːl/ với âm /uː/ dài."
+    }
+   ],
+   "answer": {
+    "option": "C"
+   },
+   "explanation_vi": "foot đọc /fʊt/ với âm /ʊ/ ngắn; ba từ còn lại có /uː/."
+  },
+  {
+   "id": "HK1-Q0007",
+   "unit": 1,
+   "skill": "pron",
+   "type": "odd_sound",
+   "topic": "P-END",
+   "difficulty": 2,
+   "prompt": "Choose the word whose underlined part is pronounced differently.",
+   "options": [
+    {
+     "id": "A",
+     "text": "watch[ed]",
+     "error_code": "P-END",
+     "feedback_vi": "watched: -ed đọc /t/ vì sau âm /tʃ/ vô thanh."
+    },
+    {
+     "id": "B",
+     "text": "cook[ed]",
+     "error_code": "P-END",
+     "feedback_vi": "cooked: -ed đọc /t/ vì sau âm /k/ vô thanh."
+    },
+    {
+     "id": "C",
+     "text": "help[ed]",
+     "error_code": "P-END",
+     "feedback_vi": "helped: -ed đọc /t/ vì sau âm /p/ vô thanh."
+    },
+    {
+     "id": "D",
+     "text": "play[ed]"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "played: -ed đọc /d/ vì sau nguyên âm. Ba từ còn lại đọc /t/."
+  },
+  {
+   "id": "HK1-Q0008",
+   "unit": 5,
+   "skill": "pron",
+   "type": "odd_stress",
+   "topic": "P-STRESS",
+   "difficulty": 2,
+   "prompt": "Choose the word that has a different stress pattern from the others.",
+   "options": [
+    {
+     "id": "A",
+     "text": "family",
+     "error_code": "P-STRESS",
+     "feedback_vi": "FA-mi-ly nhấn âm tiết 1."
+    },
+    {
+     "id": "B",
+     "text": "festival",
+     "error_code": "P-STRESS",
+     "feedback_vi": "FES-ti-val nhấn âm tiết 1."
+    },
+    {
+     "id": "C",
+     "text": "tradition"
+    },
+    {
+     "id": "D",
+     "text": "custom",
+     "error_code": "P-STRESS",
+     "feedback_vi": "CUS-tom nhấn âm tiết 1."
+    }
+   ],
+   "answer": {
+    "option": "C"
+   },
+   "explanation_vi": "tra-DI-tion nhấn âm tiết 2 (đuôi -tion nhấn ngay trước -tion); ba từ còn lại nhấn âm tiết 1."
+  },
+  {
+   "id": "HK1-Q0009",
+   "unit": 1,
+   "skill": "pron",
+   "type": "odd_stress",
+   "topic": "P-STRESS",
+   "difficulty": 2,
+   "prompt": "Choose the word that has a different stress pattern from the others.",
+   "options": [
+    {
+     "id": "A",
+     "text": "prefer",
+     "error_code": "P-STRESS",
+     "feedback_vi": "pre-FER nhấn âm tiết 2."
+    },
+    {
+     "id": "B",
+     "text": "leisure"
+    },
+    {
+     "id": "C",
+     "text": "enjoy",
+     "error_code": "P-STRESS",
+     "feedback_vi": "en-JOY nhấn âm tiết 2."
+    },
+    {
+     "id": "D",
+     "text": "relax",
+     "error_code": "P-STRESS",
+     "feedback_vi": "re-LAX nhấn âm tiết 2."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "LEI-sure nhấn âm tiết 1; ba động từ còn lại nhấn âm tiết 2."
+  },
+  {
+   "id": "HK1-Q0010",
+   "unit": 1,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-GER",
+   "difficulty": 1,
+   "prompt": "My brother is keen on ______ model planes.",
+   "options": [
+    {
+     "id": "A",
+     "text": "made",
+     "error_code": "G-TENSE",
+     "feedback_vi": "Sau giới từ on dùng V-ing."
+    },
+    {
+     "id": "B",
+     "text": "to make",
+     "error_code": "G-GER",
+     "feedback_vi": "Sau giới từ on dùng V-ing."
+    },
+    {
+     "id": "C",
+     "text": "making"
+    },
+    {
+     "id": "D",
+     "text": "make",
+     "error_code": "G-GER",
+     "feedback_vi": "Sau giới từ on dùng V-ing."
+    }
+   ],
+   "answer": {
+    "option": "C"
+   },
+   "explanation_vi": "be keen on + V-ing."
+  },
+  {
+   "id": "HK1-Q0011",
+   "unit": 1,
+   "skill": "vocab",
+   "type": "mcq",
+   "topic": "V-FORM",
+   "difficulty": 2,
+   "prompt": "Do you ______ doing DIY at the weekend?",
+   "options": [
+    {
+     "id": "A",
+     "text": "fancy"
+    },
+    {
+     "id": "B",
+     "text": "fond",
+     "error_code": "V-FORM",
+     "feedback_vi": "fond là tính từ, phải dùng be fond of."
+    },
+    {
+     "id": "C",
+     "text": "interest",
+     "error_code": "V-FORM",
+     "feedback_vi": "interest không đi trực tiếp với V-ing theo nghĩa 'thích'; dùng be interested in."
+    },
+    {
+     "id": "D",
+     "text": "keen",
+     "error_code": "V-FORM",
+     "feedback_vi": "keen là tính từ, phải dùng be keen on."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "Do you fancy + V-ing? = Bạn có thích … không?"
+  },
+  {
+   "id": "HK1-Q0012",
+   "unit": 2,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-COMP",
+   "difficulty": 1,
+   "prompt": "Life in the countryside is ______ than life in the city.",
+   "options": [
+    {
+     "id": "A",
+     "text": "the most peaceful",
+     "error_code": "G-COMP",
+     "feedback_vi": "Có than nên dùng so sánh hơn."
+    },
+    {
+     "id": "B",
+     "text": "more peacefully",
+     "error_code": "V-FORM",
+     "feedback_vi": "Sau is cần tính từ, không dùng trạng từ."
+    },
+    {
+     "id": "C",
+     "text": "peacefuler",
+     "error_code": "G-COMP",
+     "feedback_vi": "Tính từ dài không thêm -er; dùng more peaceful."
+    },
+    {
+     "id": "D",
+     "text": "more peaceful"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "be + more + tính từ dài + than."
+  },
+  {
+   "id": "HK1-Q0013",
+   "unit": 2,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-COMP",
+   "difficulty": 2,
+   "prompt": "My cousin drives ______ than my uncle.",
+   "options": [
+    {
+     "id": "A",
+     "text": "more carefully"
+    },
+    {
+     "id": "B",
+     "text": "more careful",
+     "error_code": "V-FORM",
+     "feedback_vi": "Bổ nghĩa cho động từ drives cần trạng từ: carefully."
+    },
+    {
+     "id": "C",
+     "text": "most carefully",
+     "error_code": "G-COMP",
+     "feedback_vi": "Có than nên dùng so sánh hơn."
+    },
+    {
+     "id": "D",
+     "text": "carefuller",
+     "error_code": "G-COMP",
+     "feedback_vi": "Trạng từ dài dùng more, không thêm -er."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "So sánh hơn của trạng từ: more carefully than."
+  },
+  {
+   "id": "HK1-Q0014",
+   "unit": 3,
+   "skill": "vocab",
+   "type": "mcq",
+   "topic": "V-COLL",
+   "difficulty": 2,
+   "prompt": "Teenagers often face a lot of ______ from their friends to look cool.",
+   "options": [
+    {
+     "id": "A",
+     "text": "peer pressure"
+    },
+    {
+     "id": "B",
+     "text": "pair pressure",
+     "error_code": "V-SPELL",
+     "feedback_vi": "pair là một đôi; từ đúng là peer (bạn cùng lứa)."
+    },
+    {
+     "id": "C",
+     "text": "peer pleasure",
+     "error_code": "V-MEAN",
+     "feedback_vi": "pleasure là niềm vui, không hợp nghĩa."
+    },
+    {
+     "id": "D",
+     "text": "peer press",
+     "error_code": "V-FORM",
+     "feedback_vi": "press là động từ; cụm đúng là peer pressure."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "peer pressure = áp lực từ bạn bè đồng trang lứa."
+  },
+  {
+   "id": "HK1-Q0015",
+   "unit": 3,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-CLAUSE",
+   "difficulty": 1,
+   "prompt": "She studied hard, ______ she passed the exam easily.",
+   "options": [
+    {
+     "id": "A",
+     "text": "or",
+     "error_code": "G-CLAUSE",
+     "feedback_vi": "or chỉ sự lựa chọn."
+    },
+    {
+     "id": "B",
+     "text": "because",
+     "error_code": "G-CLAUSE",
+     "feedback_vi": "because chỉ nguyên nhân; vế sau là kết quả."
+    },
+    {
+     "id": "C",
+     "text": "but",
+     "error_code": "G-CLAUSE",
+     "feedback_vi": "but chỉ ý trái ngược; đỗ dễ là kết quả của việc học chăm."
+    },
+    {
+     "id": "D",
+     "text": "so"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "Nguyên nhân, so + kết quả."
+  },
+  {
+   "id": "HK1-Q0016",
+   "unit": 4,
+   "skill": "vocab",
+   "type": "mcq",
+   "topic": "V-FORM",
+   "difficulty": 2,
+   "prompt": "The museum has a large ______ of costumes from different ethnic groups.",
+   "options": [
+    {
+     "id": "A",
+     "text": "collective",
+     "error_code": "V-FORM",
+     "feedback_vi": "collective là tính từ."
+    },
+    {
+     "id": "B",
+     "text": "collection"
+    },
+    {
+     "id": "C",
+     "text": "collector",
+     "error_code": "V-FORM",
+     "feedback_vi": "collector là người sưu tầm."
+    },
+    {
+     "id": "D",
+     "text": "collect",
+     "error_code": "V-FORM",
+     "feedback_vi": "Sau a large cần danh từ; collect là động từ."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "a collection of = một bộ sưu tập."
+  },
+  {
+   "id": "HK1-Q0017",
+   "unit": 4,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-NOUN",
+   "difficulty": 1,
+   "prompt": "– ______ ethnic groups are there in Viet Nam? – There are 54.",
+   "options": [
+    {
+     "id": "A",
+     "text": "How often",
+     "error_code": "V-MEAN",
+     "feedback_vi": "How often hỏi mức độ thường xuyên."
+    },
+    {
+     "id": "B",
+     "text": "How long",
+     "error_code": "V-MEAN",
+     "feedback_vi": "How long hỏi độ dài, thời gian."
+    },
+    {
+     "id": "C",
+     "text": "How much",
+     "error_code": "G-NOUN",
+     "feedback_vi": "How much hỏi số lượng danh từ không đếm được; groups đếm được."
+    },
+    {
+     "id": "D",
+     "text": "How many"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "How many + danh từ đếm được số nhiều."
+  },
+  {
+   "id": "HK1-Q0018",
+   "unit": 4,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-NOUN",
+   "difficulty": 1,
+   "prompt": "Would you like some ______?",
+   "options": [
+    {
+     "id": "A",
+     "text": "breads",
+     "error_code": "G-NOUN",
+     "feedback_vi": "bread không đếm được, không thêm -s."
+    },
+    {
+     "id": "B",
+     "text": "a bread",
+     "error_code": "G-NOUN",
+     "feedback_vi": "bread không đếm được, không dùng a."
+    },
+    {
+     "id": "C",
+     "text": "bread"
+    },
+    {
+     "id": "D",
+     "text": "an bread",
+     "error_code": "G-ART",
+     "feedback_vi": "bread không đếm được, và an không đứng trước phụ âm."
+    }
+   ],
+   "answer": {
+    "option": "C"
+   },
+   "explanation_vi": "some + danh từ không đếm được: some bread."
+  },
+  {
+   "id": "HK1-Q0019",
+   "unit": 5,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-ART",
+   "difficulty": 2,
+   "prompt": "She plays ______ piano very well.",
+   "options": [
+    {
+     "id": "A",
+     "text": "an",
+     "error_code": "G-ART",
+     "feedback_vi": "Chơi nhạc cụ dùng the: play the piano."
+    },
+    {
+     "id": "B",
+     "text": "no article",
+     "error_code": "G-ART",
+     "feedback_vi": "Chơi nhạc cụ cần the: play the piano (khác với chơi thể thao: play football)."
+    },
+    {
+     "id": "C",
+     "text": "a",
+     "error_code": "G-ART",
+     "feedback_vi": "Chơi nhạc cụ dùng the: play the piano."
+    },
+    {
+     "id": "D",
+     "text": "the"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "play the + nhạc cụ; play + môn thể thao (không mạo từ)."
+  },
+  {
+   "id": "HK1-Q0020",
+   "unit": 5,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-ART",
+   "difficulty": 2,
+   "prompt": "We usually have ______ breakfast at half past six.",
+   "options": [
+    {
+     "id": "A",
+     "text": "no article"
+    },
+    {
+     "id": "B",
+     "text": "the",
+     "error_code": "G-ART",
+     "feedback_vi": "Trước tên bữa ăn nói chung không dùng mạo từ: have breakfast."
+    },
+    {
+     "id": "C",
+     "text": "a",
+     "error_code": "G-ART",
+     "feedback_vi": "Trước tên bữa ăn nói chung không dùng mạo từ: have breakfast."
+    },
+    {
+     "id": "D",
+     "text": "an",
+     "error_code": "G-ART",
+     "feedback_vi": "Trước tên bữa ăn nói chung không dùng mạo từ: have breakfast."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "have breakfast / lunch / dinner (không mạo từ)."
+  },
+  {
+   "id": "HK1-Q0021",
+   "unit": 5,
+   "skill": "vocab",
+   "type": "mcq",
+   "topic": "V-FORM",
+   "difficulty": 1,
+   "prompt": "Children should ______ their grandparents.",
+   "options": [
+    {
+     "id": "A",
+     "text": "respectable",
+     "error_code": "V-FORM",
+     "feedback_vi": "respectable là tính từ (đáng kính)."
+    },
+    {
+     "id": "B",
+     "text": "respectful",
+     "error_code": "V-FORM",
+     "feedback_vi": "Sau should cần động từ; respectful là tính từ."
+    },
+    {
+     "id": "C",
+     "text": "respectfully",
+     "error_code": "V-FORM",
+     "feedback_vi": "respectfully là trạng từ."
+    },
+    {
+     "id": "D",
+     "text": "respect"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "should + động từ nguyên thể: should respect."
+  },
+  {
+   "id": "HK1-Q0022",
+   "unit": 6,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-COND1",
+   "difficulty": 1,
+   "prompt": "If you ______ more vegetables, you will be healthier.",
+   "options": [
+    {
+     "id": "A",
+     "text": "eats",
+     "error_code": "G-SVA",
+     "feedback_vi": "Chủ ngữ you không thêm -s."
+    },
+    {
+     "id": "B",
+     "text": "will eat",
+     "error_code": "G-COND",
+     "feedback_vi": "Mệnh đề if không dùng will."
+    },
+    {
+     "id": "C",
+     "text": "eat"
+    },
+    {
+     "id": "D",
+     "text": "ate",
+     "error_code": "G-COND",
+     "feedback_vi": "ate là quá khứ; câu điều kiện loại 1 dùng hiện tại đơn."
+    }
+   ],
+   "answer": {
+    "option": "C"
+   },
+   "explanation_vi": "If + hiện tại đơn, S + will + V."
+  },
+  {
+   "id": "HK1-Q0023",
+   "unit": 6,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-FUT",
+   "difficulty": 1,
+   "prompt": "I think people ______ online more in the future.",
+   "options": [
+    {
+     "id": "A",
+     "text": "will shop"
+    },
+    {
+     "id": "B",
+     "text": "will shops",
+     "error_code": "G-GER",
+     "feedback_vi": "Sau will dùng động từ nguyên thể."
+    },
+    {
+     "id": "C",
+     "text": "shop",
+     "error_code": "G-TENSE",
+     "feedback_vi": "in the future cần will + V."
+    },
+    {
+     "id": "D",
+     "text": "shopping",
+     "error_code": "G-TENSE",
+     "feedback_vi": "Câu thiếu động từ chính; cần will shop."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "I think + will + V (dự đoán)."
+  },
+  {
+   "id": "HK1-Q0024",
+   "unit": 6,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-HABIT",
+   "difficulty": 1,
+   "prompt": "Many young people are in the habit of ______ late at night.",
+   "options": [
+    {
+     "id": "A",
+     "text": "staying up"
+    },
+    {
+     "id": "B",
+     "text": "stay up",
+     "error_code": "G-GER",
+     "feedback_vi": "Sau giới từ of dùng V-ing."
+    },
+    {
+     "id": "C",
+     "text": "stayed up",
+     "error_code": "G-TENSE",
+     "feedback_vi": "Sau giới từ of dùng V-ing."
+    },
+    {
+     "id": "D",
+     "text": "to stay up",
+     "error_code": "G-GER",
+     "feedback_vi": "Sau giới từ of dùng V-ing."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "be in the habit of + V-ing."
+  },
+  {
+   "id": "HK1-Q0025",
+   "unit": 6,
+   "skill": "vocab",
+   "type": "mcq",
+   "topic": "V-FORM",
+   "difficulty": 1,
+   "prompt": "Weaving is a traditional ______ of many ethnic groups.",
+   "options": [
+    {
+     "id": "A",
+     "text": "craft"
+    },
+    {
+     "id": "B",
+     "text": "crafty",
+     "error_code": "V-FORM",
+     "feedback_vi": "crafty là tính từ (xảo quyệt), không hợp nghĩa."
+    },
+    {
+     "id": "C",
+     "text": "draft",
+     "error_code": "V-MEAN",
+     "feedback_vi": "draft là bản nháp."
+    },
+    {
+     "id": "D",
+     "text": "graft",
+     "error_code": "V-MEAN",
+     "feedback_vi": "graft là cành ghép."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "a traditional craft = một nghề thủ công truyền thống."
+  },
+  {
+   "id": "HK1-Q0026",
+   "unit": 1,
+   "skill": "grammar",
+   "type": "error_id",
+   "topic": "G-GER",
+   "difficulty": 2,
+   "prompt": "My father (A) enjoys (B) to work (C) in the garden (D) at weekends.",
+   "options": [
+    {
+     "id": "A",
+     "text": "enjoys",
+     "error_code": "G-GER",
+     "feedback_vi": "enjoys đúng: chủ ngữ My father số ít."
+    },
+    {
+     "id": "B",
+     "text": "to work"
+    },
+    {
+     "id": "C",
+     "text": "in the garden",
+     "error_code": "G-GER",
+     "feedback_vi": "Phần này đúng."
+    },
+    {
+     "id": "D",
+     "text": "at weekends",
+     "error_code": "G-GER",
+     "feedback_vi": "Phần này đúng."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "enjoy + V-ing: enjoys working."
+  },
+  {
+   "id": "HK1-Q0027",
+   "unit": 2,
+   "skill": "grammar",
+   "type": "error_id",
+   "topic": "G-COMP",
+   "difficulty": 2,
+   "prompt": "Life in the city (A) is (B) more busier (C) than life (D) in the countryside.",
+   "options": [
+    {
+     "id": "A",
+     "text": "is",
+     "error_code": "G-COMP",
+     "feedback_vi": "is đúng."
+    },
+    {
+     "id": "B",
+     "text": "more busier"
+    },
+    {
+     "id": "C",
+     "text": "than life",
+     "error_code": "G-COMP",
+     "feedback_vi": "Phần này đúng."
+    },
+    {
+     "id": "D",
+     "text": "in the countryside",
+     "error_code": "G-COMP",
+     "feedback_vi": "Phần này đúng."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "busy là tính từ ngắn: busier, không dùng more."
+  },
+  {
+   "id": "HK1-Q0028",
+   "unit": 3,
+   "skill": "grammar",
+   "type": "error_id",
+   "topic": "G-TENSE",
+   "difficulty": 2,
+   "prompt": "I was tired, (A) so (B) I (C) go (D) to bed early last night.",
+   "options": [
+    {
+     "id": "A",
+     "text": "so",
+     "error_code": "G-TENSE",
+     "feedback_vi": "so đúng: nối kết quả."
+    },
+    {
+     "id": "B",
+     "text": "I",
+     "error_code": "G-TENSE",
+     "feedback_vi": "I đúng."
+    },
+    {
+     "id": "C",
+     "text": "go"
+    },
+    {
+     "id": "D",
+     "text": "to bed early",
+     "error_code": "G-TENSE",
+     "feedback_vi": "Phần này đúng."
+    }
+   ],
+   "answer": {
+    "option": "C"
+   },
+   "explanation_vi": "last night là quá khứ: went."
+  },
+  {
+   "id": "HK1-Q0029",
+   "unit": 4,
+   "skill": "grammar",
+   "type": "error_id",
+   "topic": "G-NOUN",
+   "difficulty": 2,
+   "prompt": "How (A) much (B) students (C) are there (D) in your class?",
+   "options": [
+    {
+     "id": "A",
+     "text": "much"
+    },
+    {
+     "id": "B",
+     "text": "students",
+     "error_code": "G-NOUN",
+     "feedback_vi": "students đúng (số nhiều)."
+    },
+    {
+     "id": "C",
+     "text": "are there",
+     "error_code": "G-NOUN",
+     "feedback_vi": "are there đúng: chủ ngữ số nhiều."
+    },
+    {
+     "id": "D",
+     "text": "in your class",
+     "error_code": "G-NOUN",
+     "feedback_vi": "Phần này đúng."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "students đếm được: How many students."
+  },
+  {
+   "id": "HK1-Q0030",
+   "unit": 6,
+   "skill": "grammar",
+   "type": "error_id",
+   "topic": "G-COND1",
+   "difficulty": 2,
+   "prompt": "If it (A) will be (B) sunny tomorrow, we (C) will go (D) camping.",
+   "options": [
+    {
+     "id": "A",
+     "text": "will be"
+    },
+    {
+     "id": "B",
+     "text": "sunny",
+     "error_code": "G-COND",
+     "feedback_vi": "sunny đúng."
+    },
+    {
+     "id": "C",
+     "text": "will go",
+     "error_code": "G-COND",
+     "feedback_vi": "will go đúng: mệnh đề chính dùng will."
+    },
+    {
+     "id": "D",
+     "text": "camping",
+     "error_code": "G-COND",
+     "feedback_vi": "go camping đúng."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "Mệnh đề if dùng hiện tại đơn: If it is sunny tomorrow."
+  },
+  {
+   "id": "HK1-Q0031",
+   "unit": 1,
+   "skill": "reading",
+   "type": "mcq",
+   "topic": "G-GER",
+   "difficulty": 2,
+   "passage_id": "HK1D1-R1",
+   "prompt": "Choose the word for blank (31).",
+   "options": [
+    {
+     "id": "A",
+     "text": "surf",
+     "error_code": "G-GER",
+     "feedback_vi": "spend time + V-ing: spend time surfing."
+    },
+    {
+     "id": "B",
+     "text": "surfing"
+    },
+    {
+     "id": "C",
+     "text": "surfed",
+     "error_code": "G-TENSE",
+     "feedback_vi": "spend time + V-ing."
+    },
+    {
+     "id": "D",
+     "text": "to surf",
+     "error_code": "G-GER",
+     "feedback_vi": "spend time + V-ing, không dùng to V."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "spend (time) + V-ing: spend their free time surfing the Internet."
+  },
+  {
+   "id": "HK1-Q0032",
+   "unit": 3,
+   "skill": "reading",
+   "type": "mcq",
+   "topic": "V-PREP",
+   "difficulty": 1,
+   "passage_id": "HK1D1-R1",
+   "prompt": "Choose the word for blank (32).",
+   "options": [
+    {
+     "id": "A",
+     "text": "to",
+     "error_code": "V-PREP",
+     "feedback_vi": "good for something = tốt cho."
+    },
+    {
+     "id": "B",
+     "text": "for"
+    },
+    {
+     "id": "C",
+     "text": "with",
+     "error_code": "V-PREP",
+     "feedback_vi": "good for something = tốt cho."
+    },
+    {
+     "id": "D",
+     "text": "at",
+     "error_code": "V-PREP",
+     "feedback_vi": "good at là giỏi về; ở đây cần 'tốt cho sức khỏe'."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "be good for = tốt cho (sức khỏe)."
+  },
+  {
+   "id": "HK1-Q0033",
+   "unit": 3,
+   "skill": "reading",
+   "type": "mcq",
+   "topic": "V-FORM",
+   "difficulty": 2,
+   "passage_id": "HK1D1-R1",
+   "prompt": "Choose the word for blank (33).",
+   "options": [
+    {
+     "id": "A",
+     "text": "outside of",
+     "error_code": "V-PREP",
+     "feedback_vi": "outside of cần tân ngữ đi sau."
+    },
+    {
+     "id": "B",
+     "text": "outdoor",
+     "error_code": "V-FORM",
+     "feedback_vi": "outdoor là tính từ, đứng trước danh từ (outdoor activities)."
+    },
+    {
+     "id": "C",
+     "text": "indoors",
+     "error_code": "V-MEAN",
+     "feedback_vi": "Câu sau gợi ý chơi thể thao, nên là ngoài trời."
+    },
+    {
+     "id": "D",
+     "text": "outdoors"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "spend more time outdoors = dành nhiều thời gian ở ngoài trời (trạng từ)."
+  },
+  {
+   "id": "HK1-Q0034",
+   "unit": 3,
+   "skill": "reading",
+   "type": "mcq",
+   "topic": "V-PREP",
+   "difficulty": 1,
+   "passage_id": "HK1D1-R1",
+   "prompt": "Choose the word for blank (34).",
+   "options": [
+    {
+     "id": "A",
+     "text": "on",
+     "error_code": "V-PREP",
+     "feedback_vi": "help someone with something."
+    },
+    {
+     "id": "B",
+     "text": "in",
+     "error_code": "V-PREP",
+     "feedback_vi": "help someone with something."
+    },
+    {
+     "id": "C",
+     "text": "for",
+     "error_code": "V-PREP",
+     "feedback_vi": "help someone with something."
+    },
+    {
+     "id": "D",
+     "text": "with"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "help someone with the housework = giúp ai làm việc nhà."
+  },
+  {
+   "id": "HK1-Q0035",
+   "unit": 6,
+   "skill": "reading",
+   "type": "mcq",
+   "topic": "G-COND1",
+   "difficulty": 2,
+   "passage_id": "HK1D1-R1",
+   "prompt": "Choose the word for blank (35).",
+   "options": [
+    {
+     "id": "A",
+     "text": "had",
+     "error_code": "G-COND",
+     "feedback_vi": "Câu điều kiện loại 1 dùng hiện tại đơn trong mệnh đề if."
+    },
+    {
+     "id": "B",
+     "text": "has",
+     "error_code": "G-SVA",
+     "feedback_vi": "teenagers số nhiều nên dùng have."
+    },
+    {
+     "id": "C",
+     "text": "will have",
+     "error_code": "G-COND",
+     "feedback_vi": "Mệnh đề if không dùng will."
+    },
+    {
+     "id": "D",
+     "text": "have"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "If teenagers have a balanced lifestyle, they will feel happier."
+  },
+  {
+   "id": "HK1-Q0036",
+   "unit": 4,
+   "skill": "reading",
+   "type": "mcq",
+   "topic": "R-MAIN",
+   "difficulty": 1,
+   "passage_id": "HK1D1-R2",
+   "prompt": "What is the email mainly about?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Linh's trip to a Tay village"
+    },
+    {
+     "id": "B",
+     "text": "Emma's family in the countryside",
+     "error_code": "R-MAIN",
+     "feedback_vi": "Linh chỉ hỏi Emma ở cuối thư."
+    },
+    {
+     "id": "C",
+     "text": "Shopping in Ha Noi",
+     "error_code": "R-MAIN",
+     "feedback_vi": "Bài không nói về mua sắm ở Hà Nội."
+    },
+    {
+     "id": "D",
+     "text": "How to play the tinh",
+     "error_code": "R-MAIN",
+     "feedback_vi": "Đàn tính chỉ là một chi tiết trong bài."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "Cả bức thư kể về chuyến đi tới làng người Tày."
+  },
+  {
+   "id": "HK1-Q0037",
+   "unit": 4,
+   "skill": "reading",
+   "type": "mcq",
+   "topic": "R-DETAIL",
+   "difficulty": 1,
+   "passage_id": "HK1D1-R2",
+   "prompt": "How long did the class stay in the stilt house?",
+   "options": [
+    {
+     "id": "A",
+     "text": "One month",
+     "error_code": "R-DETAIL",
+     "feedback_vi": "Last month là thời điểm đi, không phải thời gian ở."
+    },
+    {
+     "id": "B",
+     "text": "Two weeks",
+     "error_code": "R-DETAIL",
+     "feedback_vi": "Bài nói two days."
+    },
+    {
+     "id": "C",
+     "text": "Two days"
+    },
+    {
+     "id": "D",
+     "text": "One night",
+     "error_code": "R-DETAIL",
+     "feedback_vi": "Bài nói two days."
+    }
+   ],
+   "answer": {
+    "option": "C"
+   },
+   "explanation_vi": "We stayed in a stilt house for two days.",
+   "evidence": "We stayed in a stilt house for two days."
+  },
+  {
+   "id": "HK1-Q0038",
+   "unit": 4,
+   "skill": "reading",
+   "type": "true_false_ng",
+   "topic": "R-DETAIL",
+   "difficulty": 1,
+   "passage_id": "HK1D1-R2",
+   "prompt": "The grandmother showed the students how to weave cloth.",
+   "options": [
+    {
+     "id": "A",
+     "text": "True"
+    },
+    {
+     "id": "B",
+     "text": "False",
+     "error_code": "R-DETAIL",
+     "feedback_vi": "Bài nói người bà chỉ cho các bạn cách dệt vải nhiều màu."
+    },
+    {
+     "id": "C",
+     "text": "Not given",
+     "error_code": "R-NG",
+     "feedback_vi": "Bài có thông tin này, nên không phải Không có thông tin."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "The grandmother showed us how to weave colourful cloth.",
+   "evidence": "The grandmother showed us how to weave colourful cloth"
+  },
+  {
+   "id": "HK1-Q0039",
+   "unit": 4,
+   "skill": "reading",
+   "type": "true_false_ng",
+   "topic": "R-DETAIL",
+   "difficulty": 2,
+   "passage_id": "HK1D1-R2",
+   "prompt": "Linh found it easy to play the tinh.",
+   "options": [
+    {
+     "id": "A",
+     "text": "True",
+     "error_code": "R-DETAIL",
+     "feedback_vi": "Linh nói chơi đàn không dễ chút nào."
+    },
+    {
+     "id": "B",
+     "text": "False"
+    },
+    {
+     "id": "C",
+     "text": "Not given",
+     "error_code": "R-NG",
+     "feedback_vi": "Bài có nói: it was not easy at all."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "I tried to play it, but it was not easy at all!",
+   "evidence": "I tried to play it, but it was not easy at all!"
+  },
+  {
+   "id": "HK1-Q0040",
+   "unit": 2,
+   "skill": "reading",
+   "type": "true_false_ng",
+   "topic": "R-DETAIL",
+   "difficulty": 1,
+   "passage_id": "HK1D1-R2",
+   "prompt": "There is a shopping centre in the village.",
+   "options": [
+    {
+     "id": "A",
+     "text": "True",
+     "error_code": "R-DETAIL",
+     "feedback_vi": "Bài nói rõ: There is no shopping centre."
+    },
+    {
+     "id": "B",
+     "text": "False"
+    },
+    {
+     "id": "C",
+     "text": "Not given",
+     "error_code": "R-NG",
+     "feedback_vi": "Bài có thông tin này: There is no shopping centre."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "There is no shopping centre, but there is a busy market every Sunday morning.",
+   "evidence": "There is no shopping centre"
+  },
+  {
+   "id": "HK1-Q0041",
+   "unit": 1,
+   "skill": "writing",
+   "type": "transform",
+   "topic": "G-GER",
+   "difficulty": 2,
+   "prompt": "Nam likes playing football more than watching TV.",
+   "hint_word": "prefers",
+   "answer": {
+    "accepted": [
+     "Nam prefers playing football to watching TV.",
+     "Nam prefers playing football to watching television."
+    ]
+   },
+   "error_code": "G-GER",
+   "common_wrong": [
+    {
+     "text": "Nam prefers playing football than watching TV.",
+     "error_code": "V-PREP",
+     "feedback_vi": "prefer … to …, không dùng than."
+    },
+    {
+     "text": "Nam prefers to play football to watching TV.",
+     "error_code": "G-GER",
+     "feedback_vi": "Cấu trúc prefer … to … dùng V-ing ở cả hai vế."
+    }
+   ],
+   "explanation_vi": "like A more than B = prefer A (V-ing) to B (V-ing)."
+  },
+  {
+   "id": "HK1-Q0042",
+   "unit": 2,
+   "skill": "writing",
+   "type": "transform",
+   "topic": "G-COMP",
+   "difficulty": 3,
+   "prompt": "My sister sings better than me.",
+   "hint_word": "I … as well as",
+   "answer": {
+    "accepted": [
+     "I don't sing as well as my sister.",
+     "I do not sing as well as my sister.",
+     "I can't sing as well as my sister.",
+     "I cannot sing as well as my sister.",
+     "I don't sing as well as my sister does."
+    ]
+   },
+   "error_code": "G-COMP",
+   "common_wrong": [
+    {
+     "text": "I don't sing as good as my sister.",
+     "error_code": "V-FORM",
+     "feedback_vi": "Bổ nghĩa cho động từ sing cần trạng từ well, không dùng good."
+    }
+   ],
+   "explanation_vi": "A … better than B = B doesn't … as well as A."
+  },
+  {
+   "id": "HK1-Q0043",
+   "unit": 3,
+   "skill": "writing",
+   "type": "combine",
+   "topic": "G-CLAUSE",
+   "difficulty": 1,
+   "prompt": "It was raining heavily. We stayed at home.",
+   "hint_word": "so",
+   "answer": {
+    "accepted": [
+     "It was raining heavily, so we stayed at home.",
+     "It was raining heavily so we stayed at home."
+    ]
+   },
+   "error_code": "G-CLAUSE",
+   "common_wrong": [
+    {
+     "text": "It was raining heavily, because we stayed at home.",
+     "error_code": "G-CLAUSE",
+     "feedback_vi": "because làm đảo quan hệ nguyên nhân – kết quả. Dùng so."
+    }
+   ],
+   "explanation_vi": "Nguyên nhân, so + kết quả."
+  },
+  {
+   "id": "HK1-Q0044",
+   "unit": 6,
+   "skill": "writing",
+   "type": "transform",
+   "topic": "G-COND1",
+   "difficulty": 2,
+   "prompt": "If you don't study hard, you will fail the test.",
+   "hint_word": "Unless",
+   "answer": {
+    "accepted": [
+     "Unless you study hard, you will fail the test.",
+     "Unless you study hard, you'll fail the test."
+    ]
+   },
+   "error_code": "G-COND",
+   "common_wrong": [
+    {
+     "text": "Unless you don't study hard, you will fail the test.",
+     "error_code": "G-COND",
+     "feedback_vi": "unless đã mang nghĩa 'nếu không', bỏ don't."
+    }
+   ],
+   "explanation_vi": "If you don't + V = Unless you + V."
+  },
+  {
+   "id": "HK1-Q0045",
+   "unit": 6,
+   "skill": "writing",
+   "type": "transform",
+   "topic": "G-GER",
+   "difficulty": 2,
+   "prompt": "My grandparents usually go to bed early.",
+   "hint_word": "in the habit of",
+   "answer": {
+    "accepted": [
+     "My grandparents are in the habit of going to bed early."
+    ]
+   },
+   "error_code": "G-GER",
+   "common_wrong": [
+    {
+     "text": "My grandparents are in the habit of go to bed early.",
+     "error_code": "G-GER",
+     "feedback_vi": "Sau of dùng V-ing: going."
+    }
+   ],
+   "explanation_vi": "usually + V = be in the habit of + V-ing."
+  }
+ ]
+}

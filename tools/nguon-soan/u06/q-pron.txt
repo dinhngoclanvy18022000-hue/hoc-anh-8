@@ -1,0 +1,111 @@
+@ U06-Q0005 | pron | odd_stress | P-STRESS | 2 | lesson=PRON
+Choose the word that has a different stress pattern from the others.
+* lifestyle
+- nomadic | P-STRESS | no-MAD-ic nhấn âm tiết 2 (đuôi -ic nhấn ngay trước -ic).
+- maintain | P-STRESS | main-TAIN nhấn âm tiết 2.
+- revive | P-STRESS | re-VIVE nhấn âm tiết 2.
+# LIFE-style là danh từ ghép, nhấn âm tiết 1. Ba từ còn lại nhấn âm tiết 2.
+
+@ U06-Q0100 | pron | odd_sound | P-END | 2 | lesson=PRON
+Choose the word whose underlined part is pronounced differently.
+* greeting[s]
+- dish[es] | P-END | dishes: -es đọc /ɪz/ vì sau âm /ʃ/.
+- village[s] | P-END | villages: -s đọc /ɪz/ vì sau âm /dʒ/.
+- bus[es] | P-END | buses: -es đọc /ɪz/ vì sau âm /s/.
+# greetings: -s đọc /z/ vì sau âm /ŋ/. Sau /s/, /z/, /ʃ/, /tʃ/, /dʒ/ thì -s, -es đọc /ɪz/.
+
+@ U06-Q0101 | pron | odd_sound | P-TH | 2 | lesson=PRON
+Choose the word whose underlined part is pronounced differently.
+* [th]ey
+- [th]ink | P-TH | think bắt đầu bằng /θ/ (không rung dây thanh).
+- [th]ree | P-TH | three bắt đầu bằng /θ/.
+- heal[th] | P-TH | health kết thúc bằng /θ/.
+# they bắt đầu bằng /ð/ (rung dây thanh); ba từ còn lại có /θ/.
+
+@ U06-Q0102 | pron | odd_sound | P-END | 2 | lesson=PRON | test=1
+Choose the word whose underlined part is pronounced differently.
+* greet[ed]
+- serv[ed] | P-END | served: -ed đọc /d/ vì sau âm /v/ hữu thanh.
+- maintain[ed] | P-END | maintained: -ed đọc /d/ vì sau âm /n/.
+- reviv[ed] | P-END | revived: -ed đọc /d/ vì sau âm /v/.
+# -ed đọc /ɪd/ sau âm /t/, /d/: greeted /ˈɡriːtɪd/. Ba từ còn lại đọc /d/.
+
+@ U06-Q0103 | pron | odd_sound | P-END | 2 | lesson=PRON
+Choose the word whose underlined part is pronounced differently.
+* musher[s]
+- habit[s] | P-END | habits: -s đọc /s/ vì sau âm /t/ vô thanh.
+- craft[s] | P-END | crafts: -s đọc /s/ vì sau âm /t/.
+- impact[s] | P-END | impacts: -s đọc /s/ vì sau âm /t/.
+# mushers: -s đọc /z/ vì sau âm /ə/ (nguyên âm). Sau /t/, /k/, /p/, /f/ thì -s đọc /s/.
+
+@ U06-Q0104 | pron | odd_sound | P-VOWEL | 2 | lesson=PRON
+Choose the word whose underlined part is pronounced differently.
+* br[ea]d
+- gr[ee]t | P-VOWEL | greet có nguyên âm dài /iː/.
+- w[ea]ving | P-VOWEL | weaving có nguyên âm dài /iː/.
+- str[ee]t | P-VOWEL | street có nguyên âm dài /iː/.
+# bread đọc /bred/ với âm /e/; ba từ còn lại có /iː/.
+
+@ U06-Q0105 | pron | odd_sound | P-VOWEL | 2 | lesson=PRON
+Choose the word whose underlined part is pronounced differently.
+* h[a]bit
+- n[a]tive | P-VOWEL | native đọc /ˈneɪtɪv/ với âm /eɪ/.
+- st[a]ple | P-VOWEL | staple đọc /ˈsteɪpl/ với âm /eɪ/.
+- l[a]te | P-VOWEL | late đọc /leɪt/ với âm /eɪ/.
+# habit đọc /ˈhæbɪt/ với âm /æ/; ba từ còn lại có /eɪ/.
+
+@ U06-Q0106 | pron | odd_sound | P-VOWEL | 2 | lesson=PRON
+Choose the word whose underlined part is pronounced differently.
+* nat[i]ve
+- l[i]festyle | P-VOWEL | lifestyle có âm /aɪ/.
+- rev[i]ve | P-VOWEL | revive có âm /aɪ/ ở âm tiết thứ hai.
+- tr[i]bal | P-VOWEL | tribal có âm /aɪ/.
+# native đọc /ˈneɪtɪv/: chữ i ở đây là /ɪ/ ngắn; ba từ còn lại là /aɪ/.
+
+@ U06-Q0107 | pron | odd_sound | P-VOWEL | 2 | lesson=PRON | test=1
+Choose the word whose underlined part is pronounced differently.
+* sn[ow]
+- t[ow]n | P-VOWEL | town đọc /taʊn/.
+- n[ow] | P-VOWEL | now đọc /naʊ/.
+- h[ow] | P-VOWEL | how đọc /haʊ/.
+# snow đọc /snəʊ/; ba từ còn lại có âm /aʊ/.
+
+@ U06-Q0108 | pron | odd_stress | P-STRESS | 2 | lesson=PRON | test=1
+Choose the word that has a different stress pattern from the others.
+* interact
+- tradition | P-STRESS | tra-DI-tion nhấn âm tiết 2.
+- experience | P-STRESS | ex-PE-ri-ence nhấn âm tiết 2.
+- maintain | P-STRESS | main-TAIN nhấn âm tiết 2.
+# in-ter-ACT nhấn âm tiết 3; ba từ còn lại nhấn âm tiết 2.
+
+@ U06-Q0109 | pron | odd_stress | P-STRESS | 2 | lesson=PRON
+Choose the word that has a different stress pattern from the others.
+* revive
+- lifestyle | P-STRESS | LIFE-style nhấn âm tiết 1.
+- habit | P-STRESS | HA-bit nhấn âm tiết 1.
+- igloo | P-STRESS | IG-loo nhấn âm tiết 1.
+# re-VIVE nhấn âm tiết 2; ba từ còn lại nhấn âm tiết 1.
+
+@ U06-Q0110 | pron | odd_stress | P-STRESS | 2 | lesson=PRON
+Choose the word that has a different stress pattern from the others.
+* impact
+- relax | P-STRESS | re-LAX nhấn âm tiết 2.
+- revive | P-STRESS | re-VIVE nhấn âm tiết 2.
+- adapt | P-STRESS | a-DAPT nhấn âm tiết 2.
+# IM-pact (danh từ) nhấn âm tiết 1; ba động từ còn lại nhấn âm tiết 2.
+
+@ U06-Q0111 | pron | odd_stress | P-STRESS | 2 | lesson=PRON
+Choose the word that has a different stress pattern from the others.
+* unless
+- musher | P-STRESS | MUSH-er nhấn âm tiết 1.
+- native | P-STRESS | NA-tive nhấn âm tiết 1.
+- greeting | P-STRESS | GREET-ing nhấn âm tiết 1.
+# un-LESS nhấn âm tiết 2; ba từ còn lại nhấn âm tiết 1.
+
+@ U06-Q0112 | pron | odd_stress | P-STRESS | 3 | lesson=PRON
+Choose the word that has a different stress pattern from the others.
+* Arctic
+- nomadic | P-STRESS | no-MAD-ic nhấn âm tiết 2.
+- fantastic | P-STRESS | fan-TAS-tic nhấn âm tiết 2.
+- artistic | P-STRESS | ar-TIS-tic nhấn âm tiết 2.
+# Từ đuôi -ic nhấn vào âm tiết ngay trước -ic. ARC-tic chỉ có 2 âm tiết nên nhấn âm tiết 1; ba từ còn lại nhấn âm tiết 2.

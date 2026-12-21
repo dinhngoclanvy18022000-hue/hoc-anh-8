@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "grading-result.schema.json",
+  "title": "Mã kết quả chấm",
+  "description": "Khối JSON Claude trả về sau khi chấm bài mở; chị dán vào Góc phụ huynh. App từ chối nếu không khớp cấu trúc này.",
+  "type": "object",
+  "required": ["v", "submission", "kind", "scores", "total", "errors", "strengths", "next", "focus_codes", "rewrite"],
+  "properties": {
+    "v": { "const": 1 },
+    "submission": { "type": "string", "pattern": "^U(0[1-9]|1[0-2])-(W|S)[0-9]$", "description": "U06-W1: bài viết 1 Unit 6; U06-S1: bài nói 1" },
+    "kind": { "enum": ["viet", "noi"] },
+    "scores": {
+      "type": "object", "required": ["task", "org", "vocab", "grammar"], "additionalProperties": false,
+      "properties": {
+        "task": { "$ref": "#/$defs/band" },
+        "org": { "$ref": "#/$defs/band" },
+        "vocab": { "$ref": "#/$defs/band" },
+        "grammar": { "$ref": "#/$defs/band" }
+      }
+    },
+    "total": { "type": "number", "minimum": 0, "maximum": 10, "multipleOf": 0.5 },
+    "errors": {
+      "type": "array", "maxItems": 12,
+      "items": {
+        "type": "object", "required": ["code", "quote", "fix", "note_vi", "severity"], "additionalProperties": false,
+        "properties": {
+          "code": { "$ref": "#/$defs/code" },
+          "quote": { "type": "string", "minLength": 1, "description": "Trích đúng nguyên văn trong bài" },
+          "fix": { "type": "string", "minLength": 1 },
+          "note_vi": { "type": "string", "minLength": 1 },
+          "severity": { "enum": ["nang", "nhe"], "description": "nang: làm sai hoặc khó hiểu nghĩa; nhe: không ảnh hưởng nghĩa" },
+          "maybe_asr": { "type": "boolean", "description": "Chỉ bài nói: lỗi có thể do máy nhận dạng nghe nhầm" }
+        }
+      }
+    },
+    "strengths": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "type": "string" } },
+    "next": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "type": "string" } },
+    "focus_codes": { "type": "array", "maxItems": 3, "uniqueItems": true, "items": { "$ref": "#/$defs/code" } },
+    "rewrite": { "type": "string", "minLength": 1, "description": "Bản sửa mẫu: giữ ý của em, chỉ sửa lỗi" }
+  },
+  "$defs": {
+    "band": { "type": "number", "minimum": 0, "maximum": 2.5, "multipleOf": 0.5 },
+    "code": {
+      "enum": [
+        "V-MEAN", "V-SPELL", "V-FORM", "V-COLL", "V-PREP",
+        "G-TENSE", "G-SVA", "G-ART", "G-NOUN", "G-GER", "G-COMP", "G-REP", "G-COND", "G-CLAUSE", "G-ORDER", "G-PREP", "G-PRON",
+        "P-END", "P-VOWEL", "P-STRESS", "P-CLUSTER", "P-TH",
+        "L-GIST", "L-DETAIL", "L-NUM", "L-ENDING",
+        "R-DETAIL", "R-MAIN", "R-INFER", "R-NG",
+        "W-TASK", "W-ORG", "W-LINK", "W-PUNCT", "W-L1"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,91 @@
+{
+  "v": 1,
+  "submission": "U06-W1",
+  "kind": "viet",
+  "scores": {
+    "task": 2,
+    "org": 2,
+    "vocab": 2,
+    "grammar": 1
+  },
+  "total": 7,
+  "errors": [
+    {
+      "code": "G-SVA",
+      "quote": "online learning have",
+      "fix": "online learning has",
+      "note_vi": "online learning là danh từ không đếm được, coi như số ít, nên động từ thêm -s.",
+      "severity": "nhe"
+    },
+    {
+      "code": "V-COLL",
+      "quote": "at anytime",
+      "fix": "at any time",
+      "note_vi": "Cụm cố định là at any time (tách rời). Nếu viết liền anytime thì bỏ at.",
+      "severity": "nhe"
+    },
+    {
+      "code": "G-SVA",
+      "quote": "If we has",
+      "fix": "If we have",
+      "note_vi": "Chủ ngữ we đi với have, không dùng has.",
+      "severity": "nhe"
+    },
+    {
+      "code": "G-ART",
+      "quote": "a computer and internet",
+      "fix": "a computer and the Internet",
+      "note_vi": "Internet là duy nhất nên cần the, thường viết hoa chữ I.",
+      "severity": "nhe"
+    },
+    {
+      "code": "G-SVA",
+      "quote": "online learning help us",
+      "fix": "online learning helps us",
+      "note_vi": "Lỗi giống câu đầu: chủ ngữ số ít nên động từ thêm -s.",
+      "severity": "nhe"
+    },
+    {
+      "code": "V-FORM",
+      "quote": "become more independence",
+      "fix": "become more independent",
+      "note_vi": "Sau become more cần tính từ independent; independence là danh từ.",
+      "severity": "nang"
+    },
+    {
+      "code": "G-GER",
+      "quote": "We must to plan",
+      "fix": "We must plan",
+      "note_vi": "Sau must, can, should dùng động từ nguyên thể không có to.",
+      "severity": "nhe"
+    },
+    {
+      "code": "G-PRON",
+      "quote": "by ourself",
+      "fix": "by ourselves",
+      "note_vi": "Đại từ phản thân của we là ourselves.",
+      "severity": "nhe"
+    },
+    {
+      "code": "W-L1",
+      "quote": "I very like",
+      "fix": "I really like",
+      "note_vi": "Tiếng Anh không đặt very trước động từ. Dùng I really like hoặc I like it very much.",
+      "severity": "nhe"
+    }
+  ],
+  "strengths": [
+    "Bố cục rõ: có câu chủ đề và các từ nối First, Second, In addition, In conclusion.",
+    "Dùng được từ vựng Unit 6: online learning, interact, offline."
+  ],
+  "next": [
+    "Ôn hòa hợp chủ ngữ – động từ: danh từ không đếm được và he, she, it đi với động từ thêm -s.",
+    "Sau must, can, should dùng động từ nguyên thể không có to."
+  ],
+  "focus_codes": [
+    "G-SVA",
+    "G-GER",
+    "V-FORM"
+  ],
+  "rewrite": "I think online learning has many advantages. First, students can learn at any time and anywhere. If we have a computer and the Internet, we can join the class. Second, online learning helps us become more independent. We must plan our time and find information by ourselves. In addition, we can review the lessons many times because teachers often record them. However, I really like learning offline because I can interact with my friends. In conclusion, online learning is useful but we should not use it all the time."
+}

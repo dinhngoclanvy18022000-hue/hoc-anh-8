@@ -1,0 +1,995 @@
+{
+ "id": "DX",
+ "title_vi": "Bài chẩn đoán đầu vào (Unit 1–5)",
+ "intro_vi": "25 câu, không tính điểm, không giới hạn giờ. Làm một lần để app biết em còn hổng phần nào.",
+ "minutes": 0,
+ "sections": [
+  {
+   "id": "P",
+   "title": "I. Pronunciation",
+   "intro_vi": "Chọn từ có phần gạch chân phát âm khác, hoặc trọng âm khác.",
+   "question_ids": [
+    "DX-Q0001",
+    "DX-Q0002",
+    "DX-Q0003",
+    "DX-Q0004"
+   ]
+  },
+  {
+   "id": "V",
+   "title": "II. Vocabulary",
+   "intro_vi": "Chọn từ đúng.",
+   "question_ids": [
+    "DX-Q0005",
+    "DX-Q0006",
+    "DX-Q0007",
+    "DX-Q0008",
+    "DX-Q0009",
+    "DX-Q0010",
+    "DX-Q0011"
+   ]
+  },
+  {
+   "id": "G",
+   "title": "III. Grammar",
+   "intro_vi": "Chọn đáp án đúng.",
+   "question_ids": [
+    "DX-Q0012",
+    "DX-Q0013",
+    "DX-Q0014",
+    "DX-Q0015",
+    "DX-Q0016",
+    "DX-Q0017",
+    "DX-Q0018",
+    "DX-Q0019",
+    "DX-Q0020",
+    "DX-Q0021"
+   ]
+  },
+  {
+   "id": "R",
+   "title": "IV. Reading",
+   "intro_vi": "Đọc đoạn văn rồi trả lời.",
+   "passage_id": "DX-R1",
+   "question_ids": [
+    "DX-Q0022",
+    "DX-Q0023",
+    "DX-Q0024",
+    "DX-Q0025"
+   ]
+  }
+ ],
+ "passages": [
+  {
+   "id": "DX-R1",
+   "unit": 0,
+   "kind": "reading",
+   "level": "A",
+   "title": "My village",
+   "genre": "blog",
+   "lines": [
+    {
+     "text": "My name is Hoa, and I live in a small village in Thai Binh. Life here is quieter than in the city. Every morning, my parents go to the paddy fields, and I go to school by bike. In my free time, I enjoy helping my grandmother make bamboo baskets."
+    },
+    {
+     "text": "On the first day of Tet, my family visits my grandparents' house. We wear new clothes, and the children receive lucky money. In the afternoon, we play folk games with our neighbours."
+    },
+    {
+     "text": "I love my village because the people are friendly and the air is fresh."
+    }
+   ],
+   "glossary": [
+    {
+     "word": "paddy field",
+     "meaning_vi": "ruộng lúa"
+    },
+    {
+     "word": "basket",
+     "meaning_vi": "cái giỏ, rổ"
+    },
+    {
+     "word": "folk game",
+     "meaning_vi": "trò chơi dân gian"
+    }
+   ],
+   "question_ids": [
+    "DX-Q0022",
+    "DX-Q0023",
+    "DX-Q0024",
+    "DX-Q0025"
+   ],
+   "word_count": 96
+  }
+ ],
+ "questions": [
+  {
+   "id": "DX-Q0001",
+   "unit": 1,
+   "skill": "pron",
+   "type": "odd_sound",
+   "topic": "P-VOWEL",
+   "difficulty": 1,
+   "prompt": "Choose the word whose underlined part is pronounced differently.",
+   "options": [
+    {
+     "id": "A",
+     "text": "c[oo]k",
+     "error_code": "P-VOWEL",
+     "feedback_vi": "cook đọc /kʊk/ với âm /ʊ/ ngắn."
+    },
+    {
+     "id": "B",
+     "text": "b[oo]k",
+     "error_code": "P-VOWEL",
+     "feedback_vi": "book đọc /bʊk/ với âm /ʊ/ ngắn."
+    },
+    {
+     "id": "C",
+     "text": "g[oo]d",
+     "error_code": "P-VOWEL",
+     "feedback_vi": "good đọc /ɡʊd/ với âm /ʊ/ ngắn."
+    },
+    {
+     "id": "D",
+     "text": "f[oo]d"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "food đọc /fuːd/ với âm /uː/ dài; ba từ còn lại có /ʊ/ ngắn."
+  },
+  {
+   "id": "DX-Q0002",
+   "unit": 2,
+   "skill": "pron",
+   "type": "odd_sound",
+   "topic": "P-VOWEL",
+   "difficulty": 2,
+   "prompt": "Choose the word whose underlined part is pronounced differently.",
+   "options": [
+    {
+     "id": "A",
+     "text": "cott[a]ge",
+     "error_code": "P-VOWEL",
+     "feedback_vi": "cottage đọc /ˈkɒtɪdʒ/: chữ a ở đây là /ɪ/."
+    },
+    {
+     "id": "B",
+     "text": "vill[a]ge",
+     "error_code": "P-VOWEL",
+     "feedback_vi": "village đọc /ˈvɪlɪdʒ/: chữ a ở đây là /ɪ/."
+    },
+    {
+     "id": "C",
+     "text": "b[a]nana"
+    },
+    {
+     "id": "D",
+     "text": "pass[a]ge",
+     "error_code": "P-VOWEL",
+     "feedback_vi": "passage đọc /ˈpæsɪdʒ/: chữ a ở đây là /ɪ/."
+    }
+   ],
+   "answer": {
+    "option": "C"
+   },
+   "explanation_vi": "Đuôi -age không nhấn thường đọc /ɪdʒ/. Chữ a đầu tiên trong banana đọc /ə/."
+  },
+  {
+   "id": "DX-Q0003",
+   "unit": 5,
+   "skill": "pron",
+   "type": "odd_sound",
+   "topic": "P-CLUSTER",
+   "difficulty": 2,
+   "prompt": "Choose the word whose underlined part is pronounced differently.",
+   "options": [
+    {
+     "id": "A",
+     "text": "ba[n]k",
+     "error_code": "P-CLUSTER",
+     "feedback_vi": "bank đọc /bæŋk/: chữ n trước k đọc /ŋ/."
+    },
+    {
+     "id": "B",
+     "text": "thi[n]k",
+     "error_code": "P-CLUSTER",
+     "feedback_vi": "think đọc /θɪŋk/: chữ n trước k đọc /ŋ/."
+    },
+    {
+     "id": "C",
+     "text": "pi[n]k",
+     "error_code": "P-CLUSTER",
+     "feedback_vi": "pink đọc /pɪŋk/: chữ n trước k đọc /ŋ/."
+    },
+    {
+     "id": "D",
+     "text": "pla[n]t"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "Chữ n đứng trước k, g thường đọc /ŋ/. Trong plant, n đứng trước t nên đọc /n/."
+  },
+  {
+   "id": "DX-Q0004",
+   "unit": 2,
+   "skill": "pron",
+   "type": "odd_stress",
+   "topic": "P-STRESS",
+   "difficulty": 2,
+   "prompt": "Choose the word that has a different stress pattern from the others.",
+   "options": [
+    {
+     "id": "A",
+     "text": "cattle",
+     "error_code": "P-STRESS",
+     "feedback_vi": "CAT-tle nhấn âm tiết 1."
+    },
+    {
+     "id": "B",
+     "text": "peaceful",
+     "error_code": "P-STRESS",
+     "feedback_vi": "PEACE-ful nhấn âm tiết 1."
+    },
+    {
+     "id": "C",
+     "text": "harvest",
+     "error_code": "P-STRESS",
+     "feedback_vi": "HAR-vest nhấn âm tiết 1."
+    },
+    {
+     "id": "D",
+     "text": "relax"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "re-LAX nhấn âm tiết 2; ba từ còn lại nhấn âm tiết 1."
+  },
+  {
+   "id": "DX-Q0005",
+   "unit": 1,
+   "skill": "vocab",
+   "type": "mcq",
+   "topic": "V-COLL",
+   "difficulty": 1,
+   "prompt": "My sister loves ______ bracelets for her friends.",
+   "options": [
+    {
+     "id": "A",
+     "text": "taking",
+     "error_code": "V-COLL",
+     "feedback_vi": "take bracelets nghĩa là lấy vòng tay, không phải làm vòng tay."
+    },
+    {
+     "id": "B",
+     "text": "doing",
+     "error_code": "V-COLL",
+     "feedback_vi": "Làm đồ thủ công nói là make bracelets, không dùng do."
+    },
+    {
+     "id": "C",
+     "text": "playing",
+     "error_code": "V-COLL",
+     "feedback_vi": "play không đi với bracelets."
+    },
+    {
+     "id": "D",
+     "text": "making"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "make bracelets = làm vòng tay. Sau love có thể dùng V-ing."
+  },
+  {
+   "id": "DX-Q0006",
+   "unit": 1,
+   "skill": "vocab",
+   "type": "mcq",
+   "topic": "V-MEAN",
+   "difficulty": 1,
+   "prompt": "We often ______ with our friends at the shopping centre at weekends.",
+   "options": [
+    {
+     "id": "A",
+     "text": "hang up",
+     "error_code": "V-MEAN",
+     "feedback_vi": "hang up nghĩa là cúp máy, hoặc treo lên."
+    },
+    {
+     "id": "B",
+     "text": "hang out"
+    },
+    {
+     "id": "C",
+     "text": "hang off",
+     "error_code": "V-MEAN",
+     "feedback_vi": "hang off không có nghĩa đi chơi."
+    },
+    {
+     "id": "D",
+     "text": "hang on",
+     "error_code": "V-MEAN",
+     "feedback_vi": "hang on nghĩa là chờ một chút."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "hang out with friends = đi chơi với bạn bè."
+  },
+  {
+   "id": "DX-Q0007",
+   "unit": 2,
+   "skill": "vocab",
+   "type": "mcq",
+   "topic": "V-MEAN",
+   "difficulty": 1,
+   "prompt": "In autumn, farmers ______ the rice in the paddy fields.",
+   "options": [
+    {
+     "id": "A",
+     "text": "herd",
+     "error_code": "V-MEAN",
+     "feedback_vi": "herd là chăn dắt gia súc."
+    },
+    {
+     "id": "B",
+     "text": "harvest"
+    },
+    {
+     "id": "C",
+     "text": "harm",
+     "error_code": "V-MEAN",
+     "feedback_vi": "harm là làm hại."
+    },
+    {
+     "id": "D",
+     "text": "invest",
+     "error_code": "V-MEAN",
+     "feedback_vi": "invest là đầu tư."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "harvest the rice = gặt lúa, thu hoạch lúa."
+  },
+  {
+   "id": "DX-Q0008",
+   "unit": 2,
+   "skill": "vocab",
+   "type": "mcq",
+   "topic": "V-MEAN",
+   "difficulty": 2,
+   "prompt": "The villagers were very ______. They invited us into their homes and gave us tea.",
+   "options": [
+    {
+     "id": "A",
+     "text": "hospitable"
+    },
+    {
+     "id": "B",
+     "text": "historical",
+     "error_code": "V-MEAN",
+     "feedback_vi": "historical là thuộc về lịch sử."
+    },
+    {
+     "id": "C",
+     "text": "harmful",
+     "error_code": "V-MEAN",
+     "feedback_vi": "harmful là có hại, ngược nghĩa câu."
+    },
+    {
+     "id": "D",
+     "text": "hospital",
+     "error_code": "V-FORM",
+     "feedback_vi": "hospital là bệnh viện (danh từ), không mô tả người."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "hospitable = hiếu khách. Câu sau giải thích: mời vào nhà, mời trà."
+  },
+  {
+   "id": "DX-Q0009",
+   "unit": 3,
+   "skill": "vocab",
+   "type": "mcq",
+   "topic": "V-FORM",
+   "difficulty": 2,
+   "prompt": "Many teenagers feel ______ before exams.",
+   "options": [
+    {
+     "id": "A",
+     "text": "stress",
+     "error_code": "V-FORM",
+     "feedback_vi": "Sau feel cần tính từ; stress là danh từ hoặc động từ."
+    },
+    {
+     "id": "B",
+     "text": "stressful",
+     "error_code": "V-FORM",
+     "feedback_vi": "stressful mô tả sự việc gây căng thẳng; người cảm thấy căng thẳng là stressed."
+    },
+    {
+     "id": "C",
+     "text": "stressing",
+     "error_code": "V-FORM",
+     "feedback_vi": "Sau feel cần tính từ chỉ cảm xúc: stressed."
+    },
+    {
+     "id": "D",
+     "text": "stressed"
+    }
+   ],
+   "answer": {
+    "option": "D"
+   },
+   "explanation_vi": "feel + tính từ -ed (cảm xúc của người): feel stressed."
+  },
+  {
+   "id": "DX-Q0010",
+   "unit": 4,
+   "skill": "vocab",
+   "type": "mcq",
+   "topic": "V-MEAN",
+   "difficulty": 1,
+   "prompt": "The Ede people live in long ______ houses made of wood and bamboo.",
+   "options": [
+    {
+     "id": "A",
+     "text": "stilt"
+    },
+    {
+     "id": "B",
+     "text": "step",
+     "error_code": "V-MEAN",
+     "feedback_vi": "step là bậc thang, không dùng để gọi loại nhà này."
+    },
+    {
+     "id": "C",
+     "text": "stone",
+     "error_code": "V-MEAN",
+     "feedback_vi": "Nhà làm bằng gỗ và tre, không phải bằng đá."
+    },
+    {
+     "id": "D",
+     "text": "steel",
+     "error_code": "V-MEAN",
+     "feedback_vi": "steel là thép."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "stilt house = nhà sàn."
+  },
+  {
+   "id": "DX-Q0011",
+   "unit": 5,
+   "skill": "vocab",
+   "type": "mcq",
+   "topic": "V-MEAN",
+   "difficulty": 1,
+   "prompt": "It is a ______ in Viet Nam to give lucky money to children at Tet.",
+   "options": [
+    {
+     "id": "A",
+     "text": "culture",
+     "error_code": "V-COLL",
+     "feedback_vi": "Không nói \"a culture to do something\"; phong tục là custom."
+    },
+    {
+     "id": "B",
+     "text": "costume",
+     "error_code": "V-MEAN",
+     "feedback_vi": "costume là trang phục; đọc gần giống custom."
+    },
+    {
+     "id": "C",
+     "text": "custom"
+    },
+    {
+     "id": "D",
+     "text": "customer",
+     "error_code": "V-MEAN",
+     "feedback_vi": "customer là khách hàng."
+    }
+   ],
+   "answer": {
+    "option": "C"
+   },
+   "explanation_vi": "custom = phong tục. It is a custom to + V."
+  },
+  {
+   "id": "DX-Q0012",
+   "unit": 1,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-GER",
+   "difficulty": 1,
+   "prompt": "Nam enjoys ______ comic books in his free time.",
+   "options": [
+    {
+     "id": "A",
+     "text": "reads",
+     "error_code": "G-GER",
+     "feedback_vi": "Sau enjoy dùng V-ing, không chia động từ."
+    },
+    {
+     "id": "B",
+     "text": "reading"
+    },
+    {
+     "id": "C",
+     "text": "to read",
+     "error_code": "G-GER",
+     "feedback_vi": "Sau enjoy dùng V-ing."
+    },
+    {
+     "id": "D",
+     "text": "read",
+     "error_code": "G-GER",
+     "feedback_vi": "Sau enjoy dùng V-ing."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "enjoy + V-ing."
+  },
+  {
+   "id": "DX-Q0013",
+   "unit": 1,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-GER",
+   "difficulty": 2,
+   "prompt": "I prefer ______ at home to going out on rainy days.",
+   "options": [
+    {
+     "id": "A",
+     "text": "to stay",
+     "error_code": "G-GER",
+     "feedback_vi": "Cấu trúc prefer A to B: hai vế đều dùng V-ing (staying … to going)."
+    },
+    {
+     "id": "B",
+     "text": "stay",
+     "error_code": "G-GER",
+     "feedback_vi": "Sau prefer trong cấu trúc prefer … to … dùng V-ing."
+    },
+    {
+     "id": "C",
+     "text": "staying"
+    },
+    {
+     "id": "D",
+     "text": "stayed",
+     "error_code": "G-TENSE",
+     "feedback_vi": "Câu nói về sở thích chung, không dùng quá khứ."
+    }
+   ],
+   "answer": {
+    "option": "C"
+   },
+   "explanation_vi": "prefer + V-ing + to + V-ing."
+  },
+  {
+   "id": "DX-Q0014",
+   "unit": 2,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-COMP",
+   "difficulty": 2,
+   "prompt": "People in the countryside live ______ than people in the city.",
+   "options": [
+    {
+     "id": "A",
+     "text": "most peacefully",
+     "error_code": "G-COMP",
+     "feedback_vi": "Có than nên dùng so sánh hơn (more), không dùng so sánh nhất."
+    },
+    {
+     "id": "B",
+     "text": "more peacefully"
+    },
+    {
+     "id": "C",
+     "text": "more peaceful",
+     "error_code": "V-FORM",
+     "feedback_vi": "Bổ nghĩa cho động từ live cần trạng từ: peacefully."
+    },
+    {
+     "id": "D",
+     "text": "peacefuller",
+     "error_code": "G-COMP",
+     "feedback_vi": "Tính từ, trạng từ dài không thêm -er; dùng more."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "So sánh hơn của trạng từ dài: more + trạng từ + than."
+  },
+  {
+   "id": "DX-Q0015",
+   "unit": 2,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-COMP",
+   "difficulty": 1,
+   "prompt": "My grandfather gets up ______ than me.",
+   "options": [
+    {
+     "id": "A",
+     "text": "earlier"
+    },
+    {
+     "id": "B",
+     "text": "early",
+     "error_code": "G-COMP",
+     "feedback_vi": "Có than nên cần dạng so sánh hơn."
+    },
+    {
+     "id": "C",
+     "text": "more early",
+     "error_code": "G-COMP",
+     "feedback_vi": "early là trạng từ ngắn: so sánh hơn là earlier."
+    },
+    {
+     "id": "D",
+     "text": "earliest",
+     "error_code": "G-COMP",
+     "feedback_vi": "Có than nên dùng so sánh hơn, không dùng so sánh nhất."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "early → earlier (đổi y thành i, thêm -er)."
+  },
+  {
+   "id": "DX-Q0016",
+   "unit": 3,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-CLAUSE",
+   "difficulty": 1,
+   "prompt": "I wanted to go out, ______ I had to finish my homework.",
+   "options": [
+    {
+     "id": "A",
+     "text": "and",
+     "error_code": "G-CLAUSE",
+     "feedback_vi": "and nối hai ý cùng chiều; ở đây hai ý trái ngược."
+    },
+    {
+     "id": "B",
+     "text": "but"
+    },
+    {
+     "id": "C",
+     "text": "so",
+     "error_code": "G-CLAUSE",
+     "feedback_vi": "so chỉ kết quả; hai ý ở đây trái ngược nhau."
+    },
+    {
+     "id": "D",
+     "text": "or",
+     "error_code": "G-CLAUSE",
+     "feedback_vi": "or chỉ sự lựa chọn."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "Hai ý trái ngược nối bằng but."
+  },
+  {
+   "id": "DX-Q0017",
+   "unit": 3,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-CLAUSE",
+   "difficulty": 2,
+   "prompt": "Lan felt very tired; ______, she went to bed early.",
+   "options": [
+    {
+     "id": "A",
+     "text": "therefore"
+    },
+    {
+     "id": "B",
+     "text": "although",
+     "error_code": "G-CLAUSE",
+     "feedback_vi": "although đứng đầu mệnh đề phụ, không đứng sau dấu chấm phẩy như thế này."
+    },
+    {
+     "id": "C",
+     "text": "because",
+     "error_code": "G-CLAUSE",
+     "feedback_vi": "because chỉ nguyên nhân; vế sau là kết quả."
+    },
+    {
+     "id": "D",
+     "text": "however",
+     "error_code": "G-CLAUSE",
+     "feedback_vi": "however chỉ ý trái ngược; đi ngủ sớm là kết quả của việc mệt."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "; therefore, + kết quả."
+  },
+  {
+   "id": "DX-Q0018",
+   "unit": 4,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-WH",
+   "difficulty": 1,
+   "prompt": "– ______ do the Hmong people celebrate their New Year? – In December.",
+   "options": [
+    {
+     "id": "A",
+     "text": "When"
+    },
+    {
+     "id": "B",
+     "text": "Where",
+     "error_code": "V-MEAN",
+     "feedback_vi": "Where hỏi nơi chốn; câu trả lời In December là thời gian."
+    },
+    {
+     "id": "C",
+     "text": "Why",
+     "error_code": "V-MEAN",
+     "feedback_vi": "Why hỏi lý do."
+    },
+    {
+     "id": "D",
+     "text": "What",
+     "error_code": "V-MEAN",
+     "feedback_vi": "What không hỏi thời điểm như câu trả lời này."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "Câu trả lời là thời gian (In December) → hỏi bằng When."
+  },
+  {
+   "id": "DX-Q0019",
+   "unit": 4,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-NOUN",
+   "difficulty": 1,
+   "prompt": "There isn't much ______ in the fridge.",
+   "options": [
+    {
+     "id": "A",
+     "text": "apples",
+     "error_code": "G-NOUN",
+     "feedback_vi": "much đi với danh từ không đếm được; apples đếm được."
+    },
+    {
+     "id": "B",
+     "text": "rice"
+    },
+    {
+     "id": "C",
+     "text": "bananas",
+     "error_code": "G-NOUN",
+     "feedback_vi": "much đi với danh từ không đếm được; bananas đếm được."
+    },
+    {
+     "id": "D",
+     "text": "eggs",
+     "error_code": "G-NOUN",
+     "feedback_vi": "much đi với danh từ không đếm được; eggs đếm được."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "much + danh từ không đếm được; many + danh từ đếm được số nhiều."
+  },
+  {
+   "id": "DX-Q0020",
+   "unit": 5,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-ART",
+   "difficulty": 1,
+   "prompt": "My family always has ______ big meal on New Year's Eve.",
+   "options": [
+    {
+     "id": "A",
+     "text": "an",
+     "error_code": "G-ART",
+     "feedback_vi": "big bắt đầu bằng phụ âm /b/ nên dùng a."
+    },
+    {
+     "id": "B",
+     "text": "many",
+     "error_code": "G-NOUN",
+     "feedback_vi": "many đi với danh từ số nhiều; meal ở đây số ít."
+    },
+    {
+     "id": "C",
+     "text": "a"
+    },
+    {
+     "id": "D",
+     "text": "much",
+     "error_code": "G-NOUN",
+     "feedback_vi": "much đi với danh từ không đếm được; meal đếm được."
+    }
+   ],
+   "answer": {
+    "option": "C"
+   },
+   "explanation_vi": "a + danh từ đếm được số ít bắt đầu bằng phụ âm: a big meal."
+  },
+  {
+   "id": "DX-Q0021",
+   "unit": 5,
+   "skill": "grammar",
+   "type": "mcq",
+   "topic": "G-ART",
+   "difficulty": 1,
+   "prompt": "______ sun rises in the east.",
+   "options": [
+    {
+     "id": "A",
+     "text": "An",
+     "error_code": "G-ART",
+     "feedback_vi": "Mặt trời là vật duy nhất nên dùng the."
+    },
+    {
+     "id": "B",
+     "text": "The"
+    },
+    {
+     "id": "C",
+     "text": "A",
+     "error_code": "G-ART",
+     "feedback_vi": "Mặt trời là vật duy nhất nên dùng the."
+    },
+    {
+     "id": "D",
+     "text": "Some",
+     "error_code": "G-ART",
+     "feedback_vi": "Mặt trời là vật duy nhất nên dùng the."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "Dùng the với vật duy nhất: the sun, the moon, the earth."
+  },
+  {
+   "id": "DX-Q0022",
+   "unit": 2,
+   "skill": "reading",
+   "type": "true_false",
+   "topic": "R-DETAIL",
+   "difficulty": 1,
+   "passage_id": "DX-R1",
+   "prompt": "Hoa's parents work in the paddy fields.",
+   "options": [
+    {
+     "id": "A",
+     "text": "True"
+    },
+    {
+     "id": "B",
+     "text": "False",
+     "error_code": "R-DETAIL",
+     "feedback_vi": "Bài nói mỗi sáng bố mẹ Hoa ra đồng lúa."
+    }
+   ],
+   "answer": {
+    "option": "A"
+   },
+   "explanation_vi": "Every morning, my parents go to the paddy fields.",
+   "evidence": "my parents go to the paddy fields"
+  },
+  {
+   "id": "DX-Q0023",
+   "unit": 2,
+   "skill": "reading",
+   "type": "true_false",
+   "topic": "R-DETAIL",
+   "difficulty": 1,
+   "passage_id": "DX-R1",
+   "prompt": "Hoa goes to school by bus.",
+   "options": [
+    {
+     "id": "A",
+     "text": "True",
+     "error_code": "R-DETAIL",
+     "feedback_vi": "Hoa đi học bằng xe đạp (by bike)."
+    },
+    {
+     "id": "B",
+     "text": "False"
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "I go to school by bike.",
+   "evidence": "I go to school by bike"
+  },
+  {
+   "id": "DX-Q0024",
+   "unit": 1,
+   "skill": "reading",
+   "type": "mcq",
+   "topic": "R-DETAIL",
+   "difficulty": 1,
+   "passage_id": "DX-R1",
+   "prompt": "What does Hoa enjoy doing in her free time?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Playing folk games",
+     "error_code": "R-DETAIL",
+     "feedback_vi": "Trò chơi dân gian là việc cả nhà làm vào chiều mùng Một Tết."
+    },
+    {
+     "id": "B",
+     "text": "Helping her grandmother make bamboo baskets"
+    },
+    {
+     "id": "C",
+     "text": "Visiting her grandparents",
+     "error_code": "R-DETAIL",
+     "feedback_vi": "Thăm ông bà là việc làm vào ngày đầu Tết."
+    },
+    {
+     "id": "D",
+     "text": "Riding her bike in the city",
+     "error_code": "R-DETAIL",
+     "feedback_vi": "Hoa đi xe đạp tới trường, không nói là sở thích."
+    }
+   ],
+   "answer": {
+    "option": "B"
+   },
+   "explanation_vi": "In my free time, I enjoy helping my grandmother make bamboo baskets.",
+   "evidence": "I enjoy helping my grandmother make bamboo baskets"
+  },
+  {
+   "id": "DX-Q0025",
+   "unit": 5,
+   "skill": "reading",
+   "type": "short_answer",
+   "topic": "R-DETAIL",
+   "difficulty": 1,
+   "passage_id": "DX-R1",
+   "prompt": "What do the children receive on the first day of Tet? (Trả lời không quá 2 từ)",
+   "answer": {
+    "accepted": [
+     "lucky money",
+     "money"
+    ]
+   },
+   "error_code": "R-DETAIL",
+   "explanation_vi": "We wear new clothes, and the children receive lucky money.",
+   "evidence": "the children receive lucky money"
+  }
+ ]
+}

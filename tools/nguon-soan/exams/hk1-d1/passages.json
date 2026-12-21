@@ -1,0 +1,31 @@
+[
+{"id":"HK1D1-L1","unit":0,"kind":"listening","level":"C","title":"A trip to Ha Giang","genre":"dialogue",
+ "speakers":[{"id":"minh","name":"Minh","voice":"male"},{"id":"laura","name":"Laura","voice":"female"}],
+ "lines":[
+ {"speaker":"minh","text":"Hi Laura. How was your trip to Ha Giang?"},
+ {"speaker":"laura","text":"It was amazing! We stayed with a Hmong family for three nights."},
+ {"speaker":"minh","text":"What did you do there?"},
+ {"speaker":"laura","text":"In the morning, we helped them feed the pigs and the chickens. In the afternoon, the mother taught me how to embroider. It's harder than I thought!"},
+ {"speaker":"minh","text":"Did you try the local food?"},
+ {"speaker":"laura","text":"Yes. We ate corn cakes and drank hot ginger tea every evening."},
+ {"speaker":"minh","text":"Sounds great. Was it cold?"},
+ {"speaker":"laura","text":"Very cold at night, about eight degrees. But the family was so hospitable. They lent me a thick blanket."},
+ {"speaker":"minh","text":"Would you go back?"},
+ {"speaker":"laura","text":"Definitely. I'm going to visit them again next summer with my sister."}],
+ "glossary":[{"word":"embroider","meaning_vi":"thêu"},{"word":"corn cake","meaning_vi":"bánh ngô"},{"word":"ginger","meaning_vi":"gừng"},{"word":"blanket","meaning_vi":"cái chăn"}],
+ "question_ids":[]},
+{"id":"HK1D1-R1","unit":0,"kind":"reading","level":"C","title":"Teenagers and free time","genre":"article","lines":[
+ {"text":"Nowadays, many teenagers spend their free time (31) ______ the Internet. They chat with friends, play games and watch videos. However, too much screen time is not good (32) ______ their health."},
+ {"text":"Experts say teenagers should spend more time (33) ______. For example, they can play sports, help their parents (34) ______ the housework, or join a club at school. If teenagers (35) ______ a balanced lifestyle, they will feel happier and study better."}],
+ "glossary":[{"word":"screen time","meaning_vi":"thời gian dùng màn hình"},{"word":"balanced","meaning_vi":"cân bằng"}],
+ "question_ids":[]},
+{"id":"HK1D1-R2","unit":0,"kind":"reading","level":"C","title":"An email from Linh","genre":"email","lines":[
+ {"text":"Dear Emma,"},
+ {"text":"Last month, my class went on a trip to a Tay village in Lang Son. We stayed in a stilt house for two days. The house was made of wood and bamboo, and the space under the floor was used for keeping tools and firewood."},
+ {"text":"The family was very hospitable. The grandmother showed us how to weave colourful cloth, and the grandfather played a musical instrument called the tinh. I tried to play it, but it was not easy at all! In the evening, we sat around the fire and listened to old stories."},
+ {"text":"Life in the village is simpler than life in Ha Noi. People get up early and work in the fields all day. There is no shopping centre, but there is a busy market every Sunday morning."},
+ {"text":"I really want to go back next year. Have you ever stayed with a family in the countryside? Write back soon."},
+ {"text":"Love, Linh"}],
+ "glossary":[{"word":"stilt house","meaning_vi":"nhà sàn"},{"word":"firewood","meaning_vi":"củi"},{"word":"musical instrument","meaning_vi":"nhạc cụ"}],
+ "question_ids":[]}
+]

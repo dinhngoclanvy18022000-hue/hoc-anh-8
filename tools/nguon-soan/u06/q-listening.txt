@@ -1,0 +1,183 @@
+@ U06-Q0160 | listening | mcq | L-GIST | 1 | passage=U06-LA
+What are Mai and Tom mainly talking about?
+* Life in Mai's grandparents' village
+- Tom's family trips to big cities | L-GIST | Chuyến đi của gia đình Tom chỉ được nhắc một câu ở cuối, không phải ý chính.
+- Playing football in the city | L-GIST | Tom chỉ nhắc chuyện đá bóng để giải thích vì sao ít rời thành phố.
+- How to make crafts from bamboo | L-GIST | Đồ thủ công bằng tre chỉ là một việc bà Mai làm.
+# Cả bài là Tom hỏi và Mai kể về cuộc sống ở làng của ông bà.
+
+@ U06-Q0161 | listening | mcq | L-DETAIL | 1 | passage=U06-LA
+How often does Mai visit her grandparents?
+* Once a month
+- Every weekend | L-DETAIL | Every weekend là lúc Tom đi đá bóng. Em nghe lẫn lời hai người.
+- Twice a year | L-DETAIL | Twice a year là số lần gia đình Tom đi xa.
+- Every summer | L-DETAIL | Bài không nói Mai chỉ về vào mùa hè.
+ev: I go there once a month.
+# Mai nói: I go there once a month.
+
+@ U06-Q0162 | listening | mcq | L-NUM | 2 | passage=U06-LA
+What time do her grandparents usually get up?
+* 5:00
+- 5:30 | L-NUM | Half past five (5:30) là giờ ông bà ăn sáng, không phải giờ dậy.
+- 6:00 | L-NUM | Sáu giờ là lúc Mai dậy.
+- 4:30 | L-NUM | Bài không nhắc 4:30 (half past four).
+ev: My grandparents get up at five o'clock
+# Ông bà dậy lúc five o'clock để ra đồng.
+
+@ U06-Q0163 | listening | true_false | L-DETAIL | 1 | passage=U06-LA
+Mai's grandmother makes crafts from bamboo.
+* True
+- False | L-DETAIL | Mai nói buổi chiều bà làm đồ thủ công bằng tre.
+ev: my grandma makes crafts from bamboo
+# In the afternoon, my grandma makes crafts from bamboo.
+
+@ U06-Q0164 | listening | true_false | L-DETAIL | 1 | passage=U06-LA
+Mai's grandparents use smartphones to talk to their neighbours.
+- True | L-DETAIL | Ông bà không dùng điện thoại thông minh, nên nói chuyện trực tiếp với hàng xóm.
+* False
+ev: They don't use smartphones, so they talk to their neighbours a lot.
+# They don't use smartphones, so they talk to their neighbours a lot.
+
+@ U06-Q0165 | listening | gap_fill | L-DETAIL | 1 | passage=U06-LA
+Mai's grandpa looks after the ______. (1 từ)
+= chickens
+! L-DETAIL
+~ chicken | L-ENDING | Gần đúng, nhưng bài nói số nhiều chickens: em nghe sót âm cuối /z/.
+~ kitchen | L-DETAIL | Nghe nhầm từ gần âm. Ông chăm đàn gà: chickens.
+ev: my grandpa looks after the chickens
+# my grandpa looks after the chickens.
+
+@ U06-Q0166 | listening | gap_fill | L-NUM | 2 | passage=U06-LB
+People in the village have practised weaving for more than ______ years. (số hoặc chữ)
+= three hundred || 300
+! L-NUM
+~ thirty | L-NUM | Bài nói three hundred (300), không phải thirty (30).
+~ three | L-NUM | Bài nói three hundred years.
+ev: more than three hundred years
+# more than three hundred years = hơn 300 năm.
+
+@ U06-Q0167 | listening | mcq | L-NUM | 2 | passage=U06-LB
+How many families still weave today?
+* About forty
+- About fourteen | L-NUM | forty /ˈfɔːti/ nhấn âm đầu; fourteen /ˌfɔːˈtiːn/ nhấn âm sau. Bài nói forty.
+- About four hundred | L-NUM | Bài nói about forty families.
+- About three hundred | L-NUM | Ba trăm là số năm làng làm nghề dệt.
+ev: only about forty families still weave
+# Today, only about forty families still weave.
+
+@ U06-Q0168 | listening | mcq | L-DETAIL | 1 | passage=U06-LB
+Why have many young people left the village?
+* To work in the city
+- To study weaving | L-DETAIL | Bài nói họ lên thành phố làm việc.
+- To visit other villages | L-DETAIL | Bài nói họ lên thành phố làm việc.
+- To sell scarves | L-DETAIL | Khăn là thứ các bà dệt, không phải lý do người trẻ rời làng.
+ev: many young people have moved to the city to work
+# many young people have moved to the city to work.
+
+@ U06-Q0169 | listening | gap_fill | L-DETAIL | 1 | passage=U06-LB
+In the second workshop, an old craftsman will show visitors how to make crafts from ______. (1 từ)
+= bamboo
+! L-DETAIL
+ev: how to make crafts from bamboo
+# In the second, an old craftsman will show you how to make crafts from bamboo.
+
+@ U06-Q0170 | listening | gap_fill | L-NUM | 1 | passage=U06-LB
+Lunch will be at ______. (giờ)
+= twelve o'clock || 12 o'clock || 12:00 || 12.00 || twelve || 12 || noon || midday
+! L-NUM
+~ two o'clock | L-NUM | Bài nói twelve o'clock (12 giờ).
+ev: Lunch will be at twelve o'clock
+# Lunch will be at twelve o'clock in the community house.
+
+@ U06-Q0171 | listening | mcq | L-DETAIL | 2 | passage=U06-LB
+What should visitors do before they take photos inside a family's home?
+* Ask the family first
+- Pay some money | L-DETAIL | Bài không nói phải trả tiền.
+- Wait until lunch | L-DETAIL | Bữa trưa không liên quan đến việc chụp ảnh.
+- Ask the guide | L-DETAIL | Phải hỏi chính gia đình đó (ask them first).
+ev: if you want to take photos inside a family's home, ask them first
+# if you want to take photos inside a family's home, ask them first.
+
+@ U06-Q0172 | listening | true_false | L-DETAIL | 1 | passage=U06-LC
+The class will have online lessons because the school is repairing the classrooms.
+* True
+- False | L-DETAIL | Linh nói lớp học online vì trường đang sửa phòng học.
+ev: because the school is repairing the classrooms
+# our class will have online lessons next week because the school is repairing the classrooms.
+
+@ U06-Q0173 | listening | true_false | L-DETAIL | 2 | passage=U06-LC
+When the class studies online, Nam won't need to get up early to catch the bus.
+* True
+- False | L-DETAIL | Nam nói: I can study at home, and I don't need to get up early to catch the bus.
+ev: I don't need to get up early to catch the bus
+# Học online thì Nam học ở nhà, không cần dậy sớm bắt xe buýt.
+
+@ U06-Q0174 | listening | true_false | L-DETAIL | 1 | passage=U06-LC
+Linh prefers online classes to offline classes.
+- True | L-DETAIL | Linh nói: I prefer offline classes.
+* False
+ev: But I prefer offline classes.
+# Linh thích học trực tiếp (offline) hơn.
+
+@ U06-Q0175 | listening | mcq | L-DETAIL | 1 | passage=U06-LC
+When will the teacher answer messages?
+* Every evening
+- Every morning | L-DETAIL | Nam nói every evening.
+- On Friday | L-DETAIL | Thứ Sáu là ngày có bài kiểm tra online.
+- At the weekend | L-DETAIL | Cuối tuần được nhắc khi nói về bài tập về nhà.
+ev: Our teacher will answer messages every evening.
+# Our teacher will answer messages every evening.
+
+@ U06-Q0176 | listening | mcq | L-DETAIL | 2 | passage=U06-LC
+What will happen if the students get good marks in the test?
+* They won't have homework at the weekend.
+- They will have an offline test. | L-DETAIL | Bài kiểm tra là online, vào thứ Sáu.
+- They will watch the recordings. | L-DETAIL | Xem bản ghi là giải pháp khi mạng chậm.
+- They will go back to school on Friday. | L-DETAIL | Bài không nói điều này.
+ev: If we get good marks, we won't have homework at the weekend.
+# If we get good marks, we won't have homework at the weekend.
+
+@ U06-Q0177 | listening | mcq | L-NUM | 1 | passage=U06-LT | test=1
+How many habits does Mr Brown talk about?
+* Four
+- Three | L-NUM | Thầy nói four habits và kể đủ First, Second, Third, Finally.
+- Five | L-NUM | Thầy nói four habits.
+- Two | L-NUM | Thầy nói four habits.
+ev: four habits for a healthy lifestyle
+# today I'd like to share four habits for a healthy lifestyle.
+
+@ U06-Q0178 | listening | gap_fill | L-NUM | 2 | passage=U06-LT | test=1
+Students need ______ hours of sleep every night. (ghi khoảng, ví dụ: 5 to 7)
+= eight to ten || 8 to 10 || 8-10 || eight-ten || 8 - 10
+! L-NUM
+~ eight | L-NUM | Thầy nói eight to ten hours (8 đến 10 giờ).
+~ ten | L-NUM | Thầy nói eight to ten hours (8 đến 10 giờ).
+ev: eight to ten hours of sleep every night
+# Students your age need eight to ten hours of sleep every night.
+
+@ U06-Q0179 | listening | mcq | L-DETAIL | 1 | passage=U06-LT | test=1
+What will happen if students eat a good breakfast?
+* They will feel more awake in class.
+- They will sleep better at night. | L-DETAIL | Thầy nói ăn sáng giúp tỉnh táo trong lớp.
+- They won't need exercise. | L-DETAIL | Tập thể dục là thói quen riêng thứ ba.
+- They will get up earlier. | L-DETAIL | Bài không nói điều này.
+ev: If you eat a good breakfast, you will feel more awake in class.
+# If you eat a good breakfast, you will feel more awake in class.
+
+@ U06-Q0180 | listening | gap_fill | L-NUM | 1 | passage=U06-LT | test=1
+Try to do at least ______ minutes of exercise every day. (số)
+= thirty || 30
+! L-NUM
+~ thirteen | L-NUM | thirty (30) nhấn âm đầu THIR-ty; thirteen (13) nhấn âm sau thir-TEEN.
+~ 13 | L-NUM | thirty (30) nhấn âm đầu THIR-ty; thirteen (13) nhấn âm sau thir-TEEN.
+ev: at least thirty minutes of exercise every day
+# Try to do at least thirty minutes of exercise every day.
+
+@ U06-Q0181 | listening | mcq | L-DETAIL | 1 | passage=U06-LT | test=1
+What does Mr Brown suggest doing at nine o'clock?
+* Putting your phone in another room
+- Watching one more video | L-DETAIL | Thầy khuyên không xem video tới nửa đêm.
+- Going cycling | L-DETAIL | Đạp xe là ví dụ cho việc tập thể dục.
+- Eating a snack | L-DETAIL | Bài không nói về ăn vặt.
+ev: put your phone in another room at nine o'clock
+# put your phone in another room at nine o'clock and read a book.

@@ -1,0 +1,229 @@
+@ U06-Q0001 | vocab | mcq | V-U06 | 1 | lesson=U06-V005
+Rice is the ______ food of many Asian countries.
+* staple
+- stable | V-MEAN | stable nghĩa là 'ổn định', đọc gần giống staple nhưng khác nghĩa.
+- simple | V-MEAN | simple là 'đơn giản', không đi với food để chỉ lương thực chính.
+- special | V-COLL | special food là 'món đặc biệt', không phải món ăn hằng ngày.
+# staple food là lương thực chính, thứ ăn hằng ngày. Với người Việt, đó là cơm.
+
+@ U06-Q0002 | vocab | word_form | V-FAMILY | 2 | lesson=U06-V004 | hint=DEPEND
+Online learning helps students become more ______.
+= independent
+! V-FORM
+~ dependent | V-FORM | dependent là 'phụ thuộc', ngược nghĩa câu. Học trực tuyến giúp tự lập hơn, nên cần thêm in-.
+~ independence | V-FORM | Sau become more cần tính từ; independence là danh từ.
+# Sau become more cần một tính từ. Họ từ: depend (v) → dependent (adj) → independent (adj, nghĩa ngược lại).
+
+@ U06-Q0006 | vocab | mcq | V-U06 | 1 | lesson=U06-V009
+In Japan, people usually ______ each other by bowing.
+* greet
+- interact | V-MEAN | interact là tương tác, đi với with; không mang nghĩa chào hỏi.
+- serve | V-MEAN | serve là phục vụ, dọn món ăn.
+- maintain | V-MEAN | maintain là duy trì, gìn giữ.
+# greet each other = chào nhau. by bowing = bằng cách cúi đầu.
+
+@ U06-Q0007 | vocab | mcq | V-U06 | 1 | lesson=U06-V022
+In the past, some Inuit families lived in ______ when they went hunting.
+* igloos
+- dogsleds | V-MEAN | dogsled là xe trượt tuyết chó kéo, dùng để đi lại, không phải chỗ ở.
+- mushers | V-MEAN | musher là người điều khiển xe chó kéo.
+- stalls | V-MEAN | stall là quầy hàng, sạp bán đồ.
+# igloo là nhà tuyết mái vòm. Người Inuit dựng igloo để ở tạm khi đi săn.
+
+@ U06-Q0008 | vocab | mcq | V-U06 | 1 | lesson=U06-V021
+A ______ is a person who drives a dogsled.
+* musher
+- weaver | V-MEAN | weaver là thợ dệt.
+- native | V-MEAN | native là người bản địa, không nói về nghề lái xe.
+- nomad | V-MEAN | nomad là người du mục.
+# musher = người điều khiển xe trượt tuyết chó kéo. Đuôi -er chỉ người làm việc gì.
+
+@ U06-Q0009 | vocab | mcq | V-U06 | 2 | lesson=U06-V003
+Mongolian herders have a ______ lifestyle. They move their tents several times a year.
+* nomadic
+- native | V-MEAN | native là bản địa, không nói tới việc di chuyển chỗ ở.
+- tribal | V-MEAN | tribal là thuộc bộ lạc, không mang nghĩa di chuyển.
+- independent | V-MEAN | independent là tự lập, độc lập.
+# Câu sau giải thích: họ chuyển lều nhiều lần trong năm, nên lối sống là du mục (nomadic).
+
+@ U06-Q0010 | vocab | mcq | V-U06 | 2 | lesson=U06-V002
+Many young people want to ______ the old crafts of their village so that they don't disappear.
+* revive
+- review | V-MEAN | review là ôn lại, xem lại; đọc gần giống revive nhưng khác nghĩa.
+- receive | V-MEAN | receive là nhận được.
+- remove | V-MEAN | remove là bỏ đi, ngược với ý giữ nghề.
+# revive = làm sống lại. Nghề cũ sắp mất thì người ta cố làm nó sống lại.
+
+@ U06-Q0011 | vocab | word_form | V-FAMILY | 2 | lesson=U06-V018 | hint=WEAVE
+Weaving is a traditional craft in my village, and many families still teach ______ to their children.
+= weaving
+! V-FORM
+~ weave | V-FORM | Sau teach cần danh từ chỉ môn, nghề: weaving.
+~ weaver | V-FORM | weaver là người thợ dệt; ở đây ta dạy nghề dệt.
+# teach + danh từ (môn, nghề): teach weaving = dạy nghề dệt.
+
+@ U06-Q0012 | vocab | word_form | V-FAMILY | 2 | lesson=U06-V014 | hint=INTERACT
+Face-to-face ______ is important for teenagers.
+= interaction
+! V-FORM
+~ interact | V-FORM | Chủ ngữ của câu cần danh từ; interact là động từ.
+~ interactive | V-FORM | interactive là tính từ (có tính tương tác); chủ ngữ cần danh từ.
+# Chủ ngữ cần danh từ: interact (v) → interaction (n).
+
+@ U06-Q0013 | vocab | word_form | V-FAMILY | 2 | lesson=U06-V023 | hint=TRADITION
+We should learn about the ______ greetings of other countries.
+= traditional
+! V-FORM
+~ tradition | V-FORM | Trước danh từ greetings cần tính từ: traditional.
+~ traditionally | V-FORM | traditionally là trạng từ, không đứng trước danh từ.
+# Tính từ đứng trước danh từ: the traditional greetings.
+
+@ U06-Q0014 | vocab | word_form | V-FAMILY | 2 | lesson=U06-V027 | hint=EXPERIENCE
+My uncle is an ______ musher. He has driven dogsleds for twenty years.
+= experienced
+! V-FORM
+~ experience | V-FORM | Trước danh từ musher cần tính từ: experienced (có kinh nghiệm).
+# an experienced musher = người lái xe chó kéo có kinh nghiệm.
+
+@ U06-Q0015 | vocab | word_form | V-FAMILY | 3 | lesson=U06-V004 | hint=INDEPENDENT
+My sister lives ______ in a small flat in the city.
+= independently
+! V-FORM
+~ independent | V-FORM | Bổ nghĩa cho động từ lives cần trạng từ: independently.
+~ independence | V-FORM | independence là danh từ; ở đây cần trạng từ bổ nghĩa cho lives.
+# Động từ + trạng từ: lives independently = sống tự lập.
+
+@ U06-Q0016 | vocab | gap_fill | V-U06 | 1 | lesson=U06-V029
+Write the missing words: Pho and banh mi are popular ______ in Viet Nam. (thức ăn đường phố)
+= street food || street foods
+! V-SPELL
+~ streetfood | V-SPELL | Viết tách hai từ: street food.
+# street food = thức ăn đường phố, viết thành hai từ.
+
+@ U06-Q0017 | vocab | mcq | V-COLL | 2 | lesson=U06-V001
+My family ______ the tradition of eating together every Sunday.
+* maintains
+- revives | V-MEAN | revive là làm sống lại điều đã mất; truyền thống này vẫn đang diễn ra hằng tuần.
+- greets | V-MEAN | greet là chào hỏi.
+- serves | V-COLL | serve là phục vụ món ăn; không nói serve a tradition.
+# maintain a tradition = giữ gìn một truyền thống đang có.
+
+@ U06-Q0018 | vocab | mcq | V-U06 | 1 | lesson=U06-V013
+Students can ______ with their teachers by email or in online chats.
+* interact
+- greet | V-MEAN | greet là chào; không đi với with như thế này.
+- impact | V-FORM | impact thường là danh từ (sự tác động); câu cần động từ có nghĩa giao tiếp.
+- serve | V-MEAN | serve là phục vụ.
+# interact with someone = giao tiếp, tương tác với ai.
+
+@ U06-Q0019 | vocab | mcq | V-U06 | 1 | lesson=U06-V007
+My little brother has a bad ______: he bites his nails.
+* habit
+- hobby | V-MEAN | hobby là sở thích, không ai gọi cắn móng tay là sở thích.
+- lifestyle | V-MEAN | lifestyle là cả lối sống, rộng hơn một việc nhỏ hay làm.
+- impact | V-MEAN | impact là sự tác động.
+# a bad habit = một thói quen xấu.
+
+@ U06-Q0020 | vocab | mcq | V-U06 | 1 | lesson=U06-V027
+– How was your trip to Sa Pa? – Great! It was an amazing ______.
+* experience
+- experiment | V-MEAN | experiment là thí nghiệm.
+- expert | V-MEAN | expert là chuyên gia.
+- experienced | V-FORM | experienced là tính từ; sau an amazing cần danh từ.
+# an amazing experience = một trải nghiệm tuyệt vời.
+
+@ U06-Q0021 | vocab | mcq | V-COLL | 2 | lesson=U06-V030
+My family moved to Ha Noi last year, and we needed time to ______ city life.
+* adapt to
+- adopt to | V-MEAN | adopt là nhận nuôi hoặc áp dụng, không phải thích nghi.
+- adapt with | V-PREP | adapt đi với giới từ to.
+- adapt on | V-PREP | adapt đi với giới từ to.
+# adapt to something = thích nghi với điều gì.
+
+@ U06-Q0022 | vocab | mcq | V-FAMILY | 2 | lesson=U06-V010
+Shaking hands is the most common ______ in business meetings.
+* greeting
+- greet | V-FORM | greet là động từ; sau the most common cần danh từ.
+- greeted | V-FORM | greeted là động từ quá khứ; ở đây cần danh từ.
+- greeter | V-FORM | greeter là người đứng chào khách, không phải cách chào.
+# the most common greeting = cách chào phổ biến nhất.
+
+@ U06-Q0023 | vocab | mcq | V-COLL | 2 | lesson=U06-V017
+English is not his ______ language. He learnt it at school.
+* native
+- tribal | V-MEAN | tribal là thuộc bộ lạc.
+- nomadic | V-MEAN | nomadic là du mục.
+- traditional | V-COLL | Tiếng mẹ đẻ nói là native language, không nói traditional language.
+# native language = tiếng mẹ đẻ, ngôn ngữ nói từ khi sinh ra.
+
+@ U06-Q0024 | vocab | mcq | V-U06 | 1 | lesson=U06-V025
+I prefer ______ classes because I can meet my friends at school.
+* offline
+- online | V-MEAN | Học online thì không gặp bạn ở trường.
+- remote | V-MEAN | remote classes là học từ xa, không gặp bạn ở trường.
+- Internet | V-FORM | Internet là danh từ, không dùng để mô tả lớp học như vậy.
+# offline classes = lớp học trực tiếp, gặp nhau ở trường.
+
+@ U06-Q0025 | vocab | mcq | V-U06 | 1 | lesson=U06-V020 | test=1
+In the past, the Inuit travelled across the ice by ______.
+* dogsled
+- igloo | V-MEAN | igloo là nhà tuyết, không phải phương tiện đi lại.
+- musher | V-MEAN | musher là người lái xe chó kéo, không phải phương tiện.
+- stall | V-MEAN | stall là quầy hàng.
+# travel by dogsled = đi bằng xe trượt tuyết chó kéo.
+
+@ U06-Q0026 | vocab | mcq | V-FAMILY | 2 | lesson=U06-V016 | test=1
+The tourists watched a ______ dance by people in traditional costumes.
+* tribal
+- tribe | V-FORM | tribe là danh từ; trước dance cần tính từ tribal.
+- nomad | V-FORM | nomad là danh từ chỉ người du mục, không đứng trước dance theo cách này.
+- staple | V-MEAN | staple là chủ yếu, cơ bản; không mô tả điệu nhảy.
+# tribal dance = điệu nhảy của bộ lạc.
+
+@ U06-Q0027 | vocab | mcq | V-COLL | 2 | lesson=U06-V015 | test=1
+Doctors say that sleep has a big ______ on students' marks.
+* impact
+- habit | V-MEAN | habit là thói quen; không nói have a habit on.
+- experience | V-COLL | experience là trải nghiệm; không đi với on như thế này.
+- greeting | V-MEAN | greeting là lời chào.
+# have an impact on something = có tác động đến điều gì.
+
+@ U06-Q0028 | vocab | word_form | V-FAMILY | 2 | lesson=U06-V004 | test=1 | hint=DEPEND
+Children in the village learn to be ______ at a young age.
+= independent
+! V-FORM
+~ dependent | V-FORM | dependent là phụ thuộc, ngược với ý học cách tự lập.
+~ independence | V-FORM | Sau be cần tính từ; independence là danh từ.
+# be + tính từ: be independent = tự lập.
+
+@ U06-Q0029 | vocab | mcq | V-U06 | 1 | lesson=U06-V028 | test=1
+The restaurant ______ local dishes like sticky rice and grilled fish.
+* serves
+- greets | V-MEAN | greet là chào hỏi, không đi với món ăn.
+- maintains | V-MEAN | maintain là duy trì.
+- interacts | V-MEAN | interact là tương tác.
+# serve dishes = phục vụ, bán các món ăn.
+
+@ U06-Q0030 | vocab | word_form | V-FAMILY | 2 | lesson=U06-V014 | test=1 | hint=INTERACT
+Video calls make ______ with relatives who live far away easier.
+= interaction
+! V-FORM
+~ interact | V-FORM | Sau make cần danh từ làm tân ngữ; interact là động từ.
+~ interactive | V-FORM | interactive là tính từ; ở đây cần danh từ.
+# make + danh từ + tính từ: make interaction easier = làm cho việc giao tiếp dễ hơn.
+
+@ U06-Q0085 | vocab | mcq | V-COLL | 1 | lesson=U06-V012
+People in big cities are often ______ a hurry.
+* in
+- on | V-PREP | Cụm cố định là in a hurry.
+- at | V-PREP | Cụm cố định là in a hurry.
+- with | V-PREP | Cụm cố định là in a hurry.
+# be in a hurry = vội vàng.
+
+@ U06-Q0086 | vocab | mcq | V-COLL | 1 | lesson=U06-V015
+Technology has a big impact ______ the lifestyle of teenagers.
+* on
+- to | V-PREP | impact đi với on, không đi với to.
+- in | V-PREP | impact đi với on.
+- with | V-PREP | impact đi với on.
+# have an impact on = có tác động đến.

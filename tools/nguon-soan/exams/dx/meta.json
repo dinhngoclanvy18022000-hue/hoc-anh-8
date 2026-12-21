@@ -1,0 +1,13 @@
+{
+  "id": "DX",
+  "file": "chan-doan.json",
+  "title_vi": "Bài chẩn đoán đầu vào (Unit 1–5)",
+  "intro_vi": "25 câu, không tính điểm, không giới hạn giờ. Làm một lần để app biết em còn hổng phần nào.",
+  "minutes": 0,
+  "sections": [
+    {"id": "P", "title": "I. Pronunciation", "intro_vi": "Chọn từ có phần gạch chân phát âm khác, hoặc trọng âm khác."},
+    {"id": "V", "title": "II. Vocabulary", "intro_vi": "Chọn từ đúng."},
+    {"id": "G", "title": "III. Grammar", "intro_vi": "Chọn đáp án đúng."},
+    {"id": "R", "title": "IV. Reading", "intro_vi": "Đọc đoạn văn rồi trả lời.", "passage_id": "DX-R1"}
+  ]
+}

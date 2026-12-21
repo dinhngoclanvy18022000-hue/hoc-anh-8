@@ -1,0 +1,7 @@
+{
+  "name": "hoc-anh-8",
+  "private": true,
+  "type": "module",
+  "description": "Tệp này chỉ để chạy kiểm thử (node tests/run.js). App không cần cài gì.",
+  "scripts": { "test": "node tests/run.js" }
+}

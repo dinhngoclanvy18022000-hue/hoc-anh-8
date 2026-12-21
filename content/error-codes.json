@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "rule_exam_weight": "1.5 cho nhóm chiếm nhiều câu trong đề 45 câu (từ vựng, ngữ pháp, đọc); 1 cho nhóm còn lại",
+  "codes": [
+    { "code": "V-MEAN", "group": "Từ vựng", "name_vi": "Sai nghĩa", "explain_vi": "Chọn hoặc dùng từ không đúng nghĩa trong ngữ cảnh, hay gặp với từ gần âm, gần nghĩa.", "wrong": "Rice is the stable food of Viet Nam.", "right": "Rice is the staple food of Viet Nam.", "exam_weight": 1.5 },
+    { "code": "V-SPELL", "group": "Từ vựng", "name_vi": "Sai chính tả", "explain_vi": "Viết sai chữ cái của một từ đã biết.", "wrong": "maintainance", "right": "maintenance", "exam_weight": 1.5 },
+    { "code": "V-FORM", "group": "Từ vựng", "name_vi": "Sai dạng từ", "explain_vi": "Dùng sai từ loại (danh, động, tính, trạng từ) trong họ từ.", "wrong": "a danger flood", "right": "a dangerous flood", "exam_weight": 1.5 },
+    { "code": "V-COLL", "group": "Từ vựng", "name_vi": "Sai kết hợp từ", "explain_vi": "Ghép hai từ không đi với nhau trong tiếng Anh.", "wrong": "do a mistake", "right": "make a mistake", "exam_weight": 1.5 },
+    { "code": "V-PREP", "group": "Từ vựng", "name_vi": "Sai giới từ đi kèm", "explain_vi": "Dùng sai giới từ đi sau động từ, tính từ hoặc danh từ.", "wrong": "independent on his parents", "right": "independent of his parents", "exam_weight": 1.5 },
+
+    { "code": "G-TENSE", "group": "Ngữ pháp", "name_vi": "Sai thì", "explain_vi": "Dùng thì không hợp với thời điểm hoặc dấu hiệu trong câu.", "wrong": "Yesterday I go to the market.", "right": "Yesterday I went to the market.", "exam_weight": 1.5 },
+    { "code": "G-SVA", "group": "Ngữ pháp", "name_vi": "Hòa hợp chủ ngữ – động từ", "explain_vi": "Động từ không khớp số ít, số nhiều với chủ ngữ.", "wrong": "People is friendly.", "right": "People are friendly.", "exam_weight": 1.5 },
+    { "code": "G-ART", "group": "Ngữ pháp", "name_vi": "Sai mạo từ", "explain_vi": "Dùng sai, thiếu hoặc thừa a/an/the.", "wrong": "She is an university student.", "right": "She is a university student.", "exam_weight": 1.5 },
+    { "code": "G-NOUN", "group": "Ngữ pháp", "name_vi": "Danh từ đếm được, số nhiều", "explain_vi": "Thêm -s cho danh từ không đếm được, hoặc quên -s ở danh từ số nhiều.", "wrong": "many informations", "right": "a lot of information", "exam_weight": 1.5 },
+    { "code": "G-GER", "group": "Ngữ pháp", "name_vi": "V-ing hay to V", "explain_vi": "Chọn sai dạng động từ đi sau động từ, giới từ hoặc cụm cố định.", "wrong": "in the habit to cook", "right": "in the habit of cooking", "exam_weight": 1.5 },
+    { "code": "G-COMP", "group": "Ngữ pháp", "name_vi": "Sai so sánh", "explain_vi": "Sai dạng so sánh hơn, so sánh nhất của tính từ, trạng từ.", "wrong": "He runs more fast than me.", "right": "He runs faster than me.", "exam_weight": 1.5 },
+    { "code": "G-REP", "group": "Ngữ pháp", "name_vi": "Sai câu tường thuật", "explain_vi": "Không lùi thì, không đổi đại từ hoặc trạng từ, giữ trật tự câu hỏi.", "wrong": "She asked where did I live.", "right": "She asked where I lived.", "exam_weight": 1.5 },
+    { "code": "G-COND", "group": "Ngữ pháp", "name_vi": "Sai câu điều kiện", "explain_vi": "Dùng sai thì ở mệnh đề If hoặc mệnh đề chính.", "wrong": "If it will rain, we stay home.", "right": "If it rains, we will stay home.", "exam_weight": 1.5 },
+    { "code": "G-CLAUSE", "group": "Ngữ pháp", "name_vi": "Sai mệnh đề, câu ghép", "explain_vi": "Nối mệnh đề sai, dùng will sau when/before/after, câu thiếu mệnh đề chính.", "wrong": "When I will finish, I will call you.", "right": "When I finish, I will call you.", "exam_weight": 1.5 },
+    { "code": "G-ORDER", "group": "Ngữ pháp", "name_vi": "Sai trật tự từ", "explain_vi": "Đặt sai vị trí trạng từ, tính từ hoặc trợ động từ.", "wrong": "She always is late.", "right": "She is always late.", "exam_weight": 1.5 },
+    { "code": "G-PREP", "group": "Ngữ pháp", "name_vi": "Sai giới từ thời gian, nơi chốn", "explain_vi": "Dùng sai in/on/at chỉ thời gian hoặc nơi chốn.", "wrong": "on the morning", "right": "in the morning", "exam_weight": 1.5 },
+    { "code": "G-PRON", "group": "Ngữ pháp", "name_vi": "Sai đại từ", "explain_vi": "Dùng sai đại từ nhân xưng, tính từ sở hữu hoặc đại từ sở hữu.", "wrong": "This book is my.", "right": "This book is mine.", "exam_weight": 1.5 },
+
+    { "code": "P-END", "group": "Phát âm", "name_vi": "Bỏ âm cuối", "explain_vi": "Không phát âm phụ âm cuối như /s/, /t/, /k/, /d/ khiến người nghe hiểu sai.", "wrong": "nói 'like' thành 'lai'", "right": "/laɪk/ có âm /k/ cuối", "exam_weight": 1 },
+    { "code": "P-VOWEL", "group": "Phát âm", "name_vi": "Nguyên âm dài – ngắn", "explain_vi": "Không phân biệt nguyên âm dài và ngắn.", "wrong": "full đọc như fool", "right": "full /fʊl/ – fool /fuːl/", "exam_weight": 1 },
+    { "code": "P-STRESS", "group": "Phát âm", "name_vi": "Sai trọng âm", "explain_vi": "Nhấn sai âm tiết hoặc chọn sai từ có trọng âm khác trong đề.", "wrong": "NO-ma-dic", "right": "no-MAD-ic", "exam_weight": 1 },
+    { "code": "P-CLUSTER", "group": "Phát âm", "name_vi": "Cụm phụ âm", "explain_vi": "Thêm nguyên âm vào giữa cụm phụ âm hoặc bỏ bớt phụ âm.", "wrong": "street đọc thành 'sơ-trít'", "right": "/striːt/", "exam_weight": 1 },
+    { "code": "P-TH", "group": "Phát âm", "name_vi": "Âm /θ/ và /ð/", "explain_vi": "Đọc th thành /t/, /d/ hoặc /s/, /z/.", "wrong": "think đọc thành 'tink'", "right": "/θɪŋk/", "exam_weight": 1 },
+
+    { "code": "L-GIST", "group": "Nghe", "name_vi": "Không nắm ý chính", "explain_vi": "Trả lời sai câu hỏi về chủ đề hoặc mục đích bài nghe.", "wrong": "Chọn chi tiết phụ làm ý chính", "right": "Nghe phần mở đầu và kết thúc để tìm ý chính", "exam_weight": 1 },
+    { "code": "L-DETAIL", "group": "Nghe", "name_vi": "Sai chi tiết", "explain_vi": "Nghe nhầm thông tin cụ thể như nơi chốn, lý do, hoạt động.", "wrong": "Chọn 'by bus' khi bài nói 'by bike'", "right": "Nghe kỹ từ khóa sau câu hỏi", "exam_weight": 1 },
+    { "code": "L-NUM", "group": "Nghe", "name_vi": "Sai số, tên riêng", "explain_vi": "Nghe nhầm số, ngày tháng, giờ hoặc tên riêng.", "wrong": "fifteen nghe thành fifty", "right": "fifteen /fɪfˈtiːn/ nhấn sau; fifty /ˈfɪfti/ nhấn trước", "exam_weight": 1 },
+    { "code": "L-ENDING", "group": "Nghe", "name_vi": "Thiếu đuôi khi chép", "explain_vi": "Chép thiếu -s, -ed, -ing do không nghe âm cuối.", "wrong": "walk", "right": "walked", "exam_weight": 1 },
+
+    { "code": "R-DETAIL", "group": "Đọc", "name_vi": "Sai chi tiết", "explain_vi": "Không tìm đúng câu chứa thông tin cụ thể trong bài.", "wrong": "Chọn đáp án có từ giống bài nhưng nghĩa khác", "right": "Tìm câu bằng chứng rồi mới chọn", "exam_weight": 1.5 },
+    { "code": "R-MAIN", "group": "Đọc", "name_vi": "Không nắm ý chính", "explain_vi": "Chọn sai tiêu đề hoặc ý chính của đoạn, của bài.", "wrong": "Chọn tiêu đề chỉ nói về một đoạn", "right": "Chọn tiêu đề bao quát cả bài", "exam_weight": 1.5 },
+    { "code": "R-INFER", "group": "Đọc", "name_vi": "Sai suy luận", "explain_vi": "Không suy ra được điều bài ngụ ý hoặc thái độ người viết.", "wrong": "Chọn điều bài không ngụ ý", "right": "Dựa vào câu bằng chứng để suy luận", "exam_weight": 1.5 },
+    { "code": "R-NG", "group": "Đọc", "name_vi": "Nhầm Sai với Không có thông tin", "explain_vi": "Chọn 'Sai' khi bài không nhắc tới, hoặc ngược lại.", "wrong": "Bài không nói, em chọn False", "right": "Bài không nói thì chọn Not Given", "exam_weight": 1.5 },
+
+    { "code": "W-TASK", "group": "Viết", "name_vi": "Chưa đúng yêu cầu đề", "explain_vi": "Lạc đề, thiếu ý được yêu cầu, hoặc sai độ dài.", "wrong": "Đề hỏi bất lợi, bài chỉ nêu lợi ích", "right": "Trả lời đúng và đủ các ý đề hỏi", "exam_weight": 1 },
+    { "code": "W-ORG", "group": "Viết", "name_vi": "Bố cục", "explain_vi": "Thiếu câu chủ đề, câu kết, hoặc ý sắp xếp lộn xộn.", "wrong": "Mở đầu bằng ví dụ, không có câu chủ đề", "right": "Câu chủ đề → ý hỗ trợ → ví dụ → câu kết", "exam_weight": 1 },
+    { "code": "W-LINK", "group": "Viết", "name_vi": "Từ nối", "explain_vi": "Thiếu từ nối hoặc dùng từ nối sai quan hệ ý.", "wrong": "I like it. But it is expensive, so I buy it.", "right": "I like it. However, it is expensive, so I rarely buy it.", "exam_weight": 1 },
+    { "code": "W-PUNCT", "group": "Viết", "name_vi": "Dấu câu, viết hoa", "explain_vi": "Thiếu dấu chấm, viết thường đầu câu hoặc chữ I.", "wrong": "i think it is good", "right": "I think it is good.", "exam_weight": 1 },
+    { "code": "W-L1", "group": "Viết", "name_vi": "Dịch từng chữ từ tiếng Việt", "explain_vi": "Câu theo trật tự, cách nói tiếng Việt nên không tự nhiên hoặc sai.", "wrong": "I very like it.", "right": "I like it very much.", "exam_weight": 1 }
+  ]
+}

@@ -1,0 +1,81 @@
+@ U06-Q0190 | writing | reorder | W-SENT | 1 | set=WRITE
+lifestyle / very / is / my grandparents' / simple
+= My grandparents' lifestyle is very simple.
+! G-ORDER
+# S + be + very + tính từ: My grandparents' lifestyle is very simple.
+
+@ U06-Q0191 | writing | combine | W-SENT | 1 | set=WRITE | hint=so
+Many people are in a hurry. They eat street food for breakfast.
+= Many people are in a hurry, so they eat street food for breakfast. || Many people are in a hurry so they eat street food for breakfast.
+! G-CLAUSE
+~ Many people are in a hurry, because they eat street food for breakfast. | G-CLAUSE | Đề yêu cầu dùng so (vì vậy). because làm sai quan hệ nguyên nhân – kết quả.
+# Mệnh đề 1, so + mệnh đề 2 (kết quả). Có dấu phẩy trước so.
+
+@ U06-Q0192 | writing | combine | W-SENT | 1 | set=WRITE | hint=but
+Online learning is useful. Students cannot interact face to face.
+= Online learning is useful, but students cannot interact face to face. || Online learning is useful but students cannot interact face to face. || Online learning is useful, but students can't interact face to face.
+! G-CLAUSE
+# Hai ý trái ngược nối bằng but, thường có dấu phẩy trước but.
+
+@ U06-Q0193 | writing | transform | W-SENT | 2 | set=WRITE | hint=in the habit of
+My grandfather usually gets up early.
+= My grandfather is in the habit of getting up early.
+! G-GER
+~ My grandfather is in the habit of get up early. | G-GER | Sau of dùng V-ing: getting up.
+~ My grandfather is in the habit to get up early. | G-GER | Cụm đúng là in the habit of + V-ing.
+# usually + V = be in the habit of + V-ing.
+
+@ U06-Q0194 | writing | short_answer | W-SENT | 1 | set=WRITE
+Viết câu tiếng Anh: "Em rất thích món ăn đường phố."
+= I really like street food. || I like street food very much. || I love street food. || I really love street food. || I like street food a lot.
+! W-L1
+~ I very like street food. | W-L1 | Tiếng Anh không nói very like. Dùng I really like hoặc I like ... very much.
+~ I like very much street food. | G-ORDER | very much đứng cuối câu: I like street food very much.
+# 'rất thích' = really like / like ... very much / love.
+
+@ U06-Q0195 | writing | reorder | W-SENT | 1 | set=WRITE
+a big impact / technology / has / on / our lives
+= Technology has a big impact on our lives.
+! G-ORDER
+# S + has + a big impact + on + O.
+
+@ U06-Q0196 | writing | combine | W-SENT | 2 | set=WRITE | hint=because
+The Inuit teach their children to build igloos. They want to keep their traditions.
+= The Inuit teach their children to build igloos because they want to keep their traditions. || Because they want to keep their traditions, the Inuit teach their children to build igloos.
+! G-CLAUSE
+~ The Inuit teach their children to build igloos, so they want to keep their traditions. | G-CLAUSE | so chỉ kết quả, làm đảo ngược quan hệ. Muốn giữ truyền thống là nguyên nhân: dùng because.
+# because + nguyên nhân.
+
+@ U06-Q0197 | writing | combine | W-SENT | 2 | set=WRITE | hint=If
+Students learn online. They will become more independent.
+= If students learn online, they will become more independent. || Students will become more independent if they learn online. || If students learn online, they'll become more independent.
+! G-COND
+~ If students will learn online, they will become more independent. | G-COND | Mệnh đề If không dùng will.
+# If + hiện tại đơn, S + will + V.
+
+@ U06-Q0198 | writing | short_answer | W-SENT | 2 | set=WRITE
+Viết câu tiếng Anh: "Ông bà em có thói quen dậy sớm."
+= My grandparents are in the habit of getting up early. || My grandparents have a habit of getting up early. || My grandparents have the habit of getting up early. || My grandparents usually get up early. || My grandparents always get up early.
+! W-L1
+~ My grandparents have habit get up early. | W-L1 | Dịch từng chữ. Dùng be in the habit of + V-ing.
+~ My grandparents are in the habit of get up early. | G-GER | Sau of dùng V-ing: getting up.
+# có thói quen làm gì = be in the habit of + V-ing.
+
+@ U06-Q0199 | writing | reorder | W-SENT | 2 | test=1
+will / if / we / it / stay at home / rains
+= If it rains, we will stay at home. || We will stay at home if it rains. || If it rains we will stay at home.
+! G-ORDER
+# If + S + V, S + will + V.
+
+@ U06-Q0200 | writing | combine | W-SENT | 2 | test=1 | hint=because
+My sister prefers learning offline. She can talk to her friends.
+= My sister prefers learning offline because she can talk to her friends. || Because she can talk to her friends, my sister prefers learning offline.
+! G-CLAUSE
+# because + nguyên nhân.
+
+@ U06-Q0201 | writing | transform | W-SENT | 3 | test=1 | hint=greet
+People in Japan usually bow when they meet each other.
+= People in Japan usually greet each other by bowing. || People in Japan usually greet each other with a bow. || In Japan, people usually greet each other by bowing. || In Japan, people usually greet each other with a bow.
+! V-COLL
+~ People in Japan usually greet each other by bow. | G-GER | Sau giới từ by dùng V-ing: by bowing.
+# greet each other by bowing / with a bow = chào nhau bằng cách cúi đầu.

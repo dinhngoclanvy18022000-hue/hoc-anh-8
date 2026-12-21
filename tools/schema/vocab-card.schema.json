@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "vocab-card.schema.json",
+  "title": "Thẻ từ",
+  "description": "Một mục từ vựng trong app. Gốc từ chỉ hiển thị khi confidence là A hoặc B.",
+  "type": "object",
+  "required": ["id", "unit", "core", "word", "pos", "ipa", "stress", "meaning_vi", "definition_en", "origin", "family", "collocations", "examples"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^U(0[1-9]|1[0-2])-V[0-9]{3}$", "description": "Ví dụ U06-V001" },
+    "unit": { "type": "integer", "minimum": 1, "maximum": 12 },
+    "core": { "type": "boolean", "description": "true: từ trọng tâm SGK; false: từ mở rộng" },
+    "word": { "type": "string", "minLength": 1 },
+    "pos": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": { "enum": ["n", "v", "adj", "adv", "phr", "prep", "conj", "pron"] }
+    },
+    "ipa": {
+      "type": "object", "required": ["uk"], "additionalProperties": false,
+      "properties": {
+        "uk": { "type": "string", "pattern": "^/.+/$", "description": "IPA Anh–Anh như SGK" },
+        "us": { "type": "string", "pattern": "^/.+/$", "description": "Chỉ ghi khi khác Anh–Anh" }
+      }
+    },
+    "stress": { "type": "string", "pattern": "^([a-z]+-)*[A-Z]+(-[a-z]+)*$", "description": "Âm tiết nhấn viết hoa, các âm tiết nối bằng dấu gạch: in-de-PEN-dent" },
+    "meaning_vi": { "type": "array", "minItems": 1, "maxItems": 2, "items": { "type": "string", "minLength": 1 } },
+    "definition_en": { "type": "string", "minLength": 1, "description": "Câu tiếng Anh đơn giản, tối đa 12 từ (script kiểm tra số từ)" },
+    "origin": {
+      "type": "object", "required": ["confidence"], "additionalProperties": false,
+      "properties": {
+        "confidence": { "enum": ["A", "B", "C"], "description": "A: nguồn rõ, hiển thị đủ; B: nguồn rõ nhưng đã giản lược; C: không hiển thị câu chuyện gốc từ" },
+        "parts": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object", "required": ["form", "type", "meaning_vi"], "additionalProperties": false,
+            "properties": {
+              "form": { "type": "string" },
+              "type": { "enum": ["prefix", "root", "suffix"] },
+              "meaning_vi": { "type": "string" }
+            }
+          }
+        },
+        "source_language": { "type": "string" },
+        "story_vi": { "type": "string", "description": "1–2 câu kể nguồn gốc cho học sinh" },
+        "related": {
+          "type": "array",
+          "items": {
+            "type": "object", "required": ["word", "meaning_vi"], "additionalProperties": false,
+            "properties": {
+              "word": { "type": "string" },
+              "meaning_vi": { "type": "string" },
+              "unit": { "type": "integer", "minimum": 1, "maximum": 12 }
+            }
+          }
+        },
+        "source_url": { "type": "string", "pattern": "^https://" }
+      },
+      "if": { "properties": { "confidence": { "enum": ["A", "B"] } } },
+      "then": { "required": ["parts", "source_language", "story_vi", "source_url"] }
+    },
+    "family": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["word", "pos", "meaning_vi"], "additionalProperties": false,
+        "properties": {
+          "word": { "type": "string" },
+          "pos": { "enum": ["n", "v", "adj", "adv"] },
+          "meaning_vi": { "type": "string" }
+        }
+      }
+    },
+    "collocations": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "examples": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {
+        "type": "object", "required": ["en", "vi", "context"], "additionalProperties": false,
+        "properties": {
+          "en": { "type": "string" },
+          "vi": { "type": "string" },
+          "context": { "enum": ["unit", "daily"] }
+        }
+      }
+    },
+    "common_error": {
+      "type": "object", "required": ["vi", "code"], "additionalProperties": false,
+      "properties": {
+        "vi": { "type": "string", "description": "Lỗi hay gặp của người Việt" },
+        "code": { "type": "string", "description": "Mã lỗi trong error-codes.json" }
+      }
+    }
+  },
+  "additionalProperties": false
+}

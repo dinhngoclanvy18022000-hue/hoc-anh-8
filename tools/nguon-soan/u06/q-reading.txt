@@ -1,0 +1,216 @@
+@ U06-Q0120 | reading | true_false | R-DETAIL | 1 | passage=U06-RA
+The family moves their tent to find fresh grass for their animals.
+* True
+- False | R-DETAIL | Đoạn 1 nói rõ họ chuyển lều để tìm cỏ tươi cho đàn gia súc.
+ev: they move it three or four times a year to find fresh grass for their animals
+# Đoạn 1: họ chuyển lều 3–4 lần mỗi năm để tìm cỏ tươi.
+
+@ U06-Q0121 | reading | true_false | R-DETAIL | 1 | passage=U06-RA
+The children in the family do not help with the animals.
+- True | R-DETAIL | Đoạn 2 nói bọn trẻ giúp bố mẹ chăm cừu và ngựa.
+* False
+ev: The children help their parents look after the sheep and horses.
+# Bọn trẻ có giúp chăm cừu và ngựa, nên câu này Sai.
+
+@ U06-Q0122 | reading | true_false | R-INFER | 2 | passage=U06-RA
+The family buys most of their clothes from a shop.
+- True | R-INFER | Gần lều không có cửa hàng nào; bà tự may quần áo ấm.
+* False
+ev: There is no shop near the ger, so the family makes many things by hand.
+# Không có cửa hàng gần đó; gia đình tự làm nhiều thứ bằng tay, bà may quần áo.
+
+@ U06-Q0123 | reading | short_answer | R-DETAIL | 1 | passage=U06-RA
+What is the family's staple food? (Trả lời không quá 3 từ)
+= milk and meat || meat and milk
+! R-DETAIL
+~ milk tea | R-DETAIL | Trà sữa nóng là thứ họ mời khách; lương thực chính là sữa và thịt.
+ev: Milk and meat are their staple food
+# Đoạn 2: Milk and meat are their staple food.
+
+@ U06-Q0124 | reading | short_answer | R-DETAIL | 1 | passage=U06-RA
+How many times a year does the family move their tent? (Trả lời không quá 4 từ)
+= three or four times || 3 or 4 times || three or four || 3 or 4 || 3-4 times || 3-4
+! R-DETAIL
+ev: three or four times a year
+# Đoạn 1: three or four times a year.
+
+@ U06-Q0125 | reading | mcq | R-MAIN | 2 | passage=U06-RA
+What is the text mainly about?
+* A visit to a family with a very different lifestyle
+- How to build a ger | R-MAIN | Bài chỉ nhắc ger là cái lều, không hướng dẫn cách dựng.
+- Why Mongolia has a lot of grass | R-MAIN | Cỏ chỉ là lý do gia đình chuyển lều, không phải ý chính.
+- The eldest son's mobile phone | R-MAIN | Chiếc điện thoại chỉ là một chi tiết ở đoạn cuối.
+# Cả bài kể về một tuần sống cùng gia đình du mục và lối sống khác biệt của họ.
+
+@ U06-Q0126 | reading | mcq | R-DETAIL | 1 | passage=U06-RB
+In the past, how did the Inuit travel across the ice?
+* by dogsled
+- by snowmobile | R-DETAIL | Xe trượt tuyết gắn máy chỉ xuất hiện ngày nay (đoạn 4).
+- on foot only | R-DETAIL | Bài không nói họ chỉ đi bộ.
+- by boat | R-DETAIL | Bài không nhắc đến thuyền.
+ev: they travelled across the ice by dogsled
+# Đoạn 1: they travelled across the ice by dogsled.
+
+@ U06-Q0127 | reading | mcq | R-DETAIL | 2 | passage=U06-RB
+According to paragraph 2, an igloo ______.
+* stayed warm inside even in very cold weather
+- took many weeks to build | R-DETAIL | Bài nói igloo có thể dựng xong trong vài giờ.
+- was the family's home all year | R-DETAIL | Họ chỉ ở igloo một thời gian ngắn khi đi săn.
+- was made of animal skin | R-DETAIL | igloo làm từ khối tuyết cứng; da thú dùng để làm đồ thủ công.
+ev: it stayed warm inside even when it was minus 40 degrees outside
+# Đoạn 2: bên trong vẫn ấm dù ngoài trời âm 40 độ.
+
+@ U06-Q0128 | reading | mcq | R-INFER | 2 | passage=U06-RB
+The word "revive" in paragraph 4 is closest in meaning to ______.
+* bring back
+- forget | R-INFER | Các cộng đồng đang cố gắng giữ truyền thống, không phải quên đi.
+- sell | R-INFER | Câu không nói về việc bán.
+- change completely | R-INFER | Họ muốn đưa truyền thống trở lại, không thay đổi hoàn toàn.
+ev: many communities are working hard to revive their traditions
+# revive = làm sống lại, đưa trở lại (bring back).
+
+@ U06-Q0129 | reading | mcq | R-MAIN | 2 | passage=U06-RB
+What is the passage mainly about?
+* How the Inuit lifestyle has changed and how they keep their traditions
+- How to build an igloo in a few hours | R-MAIN | Cách dựng igloo chỉ là một chi tiết.
+- Dogsled races in many countries | R-MAIN | Đua xe chó kéo chỉ được nhắc ở đoạn cuối.
+- Schools and hospitals in the Arctic | R-MAIN | Trường học, bệnh viện chỉ được nhắc một lần ở đoạn 4.
+# Bài so sánh lối sống xưa và nay của người Inuit, và việc họ làm sống lại truyền thống.
+
+@ U06-Q0130 | reading | true_false_ng | R-DETAIL | 1 | passage=U06-RB
+A good musher could find the way home in bad weather.
+* True
+- False | R-DETAIL | Đoạn 3 nói người lái giỏi tìm được đường về trong bão tuyết.
+- Not given | R-NG | Bài có nói điều này ở đoạn 3, nên không phải Không có thông tin.
+ev: could find the way home in a snowstorm
+# Đoạn 3: could find the way home in a snowstorm (bão tuyết là thời tiết xấu).
+
+@ U06-Q0131 | reading | true_false_ng | R-NG | 3 | passage=U06-RB
+Most Inuit children today can build an igloo by themselves.
+- True | R-NG | Bài chỉ nói người lớn tuổi dạy trẻ cách dựng igloo, không nói phần lớn trẻ đã tự dựng được.
+- False | R-NG | Bài không nói trẻ không làm được. Không có thông tin để kết luận Sai.
+* Not given
+ev: elders teach them how to build an igloo
+# Bài chỉ nói người lớn tuổi dạy trẻ; không có thông tin về việc bao nhiêu trẻ tự dựng được igloo.
+
+@ U06-Q0132 | reading | gap_fill | R-DETAIL | 1 | passage=U06-RB
+Today, snowmobiles have taken the place of ______. (1 từ trong bài)
+= dogsleds || dogsled
+! R-DETAIL
+ev: snowmobiles have taken the place of dogsleds
+# Đoạn 4: snowmobiles have taken the place of dogsleds.
+
+@ U06-Q0133 | reading | gap_fill | R-DETAIL | 1 | passage=U06-RB
+Children learn the Inuit ______ at school. (1 từ trong bài)
+= language
+! R-DETAIL
+ev: Children learn the Inuit language at school
+# Đoạn 4: Children learn the Inuit language at school.
+
+@ U06-Q0134 | reading | mcq | R-DETAIL | 1 | passage=U06-RC
+What did the writer's grandmother do in the evenings when she was fourteen?
+* She talked with her neighbours.
+- She watched television. | R-DETAIL | Làng của bà không có ti vi.
+- She used a computer. | R-DETAIL | Bà chưa từng thấy máy tính.
+- She did her homework online. | R-DETAIL | Thời đó chưa có Internet ở làng bà.
+ev: spent her evenings talking with neighbours
+# Đoạn 1: spent her evenings talking with neighbours.
+
+@ U06-Q0135 | reading | mcq | R-INFER | 2 | passage=U06-RC
+The word "impact" in paragraph 2 is closest in meaning to ______.
+* effect
+- price | R-INFER | Câu nói công nghệ ảnh hưởng đến cách sống, không nói về giá.
+- problem | R-INFER | impact có thể tốt hoặc xấu; đoạn 3 còn nêu ưu điểm, nên không chỉ là vấn đề.
+- speed | R-INFER | Câu không nói về tốc độ.
+ev: technology has a huge impact on how young people live
+# impact = tác động, ảnh hưởng (effect).
+
+@ U06-Q0136 | reading | mcq | R-DETAIL | 2 | passage=U06-RC
+According to paragraph 3, why do many teenagers become more independent?
+* They have to plan their own study time.
+- They live far from their relatives. | R-DETAIL | Đoạn 3 nói các bạn giữ liên lạc với họ hàng ở xa, không phải lý do tự lập.
+- They spend three hours online. | R-DETAIL | Ba giờ online được nhắc ở đoạn 2, không phải lý do tự lập.
+- Their parents work in the fields. | R-DETAIL | Làm đồng là chuyện thời của bà.
+ev: they have to plan their own study time
+# Đoạn 3: become more independent because they have to plan their own study time.
+
+@ U06-Q0137 | reading | mcq | R-DETAIL | 2 | passage=U06-RC
+Which problem is mentioned in paragraph 4?
+* Some teenagers do not get enough sleep.
+- Teenagers cannot find information. | R-DETAIL | Đoạn 3 nói ngược lại: các bạn tìm thông tin rất nhanh.
+- Schools have stopped online learning. | R-DETAIL | Bài nói nhiều trường đã bắt đầu dạy online.
+- Phones are too expensive. | R-DETAIL | Bài không nói về giá điện thoại.
+ev: so they do not get enough sleep
+# Đoạn 4: dùng điện thoại khuya nên không ngủ đủ.
+
+@ U06-Q0138 | reading | mcq | R-INFER | 2 | passage=U06-RC
+What does the writer suggest at the end?
+* Putting phones away at meals and before bed
+- Stopping using phones completely | R-INFER | Lời khuyên chỉ là cất điện thoại vào giờ ăn và trước khi ngủ, không bỏ hẳn.
+- Buying a better app | R-DETAIL | Bài nói không ứng dụng nào thay được trò chuyện thật.
+- Talking to friends only online | R-INFER | Bài khuyên trò chuyện thật, trực tiếp.
+ev: put your phone away at meals and one hour before bed
+# Đoạn 5: put your phone away at meals and one hour before bed.
+
+@ U06-Q0139 | reading | true_false_ng | R-DETAIL | 1 | passage=U06-RC
+The writer's grandmother had used a computer before she was fourteen.
+- True | R-DETAIL | Bài nói bà chưa từng thấy máy tính.
+* False
+- Not given | R-NG | Bài có thông tin: she had never seen a computer. Vì vậy câu này Sai.
+ev: she had never seen a computer
+# Đoạn 1: she had never seen a computer.
+
+@ U06-Q0140 | reading | true_false_ng | R-DETAIL | 1 | passage=U06-RC
+Many schools began using online learning a few years ago.
+* True
+- False | R-DETAIL | Đoạn 2 nói nhiều trường bắt đầu dùng học online vài năm trước.
+- Not given | R-NG | Bài có nói điều này ở cuối đoạn 2.
+ev: many schools started to use it a few years ago
+# Đoạn 2: many schools started to use it a few years ago.
+
+@ U06-Q0141 | reading | true_false_ng | R-NG | 3 | passage=U06-RC
+Most teenagers prefer offline classes to online classes.
+- True | R-NG | Bài không so sánh các bạn thích học online hay offline hơn.
+- False | R-NG | Bài không nói các bạn thích học online hơn, nên không đủ căn cứ để chọn Sai.
+* Not given
+# Bài không có thông tin về việc học sinh thích kiểu lớp nào hơn.
+
+@ U06-Q0142 | reading | mcq | V-U06 | 2 | passage=U06-RT | test=1
+Choose the word for blank (1).
+* lifestyle
+- habit | V-COLL | the Vietnamese habit không hợp nghĩa ở đây; cả đoạn nói về lối sống.
+- greeting | V-MEAN | greeting là lời chào, không hợp nghĩa.
+- impact | V-MEAN | impact là tác động, không hợp nghĩa.
+# Street food is an important part of the Vietnamese lifestyle = thức ăn đường phố là một phần quan trọng trong lối sống của người Việt.
+
+@ U06-Q0143 | reading | mcq | V-PREP | 1 | passage=U06-RT | test=1
+Choose the word for blank (2).
+* in
+- on | V-PREP | Cụm cố định là in a hurry.
+- at | V-PREP | Cụm cố định là in a hurry.
+- with | V-PREP | Cụm cố định là in a hurry.
+# people in a hurry = những người đang vội.
+
+@ U06-Q0144 | reading | mcq | V-U06 | 1 | passage=U06-RT | test=1
+Choose the word for blank (3).
+* serve
+- greet | V-MEAN | greet là chào hỏi, không đi với dishes.
+- maintain | V-MEAN | maintain dishes không phải cách nói đúng.
+- interact | V-MEAN | interact không đi với tân ngữ dishes.
+# stalls serve dishes = quầy hàng bán, phục vụ các món ăn.
+
+@ U06-Q0145 | reading | mcq | V-FORM | 2 | passage=U06-RT | test=1
+Choose the word for blank (4).
+* experience
+- experienced | V-FORM | Sau the most interesting cần danh từ; experienced là tính từ.
+- expert | V-MEAN | expert là chuyên gia, không hợp nghĩa.
+- experiment | V-MEAN | experiment là thí nghiệm.
+# the most interesting experience = trải nghiệm thú vị nhất.
+
+@ U06-Q0146 | reading | mcq | G-COND1 | 2 | passage=U06-RT | test=1
+Choose the word for blank (5).
+* spend
+- will spend | G-COND | Mệnh đề If không dùng will.
+- spent | G-COND | spent là quá khứ; câu điều kiện loại 1 dùng hiện tại đơn.
+- spending | G-TENSE | Mệnh đề If cần động từ chia thì: spend.
+# If people spend more time at home, they will cook more: câu điều kiện loại 1.

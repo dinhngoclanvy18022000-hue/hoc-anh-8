@@ -1,0 +1,18 @@
+{
+  "id": "HK1-D1",
+  "file": "hk1-de-1.json",
+  "title_vi": "Đề ôn cuối học kỳ 1 – số 1",
+  "intro_vi": "45 câu theo cấu trúc đề trên lớp, phạm vi Unit 1–6. Làm cả đề trong 45 phút, hoặc chia 2 lần: phần 1 (câu 1–25) và phần 2 (câu 26–45).",
+  "minutes": 45,
+  "semester": 1,
+  "halves": [["L", "P", "V"], ["E", "C", "R", "W"]],
+  "sections": [
+    {"id": "L", "title": "I. Listening (câu 1–5)", "intro_vi": "Nghe đoạn hội thoại giữa Minh và Laura. Câu 1–3 chọn True/False; câu 4–5 điền không quá 1 từ hoặc số.", "passage_id": "HK1D1-L1"},
+    {"id": "P", "title": "II. Pronunciation (câu 6–9)", "intro_vi": "Câu 6–7: chọn từ có phần gạch chân phát âm khác. Câu 8–9: chọn từ có trọng âm khác."},
+    {"id": "V", "title": "III. Vocabulary and grammar (câu 10–25)", "intro_vi": "Chọn đáp án đúng."},
+    {"id": "E", "title": "IV. Error identification (câu 26–30)", "intro_vi": "Chọn phần gạch chân cần sửa."},
+    {"id": "C", "title": "V. Reading: cloze (câu 31–35)", "intro_vi": "Đọc đoạn văn, chọn từ đúng cho mỗi chỗ trống.", "passage_id": "HK1D1-R1"},
+    {"id": "R", "title": "VI. Reading comprehension (câu 36–40)", "intro_vi": "Đọc thư của Linh rồi trả lời.", "passage_id": "HK1D1-R2"},
+    {"id": "W", "title": "VII. Writing (câu 41–45)", "intro_vi": "Viết lại câu sao cho nghĩa không đổi, dùng từ gợi ý."}
+  ]
+}

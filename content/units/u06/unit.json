@@ -1,0 +1,800 @@
+{
+ "unit": 6,
+ "title": "Lifestyles",
+ "title_vi": "Lối sống",
+ "semester": 1,
+ "content_version": 1,
+ "summary_vi": "Lối sống ở nhiều nơi trên thế giới: cách chào hỏi, lối sống truyền thống (du mục, người Inuit, nghề thủ công) và lối sống hiện đại (học trực tuyến, thức ăn đường phố).",
+ "parts": [
+  {
+   "id": "P1",
+   "title_vi": "Thói quen và cách chào hỏi",
+   "words": [
+    "U06-V006",
+    "U06-V007",
+    "U06-V008",
+    "U06-V009",
+    "U06-V010",
+    "U06-V011",
+    "U06-V012",
+    "U06-V013",
+    "U06-V014",
+    "U06-V015"
+   ]
+  },
+  {
+   "id": "P2",
+   "title_vi": "Lối sống truyền thống",
+   "words": [
+    "U06-V003",
+    "U06-V016",
+    "U06-V017",
+    "U06-V018",
+    "U06-V019",
+    "U06-V020",
+    "U06-V021",
+    "U06-V022",
+    "U06-V001",
+    "U06-V002",
+    "U06-V005",
+    "U06-V023"
+   ]
+  },
+  {
+   "id": "P3",
+   "title_vi": "Lối sống hiện đại",
+   "words": [
+    "U06-V024",
+    "U06-V025",
+    "U06-V026",
+    "U06-V004",
+    "U06-V027",
+    "U06-V028",
+    "U06-V029",
+    "U06-V030"
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "id": "G-FUT",
+   "title": "Future simple",
+   "title_vi": "Thì tương lai đơn",
+   "discover": {
+    "intro_vi": "Đọc đoạn hội thoại, chú ý các từ in đậm, rồi trả lời 3 câu hỏi.",
+    "dialogue": [
+     {
+      "speaker": "Mai",
+      "text": "What do you think life **will be** like in 2050?"
+     },
+     {
+      "speaker": "Nam",
+      "text": "I think people **will work** from home more."
+     },
+     {
+      "speaker": "Mai",
+      "text": "**Will** students still **go** to school?"
+     },
+     {
+      "speaker": "Nam",
+      "text": "Yes, they **will**. But they**'ll use** more technology in class."
+     },
+     {
+      "speaker": "Mai",
+      "text": "I hope cities **won't be** so crowded."
+     }
+    ],
+    "questions": [
+     {
+      "q_vi": "Các câu nói về thời điểm nào: quá khứ, hiện tại hay tương lai?",
+      "a_vi": "Tương lai (năm 2050)."
+     },
+     {
+      "q_vi": "Sau will, động từ ở dạng nào?",
+      "a_vi": "Động từ nguyên thể không to: will work, will use."
+     },
+     {
+      "q_vi": "Dạng phủ định của will là gì?",
+      "a_vi": "will not, viết tắt là won't: won't be."
+     }
+    ]
+   },
+   "rules": [
+    {
+     "name_vi": "Khẳng định",
+     "form": "S + will ('ll) + V (nguyên thể)",
+     "examples": [
+      "People will live longer.",
+      "I'll help you."
+     ]
+    },
+    {
+     "name_vi": "Phủ định",
+     "form": "S + will not (won't) + V",
+     "examples": [
+      "Cities won't be so crowded."
+     ]
+    },
+    {
+     "name_vi": "Câu hỏi",
+     "form": "Will + S + V? – Yes, S will. / No, S won't.",
+     "examples": [
+      "Will students still go to school? – Yes, they will."
+     ]
+    }
+   ],
+   "uses_vi": [
+    "Dự đoán về tương lai, thường đi với I think, I believe, I'm sure, probably.",
+    "Quyết định ngay lúc nói: It's hot. – I'll open the window.",
+    "Lời đề nghị, lời hứa: Don't worry. I'll help you."
+   ],
+   "signals": [
+    "tomorrow",
+    "next week / month / year",
+    "in the future",
+    "in 2050",
+    "soon",
+    "I think / I believe",
+    "probably"
+   ],
+   "errors": [
+    {
+     "wrong": "She will goes to the village.",
+     "right": "She will go to the village.",
+     "why_vi": "Sau will luôn là động từ nguyên thể, không thêm -s.",
+     "code": "G-GER"
+    },
+    {
+     "wrong": "People will to live longer.",
+     "right": "People will live longer.",
+     "why_vi": "Không có to sau will.",
+     "code": "G-GER"
+    },
+    {
+     "wrong": "I think it rains tomorrow.",
+     "right": "I think it will rain tomorrow.",
+     "why_vi": "Dự đoán về ngày mai cần will.",
+     "code": "G-TENSE"
+    },
+    {
+     "wrong": "Cities probably will be greener.",
+     "right": "Cities will probably be greener.",
+     "why_vi": "Trong câu khẳng định, probably thường đứng sau will.",
+     "code": "G-ORDER"
+    }
+   ],
+   "apply": {
+    "prompt_vi": "Viết 3 câu dự đoán lối sống của người Việt Nam năm 2050. Mỗi câu dùng will hoặc won't.",
+    "example": "In 2050, people will work from home more often.",
+    "min_sentences": 3,
+    "must_match": "\\b(will|won't|'ll)\\s+(not\\s+)?[a-z]+",
+    "must_match_vi": "Câu này chưa có will/won't + động từ.",
+    "warn_patterns": [
+     {
+      "pattern": "\\b(will|won't|'ll)\\s+(not\\s+)?to\\s",
+      "message_vi": "Sau will không dùng to.",
+      "code": "G-GER"
+     },
+     {
+      "pattern": "\\b(will|won't|'ll)\\s+(not\\s+)?(is|are|am|has|does|goes|[a-z]+ies|[a-z]{3,}[^s]s)\\b",
+      "message_vi": "Sau will dùng động từ nguyên thể, không thêm -s.",
+      "code": "G-GER"
+     }
+    ]
+   },
+   "pass_score": 0.85
+  },
+  {
+   "id": "G-COND1",
+   "title": "First conditional",
+   "title_vi": "Câu điều kiện loại 1",
+   "discover": {
+    "intro_vi": "Đọc đoạn hội thoại, chú ý các câu có if, rồi trả lời 3 câu hỏi.",
+    "dialogue": [
+     {
+      "speaker": "Tom",
+      "text": "Are we going to the craft village on Sunday?"
+     },
+     {
+      "speaker": "Mai",
+      "text": "Yes, **if it doesn't rain**."
+     },
+     {
+      "speaker": "Tom",
+      "text": "What will we do if it rains?"
+     },
+     {
+      "speaker": "Mai",
+      "text": "**If it rains**, **we'll stay** at home and make crafts."
+     },
+     {
+      "speaker": "Tom",
+      "text": "OK. **If we leave** early, **we'll have** more time there."
+     }
+    ],
+    "questions": [
+     {
+      "q_vi": "Trong câu If it rains, we'll stay at home, vế có if dùng thì gì?",
+      "a_vi": "Hiện tại đơn: rains."
+     },
+     {
+      "q_vi": "Vế còn lại dùng gì?",
+      "a_vi": "will + động từ nguyên thể: we'll stay."
+     },
+     {
+      "q_vi": "Câu này nói về điều có thể xảy ra hay điều không thể xảy ra?",
+      "a_vi": "Điều có thể xảy ra trong tương lai (Chủ nhật có thể mưa)."
+     }
+    ]
+   },
+   "rules": [
+    {
+     "name_vi": "Cấu trúc",
+     "form": "If + S + V (hiện tại đơn), S + will / won't + V",
+     "examples": [
+      "If it rains, we will stay at home."
+     ]
+    },
+    {
+     "name_vi": "Đảo vế",
+     "form": "S + will + V + if + S + V (hiện tại đơn)",
+     "examples": [
+      "We will stay at home if it rains. (không cần dấu phẩy)"
+     ]
+    },
+    {
+     "name_vi": "Unless = If ... not",
+     "form": "Unless + S + V (khẳng định), S + will + V",
+     "examples": [
+      "Unless you hurry, you will miss the bus. = If you don't hurry, you will miss the bus."
+     ]
+    },
+    {
+     "name_vi": "Thay will",
+     "form": "Vế chính có thể dùng can, may, must",
+     "examples": [
+      "If you finish early, you can go out."
+     ]
+    }
+   ],
+   "uses_vi": [
+    "Nói về điều có thể xảy ra ở hiện tại hoặc tương lai và kết quả của nó.",
+    "Vế if dùng hiện tại đơn dù nói về tương lai; không dùng will trong vế if."
+   ],
+   "signals": [
+    "if",
+    "unless"
+   ],
+   "errors": [
+    {
+     "wrong": "If it will rain, we will stay at home.",
+     "right": "If it rains, we will stay at home.",
+     "why_vi": "Vế if không dùng will.",
+     "code": "G-COND"
+    },
+    {
+     "wrong": "If he study hard, he will pass.",
+     "right": "If he studies hard, he will pass.",
+     "why_vi": "Chủ ngữ he → động từ thêm -es.",
+     "code": "G-SVA"
+    },
+    {
+     "wrong": "If you hurry, you catch the bus.",
+     "right": "If you hurry, you will catch the bus.",
+     "why_vi": "Vế kết quả cần will.",
+     "code": "G-COND"
+    },
+    {
+     "wrong": "Unless you don't hurry, you will be late.",
+     "right": "Unless you hurry, you will be late.",
+     "why_vi": "unless đã mang nghĩa 'nếu không'.",
+     "code": "G-COND"
+    }
+   ],
+   "apply": {
+    "prompt_vi": "Viết 3 câu điều kiện loại 1 về lối sống của em. Ví dụ: If I go to bed early, I will feel better tomorrow.",
+    "example": "If I go to bed early, I will feel better tomorrow.",
+    "min_sentences": 3,
+    "must_match": "\\b(if|unless)\\b",
+    "must_match_vi": "Câu này chưa có if hoặc unless.",
+    "warn_patterns": [
+     {
+      "pattern": "\\b(if|unless)\\s+[^,.]*\\b(will|'ll|won't)\\b[^,.]*,",
+      "message_vi": "Vế if/unless không dùng will.",
+      "code": "G-COND"
+     },
+     {
+      "pattern": "\\bunless\\s+[^,.]*\\b(don't|doesn't|do not|does not)\\b",
+      "message_vi": "unless đã mang nghĩa 'nếu không', bỏ don't/doesn't.",
+      "code": "G-COND"
+     }
+    ],
+    "need_one_of": "\\b(will|won't|'ll|can|may|must)\\b",
+    "need_one_of_vi": "Vế kết quả cần will (hoặc can, may, must)."
+   },
+   "pass_score": 0.85
+  }
+ ],
+ "pronunciation": {
+  "id": "PRON",
+  "focus": "/br/ và /pr/",
+  "intro_vi": "Hai cụm phụ âm này đều có /r/ đứng sau. Khác nhau ở âm đầu: /b/ rung dây thanh, /p/ không rung nhưng bật hơi mạnh. Đặt tay trước miệng: nói /pr/ thấy hơi phả ra, nói /br/ gần như không.",
+  "sounds": [
+   {
+    "ipa": "/br/",
+    "mouth_vi": "Mím hai môi, rung cổ họng khi bật /b/, rồi cong lưỡi về sau cho /r/ ngay lập tức, không chen âm 'ơ' ở giữa.",
+    "words": [
+     "bread",
+     "brown",
+     "bright",
+     "brother",
+     "breakfast",
+     "bring"
+    ]
+   },
+   {
+    "ipa": "/pr/",
+    "mouth_vi": "Mím hai môi, bật hơi mạnh cho /p/ (không rung cổ họng), rồi nối ngay /r/.",
+    "words": [
+     "practise",
+     "prefer",
+     "present",
+     "price",
+     "proud",
+     "project"
+    ]
+   }
+  ],
+  "pairs": [
+   [
+    "bride",
+    "pride"
+   ],
+   [
+    "brick",
+    "prick"
+   ],
+   [
+    "brawn",
+    "prawn"
+   ]
+  ],
+  "sentences": [
+   "Brian prefers brown bread for breakfast.",
+   "My brother is proud of his project.",
+   "Please bring the present to the party.",
+   "The price of bread is printed on the board.",
+   "We practise our British greetings every Friday."
+  ],
+  "practice_set": "PRON"
+ },
+ "speaking": [
+  {
+   "id": "U06-SP1",
+   "type": "repeat",
+   "title_vi": "Lặp lại câu có /br/ và /pr/",
+   "items": [
+    "Brian prefers brown bread for breakfast.",
+    "My brother is proud of his project.",
+    "Please bring the present to the party.",
+    "The price of bread is printed on the board.",
+    "We practise our British greetings every Friday.",
+    "In Japan, people greet each other with a bow."
+   ]
+  },
+  {
+   "id": "U06-SP2",
+   "type": "read_aloud",
+   "title_vi": "Đọc to đoạn văn",
+   "text": "My grandparents have a simple lifestyle. They are in the habit of getting up at five o'clock. My grandmother makes crafts from bamboo, and my grandfather looks after the chickens. They don't use smartphones, so they interact with their neighbours every day. I think their lifestyle is healthy and peaceful. If I have time next summer, I will stay with them for a month."
+  },
+  {
+   "id": "U06-SP3",
+   "type": "qa",
+   "title_vi": "Trả lời câu hỏi",
+   "items": [
+    {
+     "question": "How do people in Viet Nam usually greet each other?",
+     "hint_vi": "Gợi ý: say hello, shake hands, bow, smile...",
+     "keywords": [
+      "greet",
+      "hello",
+      "shake",
+      "hands",
+      "bow",
+      "smile",
+      "say"
+     ],
+     "min_words": 6
+    },
+    {
+     "question": "What will people's lifestyles be like in 2050?",
+     "hint_vi": "Dùng will: People will ...",
+     "must_match": "\\b(will|won't|'ll)\\b",
+     "must_match_vi": "Hãy dùng will hoặc won't.",
+     "min_words": 6
+    },
+    {
+     "question": "If it rains this weekend, what will you do?",
+     "hint_vi": "Dùng: If it rains, I will ...",
+     "must_match": "\\b(will|won't|'ll)\\b",
+     "must_match_vi": "Hãy trả lời bằng câu có will.",
+     "min_words": 6
+    },
+    {
+     "question": "Do you prefer online or offline learning? Why?",
+     "hint_vi": "Dùng because để nêu lý do.",
+     "keywords": [
+      "online",
+      "offline"
+     ],
+     "must_match": "\\bbecause\\b",
+     "must_match_vi": "Hãy nêu lý do với because.",
+     "min_words": 8
+    }
+   ]
+  },
+  {
+   "id": "U06-S1",
+   "type": "topic",
+   "title_vi": "Nói 1 phút theo chủ đề",
+   "submit": true,
+   "prompt": "Talk about your lifestyle at the weekend.",
+   "prompt_vi": "Nói khoảng 1 phút về lối sống của em vào cuối tuần.",
+   "ideas_vi": [
+    "Em thường dậy lúc mấy giờ, làm gì buổi sáng",
+    "Em ăn gì, có hay ăn thức ăn đường phố không",
+    "Em dùng điện thoại, máy tính thế nào; một điều em muốn thay đổi"
+   ],
+   "keywords": [
+    "lifestyle",
+    "habit",
+    "online",
+    "offline",
+    "street food",
+    "interact",
+    "in a hurry",
+    "experience"
+   ],
+   "prep_seconds": 60,
+   "speak_seconds": 60
+  }
+ ],
+ "writing": [
+  {
+   "id": "U06-W1",
+   "title_vi": "Viết đoạn văn: lợi ích của học trực tuyến",
+   "submit": true,
+   "prompt": "Write a paragraph (80–100 words) about the advantages of online learning.",
+   "min_words": 80,
+   "max_words": 100,
+   "target_vi": "câu điều kiện loại 1",
+   "target_pattern": "\\b(if|unless)\\b[^.!?]*\\b(will|won't|'ll|can)\\b|\\b(will|won't|'ll|can)\\b[^.!?]*\\b(if|unless)\\b",
+   "suggested_words": [
+    "online learning",
+    "independent",
+    "interact"
+   ],
+   "outline_vi": [
+    "Câu chủ đề: nêu ý kiến chung (I think online learning has many advantages.)",
+    "Lợi ích 1 + ví dụ (First, ...)",
+    "Lợi ích 2 + ví dụ (Second, ...)",
+    "Lợi ích 3 hoặc câu điều kiện loại 1 (In addition, If ..., ...)",
+    "Câu kết (In conclusion, ...)"
+   ],
+   "linkers": [
+    "First,",
+    "Second,",
+    "In addition,",
+    "For example,",
+    "However,",
+    "In conclusion,"
+   ]
+  },
+  {
+   "id": "U06-W2",
+   "title_vi": "Viết đoạn văn: lối sống của ông bà em (thêm)",
+   "submit": true,
+   "prompt": "Write a paragraph (80–100 words) about the lifestyle of your grandparents or an older person you know.",
+   "min_words": 80,
+   "max_words": 100,
+   "target_vi": "be in the habit of + V-ing",
+   "target_pattern": "\\bin the habit of\\s+[a-z]+ing\\b",
+   "suggested_words": [
+    "lifestyle",
+    "habit",
+    "maintain",
+    "tradition"
+   ],
+   "outline_vi": [
+    "Câu chủ đề: người đó là ai, lối sống thế nào",
+    "Thói quen hằng ngày (be in the habit of ...)",
+    "Món ăn, nghề, truyền thống họ giữ gìn",
+    "Cảm nghĩ của em và câu kết"
+   ],
+   "linkers": [
+    "First,",
+    "Also,",
+    "For example,",
+    "However,",
+    "In conclusion,"
+   ]
+  }
+ ],
+ "sessions": [
+  {
+   "n": 1,
+   "title_vi": "Từ vựng phần 1 và bài đọc A",
+   "blocks": [
+    {
+     "kind": "vocab_learn",
+     "part": "P1"
+    },
+    {
+     "kind": "reading",
+     "id": "U06-RA"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title_vi": "Từ vựng phần 2 và âm /br/, /pr/",
+   "blocks": [
+    {
+     "kind": "vocab_learn",
+     "part": "P2"
+    },
+    {
+     "kind": "pron"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title_vi": "Ngữ pháp: thì tương lai đơn",
+   "blocks": [
+    {
+     "kind": "grammar",
+     "id": "G-FUT"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title_vi": "Từ vựng phần 3 và bài nghe A",
+   "blocks": [
+    {
+     "kind": "vocab_learn",
+     "part": "P3"
+    },
+    {
+     "kind": "listening",
+     "id": "U06-LA"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title_vi": "Bài đọc B và dạng từ",
+   "blocks": [
+    {
+     "kind": "reading",
+     "id": "U06-RB"
+    },
+    {
+     "kind": "practice",
+     "set": "WORD_FORM",
+     "title_vi": "Luyện dạng từ"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title_vi": "Ngữ pháp: câu điều kiện loại 1, luyện nói",
+   "blocks": [
+    {
+     "kind": "grammar",
+     "id": "G-COND1"
+    },
+    {
+     "kind": "speaking",
+     "id": "U06-SP3"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title_vi": "Bài nghe B, chép chính tả, viết câu",
+   "blocks": [
+    {
+     "kind": "listening",
+     "id": "U06-LB"
+    },
+    {
+     "kind": "practice",
+     "set": "WRITE",
+     "title_vi": "Viết câu"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title_vi": "Bài đọc C và bài nghe C (dạng đề)",
+   "blocks": [
+    {
+     "kind": "reading",
+     "id": "U06-RC"
+    },
+    {
+     "kind": "listening",
+     "id": "U06-LC"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title_vi": "Viết đoạn và nói 1 phút, nộp cho chị chấm",
+   "blocks": [
+    {
+     "kind": "writing",
+     "id": "U06-W1"
+    },
+    {
+     "kind": "speaking",
+     "id": "U06-S1"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title_vi": "Kiểm tra cuối Unit 6",
+   "blocks": [
+    {
+     "kind": "unit_test"
+    },
+    {
+     "kind": "errors_review"
+    }
+   ]
+  }
+ ],
+ "unit_test": {
+  "title_vi": "Kiểm tra cuối Unit 6",
+  "minutes": 25,
+  "pass_score": 0.8
+ },
+ "sets": {
+  "G-FUT:practice": [
+   "U06-Q0031",
+   "U06-Q0032",
+   "U06-Q0033",
+   "U06-Q0034",
+   "U06-Q0035",
+   "U06-Q0036",
+   "U06-Q0037",
+   "U06-Q0038",
+   "U06-Q0039",
+   "U06-Q0040",
+   "U06-Q0041",
+   "U06-Q0042"
+  ],
+  "G-FUT:check": [
+   "U06-Q0043",
+   "U06-Q0044",
+   "U06-Q0045",
+   "U06-Q0046",
+   "U06-Q0047",
+   "U06-Q0048",
+   "U06-Q0049",
+   "U06-Q0050",
+   "U06-Q0051",
+   "U06-Q0052"
+  ],
+  "G-COND1:practice": [
+   "U06-Q0003",
+   "U06-Q0057",
+   "U06-Q0058",
+   "U06-Q0059",
+   "U06-Q0060",
+   "U06-Q0061",
+   "U06-Q0062",
+   "U06-Q0063",
+   "U06-Q0064",
+   "U06-Q0065",
+   "U06-Q0066",
+   "U06-Q0067",
+   "U06-Q0068"
+  ],
+  "G-COND1:check": [
+   "U06-Q0069",
+   "U06-Q0070",
+   "U06-Q0071",
+   "U06-Q0072",
+   "U06-Q0073",
+   "U06-Q0074",
+   "U06-Q0075",
+   "U06-Q0076",
+   "U06-Q0077",
+   "U06-Q0078"
+  ],
+  "HABIT": [
+   "U06-Q0004",
+   "U06-Q0083",
+   "U06-Q0084"
+  ],
+  "WRITE": [
+   "U06-Q0190",
+   "U06-Q0191",
+   "U06-Q0192",
+   "U06-Q0193",
+   "U06-Q0194",
+   "U06-Q0195",
+   "U06-Q0196",
+   "U06-Q0197",
+   "U06-Q0198"
+  ],
+  "PRON": [
+   "U06-Q0005",
+   "U06-Q0100",
+   "U06-Q0101",
+   "U06-Q0103",
+   "U06-Q0104",
+   "U06-Q0105",
+   "U06-Q0106",
+   "U06-Q0109",
+   "U06-Q0110",
+   "U06-Q0111",
+   "U06-Q0112"
+  ],
+  "WORD_FORM": [
+   "U06-Q0002",
+   "U06-Q0011",
+   "U06-Q0012",
+   "U06-Q0013",
+   "U06-Q0014",
+   "U06-Q0015"
+  ],
+  "UNIT_TEST": [
+   "U06-Q0177",
+   "U06-Q0178",
+   "U06-Q0179",
+   "U06-Q0180",
+   "U06-Q0181",
+   "U06-Q0102",
+   "U06-Q0107",
+   "U06-Q0108",
+   "U06-Q0025",
+   "U06-Q0026",
+   "U06-Q0027",
+   "U06-Q0028",
+   "U06-Q0029",
+   "U06-Q0030",
+   "U06-Q0053",
+   "U06-Q0054",
+   "U06-Q0055",
+   "U06-Q0056",
+   "U06-Q0079",
+   "U06-Q0080",
+   "U06-Q0081",
+   "U06-Q0082",
+   "U06-Q0142",
+   "U06-Q0143",
+   "U06-Q0144",
+   "U06-Q0145",
+   "U06-Q0146",
+   "U06-Q0199",
+   "U06-Q0200",
+   "U06-Q0201"
+  ]
+ },
+ "passages": [
+  "U06-RA",
+  "U06-RB",
+  "U06-RC",
+  "U06-RT",
+  "U06-LA",
+  "U06-LB",
+  "U06-LC",
+  "U06-LT"
+ ]
+}

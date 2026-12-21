@@ -1,0 +1,8 @@
+[
+{"id":"DX-R1","unit":0,"kind":"reading","level":"A","title":"My village","genre":"blog","lines":[
+ {"text":"My name is Hoa, and I live in a small village in Thai Binh. Life here is quieter than in the city. Every morning, my parents go to the paddy fields, and I go to school by bike. In my free time, I enjoy helping my grandmother make bamboo baskets."},
+ {"text":"On the first day of Tet, my family visits my grandparents' house. We wear new clothes, and the children receive lucky money. In the afternoon, we play folk games with our neighbours."},
+ {"text":"I love my village because the people are friendly and the air is fresh."}],
+ "glossary":[{"word":"paddy field","meaning_vi":"ruộng lúa"},{"word":"basket","meaning_vi":"cái giỏ, rổ"},{"word":"folk game","meaning_vi":"trò chơi dân gian"}],
+ "question_ids":[]}
+]

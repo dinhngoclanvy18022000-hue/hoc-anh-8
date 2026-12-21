@@ -1,0 +1,274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "question.schema.json",
+  "title": "Câu hỏi",
+  "description": "Một câu bài tập tự chấm. Dạng có phương án: mỗi phương án sai mang mã lỗi và lời giải thích riêng. Dạng tự luận ngắn: danh sách đáp án chấp nhận.",
+  "type": "object",
+  "required": [
+    "id",
+    "unit",
+    "skill",
+    "type",
+    "topic",
+    "difficulty",
+    "prompt",
+    "answer",
+    "explanation_vi"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(U(0[1-9]|1[0-2])|DX|HK[12])-Q[0-9]{4}$",
+      "description": "U06-Q0001; DX- cho bài chẩn đoán; HK1-/HK2- cho đề học kỳ"
+    },
+    "unit": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 12,
+      "description": "Unit của câu hỏi; 0 cho câu tổng hợp nhiều unit"
+    },
+    "skill": {
+      "enum": [
+        "vocab",
+        "grammar",
+        "pron",
+        "reading",
+        "listening",
+        "writing",
+        "speaking"
+      ]
+    },
+    "type": {
+      "enum": [
+        "mcq",
+        "word_form",
+        "gap_fill",
+        "error_id",
+        "transform",
+        "reorder",
+        "combine",
+        "true_false",
+        "true_false_ng",
+        "matching",
+        "dictation",
+        "short_answer",
+        "odd_sound",
+        "odd_stress"
+      ]
+    },
+    "topic": {
+      "type": "string",
+      "description": "Mã chủ điểm, ví dụ G-COND1 (câu điều kiện loại 1), V-U06 (từ vựng Unit 6)"
+    },
+    "difficulty": {
+      "enum": [
+        1,
+        2,
+        3
+      ]
+    },
+    "passage_id": {
+      "type": "string",
+      "description": "Bắt buộc với câu đọc và nghe"
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hint_word": {
+      "type": "string",
+      "description": "Từ gợi ý trong ngoặc (word form) hoặc từ cho sẵn (transform)"
+    },
+    "options": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "text"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "error_code": {
+            "type": "string"
+          },
+          "feedback_vi": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "answer": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "option"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "option": {
+              "enum": [
+                "A",
+                "B",
+                "C",
+                "D"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "accepted"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "accepted": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "error_code": {
+      "type": "string",
+      "description": "Mã lỗi khi làm sai câu tự luận ngắn"
+    },
+    "common_wrong": {
+      "type": "array",
+      "description": "Câu trả lời sai hay gặp ở câu tự luận ngắn, kèm giải thích riêng",
+      "items": {
+        "type": "object",
+        "required": [
+          "text",
+          "error_code",
+          "feedback_vi"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "error_code": {
+            "type": "string"
+          },
+          "feedback_vi": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "explanation_vi": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lesson_ref": {
+      "type": "string",
+      "description": "Mã bài học để nút 'Xem lại bài học' mở đúng chỗ"
+    },
+    "evidence": {
+      "type": "string",
+      "description": "Câu/cụm nguyên văn trong bài đọc, kịch bản nghe làm bằng chứng cho đáp án; app tô sáng sau khi nộp"
+    },
+    "test": {
+      "type": "boolean",
+      "description": "true: câu chỉ dùng cho bài kiểm tra cuối unit, không xuất hiện khi luyện"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "enum": [
+              "mcq",
+              "error_id",
+              "true_false",
+              "true_false_ng",
+              "odd_sound",
+              "odd_stress"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "options"
+        ],
+        "properties": {
+          "answer": {
+            "required": [
+              "option"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "enum": [
+              "word_form",
+              "gap_fill",
+              "transform",
+              "reorder",
+              "combine",
+              "dictation",
+              "short_answer"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "error_code"
+        ],
+        "properties": {
+          "answer": {
+            "required": [
+              "accepted"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "skill": {
+            "enum": [
+              "reading",
+              "listening"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "passage_id"
+        ]
+      }
+    }
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,432 @@
+@ U06-Q0031 | grammar | mcq | G-FUT | 1 | lesson=G-FUT | set=G-FUT:practice
+I think people ______ more time online in the future.
+* will spend
+- spend | G-TENSE | Câu dự đoán tương lai (I think, in the future) cần will + V.
+- spends | G-SVA | people là số nhiều nên không thêm -s; và câu nói về tương lai nên cần will.
+- will spending | G-GER | Sau will dùng động từ nguyên thể, không dùng V-ing.
+# Dấu hiệu I think và in the future → thì tương lai đơn: will + V nguyên thể.
+
+@ U06-Q0032 | grammar | mcq | G-FUT | 1 | lesson=G-FUT | set=G-FUT:practice
+My grandparents ______ to the city next year. They love their village too much.
+* won't move
+- don't move | G-TENSE | next year là tương lai; phủ định của tương lai đơn là won't + V.
+- won't moving | G-GER | Sau won't dùng động từ nguyên thể: won't move.
+- willn't move | V-SPELL | Không có dạng willn't; will not viết tắt là won't.
+# Phủ định tương lai đơn: S + won't (will not) + V nguyên thể.
+
+@ U06-Q0033 | grammar | mcq | G-FUT | 1 | lesson=G-FUT | set=G-FUT:practice
+______ students still go to school in 2050?
+* Will
+- Do | G-TENSE | in 2050 là tương lai; câu hỏi tương lai đơn bắt đầu bằng Will.
+- Are | G-TENSE | Are students go sai ngữ pháp; câu hỏi tương lai đơn dùng Will + S + V.
+- Does | G-SVA | students số nhiều không đi với does; và câu nói về tương lai nên cần Will.
+# Câu hỏi tương lai đơn: Will + S + V nguyên thể?
+
+@ U06-Q0034 | grammar | gap_fill | G-FUT | 1 | lesson=G-FUT | set=G-FUT:practice
+Don't worry. I ______ (help) you with your homework tonight.
+= will help || 'll help
+! G-TENSE
+~ help | G-TENSE | Đây là lời đề nghị cho tối nay, tức tương lai, nên cần will help.
+~ am help | G-TENSE | Không dùng am trước động từ nguyên thể; lời đề nghị dùng will help.
+# Lời đề nghị, quyết định ngay lúc nói: will + V.
+
+@ U06-Q0035 | grammar | gap_fill | G-FUT | 1 | lesson=G-FUT | set=G-FUT:practice
+In the future, robots ______ (do) most of the housework.
+= will do
+! G-TENSE
+~ do | G-TENSE | in the future là dấu hiệu tương lai, cần will do.
+~ will does | G-GER | Sau will không thêm -s, -es: will do.
+# in the future → will + V nguyên thể.
+
+@ U06-Q0036 | grammar | gap_fill | G-FUT | 2 | lesson=G-FUT | set=G-FUT:practice
+I'm sure she ______ (not forget) her grandmother's birthday.
+= won't forget || will not forget
+! G-TENSE
+~ doesn't forget | G-TENSE | I'm sure + dự đoán về tương lai → won't forget.
+~ won't forgets | G-GER | Sau won't dùng động từ nguyên thể.
+# I'm sure (tôi chắc) + dự đoán → will/won't + V.
+
+@ U06-Q0037 | grammar | error_id | G-FUT | 2 | lesson=G-FUT | set=G-FUT:practice
+In 2030, my brother (A) will (B) becomes (C) a doctor (D) in a big hospital.
+- will | G-GER | will đúng. Hãy xem động từ ngay sau will.
+* becomes
+- a doctor | G-GER | a doctor đúng. Lỗi nằm ở động từ sau will.
+- in a big hospital | G-GER | Phần này đúng. Lỗi nằm ở động từ sau will.
+# Sau will dùng động từ nguyên thể: will become.
+
+@ U06-Q0038 | grammar | error_id | G-FUT | 2 | lesson=G-FUT | set=G-FUT:practice
+I think (A) people (B) will to live (C) longer (D) in the future.
+- people | G-GER | people đúng. Lỗi nằm ở cụm động từ.
+* will to live
+- longer | G-GER | longer đúng (so sánh hơn của long).
+- in the future | G-GER | in the future đúng, là dấu hiệu tương lai.
+# Không có to sau will: will live.
+
+@ U06-Q0039 | grammar | reorder | G-FUT | 2 | lesson=G-FUT | set=G-FUT:practice
+will / shop / people / online / more / in the future
+= People will shop more online in the future. || People will shop online more in the future. || In the future, people will shop more online. || In the future people will shop more online. || In the future, people will shop online more.
+! G-ORDER
+# Trật tự câu: S + will + V + (bổ ngữ) + trạng ngữ thời gian.
+
+@ U06-Q0040 | grammar | transform | G-FUT | 2 | lesson=G-FUT | set=G-FUT:practice | hint=think
+Maybe it will be sunny tomorrow.
+= I think it will be sunny tomorrow. || I think that it will be sunny tomorrow.
+! G-TENSE
+~ I think it is sunny tomorrow. | G-TENSE | Dự đoán ngày mai cần will be.
+# I think + S + will + V: dùng để dự đoán.
+
+@ U06-Q0041 | grammar | mcq | G-FUT | 1 | lesson=G-FUT | set=G-FUT:practice
+– It's very hot in here. – OK, I ______ open the window.
+* will
+- am | G-TENSE | Không dùng am trước động từ nguyên thể open.
+- do | G-TENSE | Quyết định ngay lúc nói dùng will, không dùng do.
+- was | G-TENSE | was là quá khứ; người nói quyết định làm việc ngay bây giờ.
+# Quyết định ngay lúc nói: I'll (I will) + V.
+
+@ U06-Q0042 | grammar | mcq | G-FUT | 1 | lesson=G-FUT | set=G-FUT:practice
+I believe life in the countryside ______ more comfortable in ten years.
+* will be
+- is | G-TENSE | in ten years (10 năm nữa) là tương lai, cần will be.
+- will is | G-GER | Sau will dùng động từ nguyên thể be.
+- be | G-TENSE | Thiếu will; câu dự đoán tương lai cần will be.
+# I believe + dự đoán, in ten years → will be.
+
+@ U06-Q0043 | grammar | mcq | G-FUT | 2 | lesson=G-FUT | set=G-FUT:check
+Ten years from now, most people ______ cash. They'll pay with their phones.
+* won't use
+- don't use | G-TENSE | Ten years from now là tương lai, cần won't use.
+- won't using | G-GER | Sau won't dùng động từ nguyên thể.
+- not will use | G-ORDER | not đứng sau will: will not use = won't use.
+# Phủ định tương lai đơn: won't + V.
+
+@ U06-Q0044 | grammar | mcq | G-FUT | 1 | lesson=G-FUT | set=G-FUT:check
+– Will your family visit Sa Pa this summer? – Yes, we ______.
+* will
+- do | G-TENSE | Câu hỏi bắt đầu bằng Will thì trả lời ngắn bằng will: Yes, we will.
+- are | G-TENSE | Câu hỏi với Will không trả lời bằng are.
+- visit | G-TENSE | Câu trả lời ngắn dùng trợ động từ: Yes, we will.
+# Will you ...? – Yes, I/we will. / No, I/we won't.
+
+@ U06-Q0045 | grammar | gap_fill | G-FUT | 1 | lesson=G-FUT | set=G-FUT:check
+My father ______ (retire) next year, and he wants to grow vegetables in the countryside.
+= will retire || 'll retire
+! G-TENSE
+~ retires | G-TENSE | next year là tương lai; dùng will retire.
+~ retired | G-TENSE | retired là quá khứ; next year là tương lai.
+# next year → will + V.
+
+@ U06-Q0046 | grammar | gap_fill | G-FUT | 1 | lesson=G-FUT | set=G-FUT:check
+It ______ (probably / be) cold in the mountains tonight.
+= will probably be
+! G-ORDER
+~ probably will be | G-ORDER | Trong câu khẳng định, probably thường đứng sau will: will probably be.
+~ is probably | G-TENSE | tonight là tương lai; cần will probably be.
+# Trạng từ probably đứng sau will trong câu khẳng định: will probably + V.
+
+@ U06-Q0047 | grammar | gap_fill | G-FUT | 2 | lesson=G-FUT | set=G-FUT:check
+______ the craft club next term? (you / join)
+= Will you join
+! G-ORDER
+~ You will join | G-ORDER | Câu hỏi: đưa Will lên trước chủ ngữ.
+~ Do you join | G-TENSE | next term là tương lai; câu hỏi dùng Will.
+# Câu hỏi tương lai đơn: Will + S + V?
+
+@ U06-Q0048 | grammar | error_id | G-FUT | 2 | lesson=G-FUT | set=G-FUT:check
+My little sister (A) won't (B) to eat (C) vegetables (D) at dinner tonight.
+- won't | G-GER | won't đúng. Hãy xem động từ ngay sau won't.
+* to eat
+- vegetables | G-GER | vegetables đúng.
+- at dinner tonight | G-GER | Phần này đúng.
+# Sau won't dùng động từ nguyên thể không to: won't eat.
+
+@ U06-Q0049 | grammar | error_id | G-FUT | 2 | lesson=G-FUT | set=G-FUT:check
+(A) Do you think (B) people (C) will travels (D) to Mars in the future?
+- Do you think | G-GER | Do you think đúng.
+- people | G-GER | people đúng.
+* will travels
+- to Mars in the future | G-GER | Phần này đúng.
+# Sau will dùng động từ nguyên thể: will travel.
+
+@ U06-Q0050 | grammar | transform | G-FUT | 3 | lesson=G-FUT | set=G-FUT:check | hint=probably
+It is possible that cities will be greener in the future.
+= Cities will probably be greener in the future. || In the future, cities will probably be greener. || Probably cities will be greener in the future. || Probably, cities will be greener in the future. || Cities probably will be greener in the future.
+! G-ORDER
+# Dùng probably để nói về khả năng: will probably + V.
+
+@ U06-Q0051 | grammar | reorder | G-FUT | 1 | lesson=G-FUT | set=G-FUT:check
+won't / my grandparents / their / lifestyle / change
+= My grandparents won't change their lifestyle.
+! G-ORDER
+# S + won't + V + O.
+
+@ U06-Q0052 | grammar | mcq | G-FUT | 1 | lesson=G-FUT | set=G-FUT:check
+Nam: "I've lost my pen." – Lan: "Don't worry. I ______ you mine."
+* 'll lend
+- lend | G-TENSE | Lời đề nghị giúp đỡ ngay lúc nói dùng will: I'll lend.
+- lent | G-TENSE | lent là quá khứ; Lan đang đề nghị cho mượn ngay bây giờ.
+- was lending | G-TENSE | Quá khứ tiếp diễn không dùng cho lời đề nghị.
+# Lời đề nghị ngay lúc nói: I'll + V.
+
+@ U06-Q0053 | grammar | mcq | G-FUT | 1 | lesson=G-FUT | test=1
+In the future, people ______ in smart houses.
+* will live
+- live | G-TENSE | in the future cần will live.
+- will lives | G-GER | Sau will không thêm -s.
+- living | G-TENSE | Câu thiếu động từ chính; cần will live.
+# in the future → will + V nguyên thể.
+
+@ U06-Q0054 | grammar | gap_fill | G-FUT | 1 | lesson=G-FUT | test=1
+I think my sister ______ (not like) the new school.
+= won't like || will not like
+! G-TENSE
+~ doesn't like | G-TENSE | I think + dự đoán về tương lai → won't like.
+# Dự đoán phủ định: won't + V.
+
+@ U06-Q0055 | grammar | error_id | G-FUT | 2 | lesson=G-FUT | test=1
+I hope (A) you (B) will visiting (C) us (D) next summer.
+- you | G-GER | you đúng.
+* will visiting
+- us | G-GER | us đúng.
+- next summer | G-GER | next summer đúng.
+# Sau will dùng động từ nguyên thể: will visit.
+
+@ U06-Q0056 | grammar | mcq | G-FUT | 1 | lesson=G-FUT | test=1
+– Will you come to my party? – Sorry, I ______. I have a test the next day.
+* won't
+- don't | G-TENSE | Câu hỏi với Will thì trả lời phủ định là won't.
+- am not | G-TENSE | Câu hỏi với Will thì trả lời phủ định là won't.
+- willn't | V-SPELL | Không có dạng willn't; dạng đúng là won't.
+# Will you ...? – No, I won't.
+
+@ U06-Q0003 | grammar | mcq | G-COND1 | 1 | lesson=G-COND1 | set=G-COND1:practice
+If it ______ tomorrow, we will stay at home and make crafts.
+* rains
+- will rain | G-COND | Mệnh đề If của câu điều kiện loại 1 dùng hiện tại đơn, không dùng will.
+- rained | G-COND | rained là quá khứ, dùng cho câu điều kiện loại 2. Câu này nói về khả năng có thật ngày mai.
+- is raining | G-TENSE | Hiện tại tiếp diễn chỉ việc đang xảy ra lúc nói, không dùng trong mệnh đề điều kiện này.
+# Câu điều kiện loại 1: If + hiện tại đơn, S + will + V. Chủ ngữ it số ít nên rains.
+
+@ U06-Q0057 | grammar | mcq | G-COND1 | 1 | lesson=G-COND1 | set=G-COND1:practice
+If you ______ late, you will miss the bus.
+* get up
+- will get up | G-COND | Mệnh đề If dùng hiện tại đơn, không dùng will.
+- got up | G-COND | got up là quá khứ; câu nói về khả năng có thể xảy ra.
+- gets up | G-SVA | Chủ ngữ you không thêm -s.
+# If + S + V (hiện tại đơn), S + will + V.
+
+@ U06-Q0058 | grammar | mcq | G-COND1 | 1 | lesson=G-COND1 | set=G-COND1:practice
+If she studies harder, she ______ the test.
+* will pass
+- passes | G-COND | Mệnh đề chính của câu điều kiện loại 1 dùng will + V.
+- passed | G-COND | passed là quá khứ; kết quả ở tương lai cần will pass.
+- will passes | G-GER | Sau will dùng động từ nguyên thể.
+# Mệnh đề chính: will + V nguyên thể.
+
+@ U06-Q0059 | grammar | mcq | G-COND1 | 2 | lesson=G-COND1 | set=G-COND1:practice
+______ you hurry, you will be late for school.
+* Unless
+- If | G-COND | If you hurry, you will be late là vô lý. Cần nghĩa 'nếu không': Unless.
+- Because | G-CLAUSE | Because chỉ nguyên nhân; vội vàng không phải lý do để bị muộn.
+- So | G-CLAUSE | So chỉ kết quả và không đứng đầu câu điều kiện như vậy.
+# Unless = If ... not: Unless you hurry = If you don't hurry.
+
+@ U06-Q0060 | grammar | gap_fill | G-COND1 | 1 | lesson=G-COND1 | set=G-COND1:practice
+If it ______ (be) sunny tomorrow, we will go to the craft village.
+= is
+! G-COND
+~ will be | G-COND | Mệnh đề If không dùng will; dùng hiện tại đơn: is.
+~ was | G-COND | was là quá khứ; câu nói về ngày mai.
+# Mệnh đề If: hiện tại đơn. it → is.
+
+@ U06-Q0061 | grammar | gap_fill | G-COND1 | 1 | lesson=G-COND1 | set=G-COND1:practice
+If you eat too much street food, you ______ (get) a stomachache.
+= will get || 'll get
+! G-COND
+~ get | G-COND | Mệnh đề chính nói kết quả trong tương lai: will get.
+~ got | G-COND | got là quá khứ; cần will get.
+# Kết quả có thể xảy ra: will + V.
+
+@ U06-Q0062 | grammar | gap_fill | G-COND1 | 2 | lesson=G-COND1 | set=G-COND1:practice
+If my brother ______ (not finish) his homework, he won't play games.
+= doesn't finish || does not finish
+! G-COND
+~ won't finish | G-COND | Mệnh đề If không dùng will; dùng hiện tại đơn: doesn't finish.
+~ don't finish | G-SVA | Chủ ngữ my brother số ít → doesn't.
+# Phủ định hiện tại đơn với chủ ngữ số ít: doesn't + V.
+
+@ U06-Q0063 | grammar | error_id | G-COND1 | 2 | lesson=G-COND1 | set=G-COND1:practice
+(A) If he (B) will come early, we (C) will have more (D) time together.
+- If he | G-COND | If he đúng.
+* will come
+- will have | G-COND | will have đúng: mệnh đề chính dùng will.
+- time together | G-COND | Phần này đúng.
+# Mệnh đề If dùng hiện tại đơn: If he comes early.
+
+@ U06-Q0064 | grammar | error_id | G-COND1 | 2 | lesson=G-COND1 | set=G-COND1:practice
+If we (A) don't (B) maintain (C) our traditional crafts, they (D) disappear.
+- don't | G-COND | don't đúng: phủ định hiện tại đơn trong mệnh đề If.
+- maintain | G-COND | maintain đúng.
+- our traditional crafts | G-COND | Phần này đúng.
+* disappear
+# Mệnh đề chính cần will: they will disappear.
+
+@ U06-Q0065 | grammar | combine | G-COND1 | 2 | lesson=G-COND1 | set=G-COND1:practice | hint=If
+Hurry up. You will catch the bus.
+= If you hurry up, you will catch the bus. || You will catch the bus if you hurry up. || If you hurry, you will catch the bus. || You will catch the bus if you hurry. || If you hurry up, you'll catch the bus. || If you hurry, you'll catch the bus.
+! G-COND
+~ If you will hurry up, you will catch the bus. | G-COND | Mệnh đề If không dùng will.
+# If + hiện tại đơn, S + will + V.
+
+@ U06-Q0066 | grammar | transform | G-COND1 | 3 | lesson=G-COND1 | set=G-COND1:practice | hint=Unless
+If you don't practise, you won't improve your English.
+= Unless you practise, you won't improve your English. || Unless you practise, you will not improve your English. || Unless you practice, you won't improve your English. || Unless you practice, you will not improve your English.
+! G-COND
+~ Unless you don't practise, you won't improve your English. | G-COND | unless đã mang nghĩa 'nếu không', nên bỏ don't.
+# Unless = If ... not. If you don't practise = Unless you practise.
+
+@ U06-Q0067 | grammar | mcq | G-COND1 | 1 | lesson=G-COND1 | set=G-COND1:practice
+We ______ to the beach if it rains.
+* won't go
+- don't go | G-COND | Mệnh đề chính nói về tương lai: won't go.
+- didn't go | G-COND | didn't go là quá khứ.
+- won't going | G-GER | Sau won't dùng động từ nguyên thể.
+# Mệnh đề chính đứng trước: S + won't + V + if + hiện tại đơn.
+
+@ U06-Q0068 | grammar | reorder | G-COND1 | 2 | lesson=G-COND1 | set=G-COND1:practice
+if / you / will / feel / you / better / sleep early
+= If you sleep early, you will feel better. || You will feel better if you sleep early. || If you sleep early you will feel better.
+! G-ORDER
+# If + S + V, S + will + V. Có thể đảo: S + will + V + if + S + V.
+
+@ U06-Q0069 | grammar | mcq | G-COND1 | 1 | lesson=G-COND1 | set=G-COND1:check
+If people ______ online too much, they will have less time for their families.
+* stay
+- will stay | G-COND | Mệnh đề If không dùng will.
+- stays | G-SVA | people số nhiều, không thêm -s.
+- stayed | G-COND | stayed là quá khứ; câu nói về khả năng có thật.
+# If + hiện tại đơn. people → stay.
+
+@ U06-Q0070 | grammar | mcq | G-COND1 | 1 | lesson=G-COND1 | set=G-COND1:check
+If we don't revive the weaving tradition, it ______.
+* will disappear
+- disappears | G-COND | Mệnh đề chính nói kết quả trong tương lai: will disappear.
+- disappeared | G-COND | disappeared là quá khứ.
+- will disappears | G-GER | Sau will dùng động từ nguyên thể.
+# Mệnh đề chính: will + V nguyên thể.
+
+@ U06-Q0071 | grammar | mcq | G-COND1 | 2 | lesson=G-COND1 | set=G-COND1:check
+You won't understand the lesson ______ you listen carefully.
+* unless
+- if | G-COND | Nghe kỹ thì sẽ hiểu bài; câu cần nghĩa 'trừ khi': unless.
+- because | G-CLAUSE | because chỉ nguyên nhân, làm câu vô lý.
+- so | G-CLAUSE | so chỉ kết quả, không hợp nghĩa.
+# won't understand ... unless you listen = sẽ không hiểu nếu không nghe kỹ.
+
+@ U06-Q0072 | grammar | gap_fill | G-COND1 | 1 | lesson=G-COND1 | set=G-COND1:check
+If Linh ______ (have) free time, she will make crafts with her grandmother.
+= has
+! G-COND
+~ have | G-SVA | Chủ ngữ Linh số ít → has.
+~ will have | G-COND | Mệnh đề If không dùng will.
+# Mệnh đề If: hiện tại đơn. Linh (she) → has.
+
+@ U06-Q0073 | grammar | gap_fill | G-COND1 | 1 | lesson=G-COND1 | set=G-COND1:check
+If you visit the Arctic, you ______ (see) igloos and dogsleds.
+= will see || 'll see || can see
+! G-COND
+~ see | G-COND | Mệnh đề chính nói kết quả trong tương lai: will see.
+~ saw | G-COND | saw là quá khứ.
+# Mệnh đề chính: will + V (có thể dùng can + V).
+
+@ U06-Q0074 | grammar | gap_fill | G-COND1 | 2 | lesson=G-COND1 | set=G-COND1:check
+Unless she ______ (leave) now, she will miss the train.
+= leaves
+! G-COND
+~ doesn't leave | G-COND | unless đã mang nghĩa 'nếu không', không thêm doesn't.
+~ leave | G-SVA | Chủ ngữ she số ít → leaves.
+# Unless + hiện tại đơn khẳng định: Unless she leaves now.
+
+@ U06-Q0075 | grammar | error_id | G-COND1 | 2 | lesson=G-COND1 | set=G-COND1:check
+If you (A) will interact (B) with your classmates, you (C) will make (D) more friends.
+* will interact
+- with your classmates | G-COND | Phần này đúng: interact with.
+- will make | G-COND | will make đúng: mệnh đề chính dùng will.
+- more friends | G-COND | Phần này đúng.
+# Mệnh đề If dùng hiện tại đơn: If you interact.
+
+@ U06-Q0076 | grammar | error_id | G-COND1 | 2 | lesson=G-COND1 | set=G-COND1:check
+(A) Unless you (B) don't hurry, you (C) will be (D) late.
+- Unless you | G-COND | Unless you đúng.
+* don't hurry
+- will be | G-COND | will be đúng.
+- late | G-COND | late đúng.
+# unless = if not, nên bỏ don't: Unless you hurry.
+
+@ U06-Q0077 | grammar | transform | G-COND1 | 2 | lesson=G-COND1 | set=G-COND1:check | hint=If
+Don't stay up late, or you will be tired tomorrow.
+= If you stay up late, you will be tired tomorrow. || You will be tired tomorrow if you stay up late. || If you stay up late, you'll be tired tomorrow.
+! G-COND
+~ If you don't stay up late, you will be tired tomorrow. | G-COND | Đổi nghĩa rồi: không thức khuya thì sao lại mệt? Câu gốc nói thức khuya thì mệt.
+# Don't + V, or + kết quả = If you + V, you will + kết quả.
+
+@ U06-Q0078 | grammar | combine | G-COND1 | 2 | lesson=G-COND1 | set=G-COND1:check | hint=If
+My father has time. He will teach me to ride a horse.
+= If my father has time, he will teach me to ride a horse. || My father will teach me to ride a horse if he has time. || If my father has time, he'll teach me to ride a horse.
+! G-COND
+~ If my father will have time, he will teach me to ride a horse. | G-COND | Mệnh đề If không dùng will.
+# If + S + V (hiện tại đơn), S + will + V.
+
+@ U06-Q0079 | grammar | mcq | G-COND1 | 1 | lesson=G-COND1 | test=1
+If it ______ tomorrow, we will have a picnic.
+* doesn't rain
+- won't rain | G-COND | Mệnh đề If không dùng will.
+- didn't rain | G-COND | didn't rain là quá khứ.
+- don't rain | G-SVA | Chủ ngữ it → doesn't.
+# If + hiện tại đơn (phủ định): If it doesn't rain.
+
+@ U06-Q0080 | grammar | gap_fill | G-COND1 | 1 | lesson=G-COND1 | test=1
+If you ______ (practise) every day, your English will improve.
+= practise || practice
+! G-COND
+~ will practise | G-COND | Mệnh đề If không dùng will.
+~ practises | G-SVA | Chủ ngữ you không thêm -s.
+# Mệnh đề If: hiện tại đơn.
+
+@ U06-Q0081 | grammar | error_id | G-COND1 | 2 | lesson=G-COND1 | test=1
+If my friends (A) come (B) to Ha Noi, I (C) take (D) them to try street food.
+- come | G-COND | come đúng: mệnh đề If dùng hiện tại đơn.
+- to Ha Noi | G-COND | Phần này đúng.
+* take
+- them | G-COND | them đúng.
+# Mệnh đề chính cần will: I will take them.
+
+@ U06-Q0082 | grammar | transform | G-COND1 | 2 | lesson=G-COND1 | test=1 | hint=Unless
+If you don't hurry, you will miss the bus.
+= Unless you hurry, you will miss the bus. || Unless you hurry, you'll miss the bus.
+! G-COND
+~ Unless you don't hurry, you will miss the bus. | G-COND | unless đã mang nghĩa 'nếu không', bỏ don't.
+# If you don't + V = Unless you + V.
+
+@ U06-Q0004 | grammar | error_id | G-HABIT | 2 | lesson=U06-V008 | set=HABIT
+Many young people (A) are not (B) in the habit (C) to cook (D) at home.
+- are not | G-GER | are not đúng: chủ ngữ Many young people số nhiều. Chỗ sai nằm ở dạng động từ sau habit.
+- in the habit | G-GER | in the habit đúng. Cụm đầy đủ là in the habit of + V-ing.
+* to cook
+- at home | G-GER | at home đúng. Hãy xem lại động từ ngay sau habit.
+# be in the habit of + V-ing (có thói quen làm gì). Sửa: to cook → of cooking.
+
+@ U06-Q0083 | grammar | mcq | G-HABIT | 1 | lesson=U06-V008 | set=HABIT
+My grandfather is in the habit of ______ a walk after dinner.
+* taking
+- take | G-GER | Sau giới từ of dùng V-ing.
+- to take | G-GER | Sau giới từ of dùng V-ing, không dùng to V.
+- took | G-TENSE | Sau of cần V-ing, không dùng quá khứ.
+# be in the habit of + V-ing.
+
+@ U06-Q0084 | grammar | gap_fill | G-HABIT | 1 | lesson=U06-V008 | set=HABIT
+Are you in the habit of ______ (check) your phone before bed?
+= checking
+! G-GER
+~ check | G-GER | Sau giới từ of dùng V-ing.
+~ to check | G-GER | Sau giới từ of dùng V-ing, không dùng to V.
+# in the habit of + V-ing.

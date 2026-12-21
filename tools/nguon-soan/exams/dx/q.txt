@@ -1,0 +1,197 @@
+@ DX-Q0001 | pron | odd_sound | P-VOWEL | 1 | u=1 | sec=P
+Choose the word whose underlined part is pronounced differently.
+* f[oo]d
+- g[oo]d | P-VOWEL | good đọc /ɡʊd/ với âm /ʊ/ ngắn.
+- b[oo]k | P-VOWEL | book đọc /bʊk/ với âm /ʊ/ ngắn.
+- c[oo]k | P-VOWEL | cook đọc /kʊk/ với âm /ʊ/ ngắn.
+# food đọc /fuːd/ với âm /uː/ dài; ba từ còn lại có /ʊ/ ngắn.
+
+@ DX-Q0002 | pron | odd_sound | P-VOWEL | 2 | u=2 | sec=P
+Choose the word whose underlined part is pronounced differently.
+* b[a]nana
+- vill[a]ge | P-VOWEL | village đọc /ˈvɪlɪdʒ/: chữ a ở đây là /ɪ/.
+- cott[a]ge | P-VOWEL | cottage đọc /ˈkɒtɪdʒ/: chữ a ở đây là /ɪ/.
+- pass[a]ge | P-VOWEL | passage đọc /ˈpæsɪdʒ/: chữ a ở đây là /ɪ/.
+# Đuôi -age không nhấn thường đọc /ɪdʒ/. Chữ a đầu tiên trong banana đọc /ə/.
+
+@ DX-Q0003 | pron | odd_sound | P-CLUSTER | 2 | u=5 | sec=P
+Choose the word whose underlined part is pronounced differently.
+* pla[n]t
+- thi[n]k | P-CLUSTER | think đọc /θɪŋk/: chữ n trước k đọc /ŋ/.
+- ba[n]k | P-CLUSTER | bank đọc /bæŋk/: chữ n trước k đọc /ŋ/.
+- pi[n]k | P-CLUSTER | pink đọc /pɪŋk/: chữ n trước k đọc /ŋ/.
+# Chữ n đứng trước k, g thường đọc /ŋ/. Trong plant, n đứng trước t nên đọc /n/.
+
+@ DX-Q0004 | pron | odd_stress | P-STRESS | 2 | u=2 | sec=P
+Choose the word that has a different stress pattern from the others.
+* relax
+- harvest | P-STRESS | HAR-vest nhấn âm tiết 1.
+- peaceful | P-STRESS | PEACE-ful nhấn âm tiết 1.
+- cattle | P-STRESS | CAT-tle nhấn âm tiết 1.
+# re-LAX nhấn âm tiết 2; ba từ còn lại nhấn âm tiết 1.
+
+@ DX-Q0005 | vocab | mcq | V-COLL | 1 | u=1 | sec=V
+My sister loves ______ bracelets for her friends.
+* making
+- doing | V-COLL | Làm đồ thủ công nói là make bracelets, không dùng do.
+- playing | V-COLL | play không đi với bracelets.
+- taking | V-COLL | take bracelets nghĩa là lấy vòng tay, không phải làm vòng tay.
+# make bracelets = làm vòng tay. Sau love có thể dùng V-ing.
+
+@ DX-Q0006 | vocab | mcq | V-MEAN | 1 | u=1 | sec=V
+We often ______ with our friends at the shopping centre at weekends.
+* hang out
+- hang on | V-MEAN | hang on nghĩa là chờ một chút.
+- hang up | V-MEAN | hang up nghĩa là cúp máy, hoặc treo lên.
+- hang off | V-MEAN | hang off không có nghĩa đi chơi.
+# hang out with friends = đi chơi với bạn bè.
+
+@ DX-Q0007 | vocab | mcq | V-MEAN | 1 | u=2 | sec=V
+In autumn, farmers ______ the rice in the paddy fields.
+* harvest
+- herd | V-MEAN | herd là chăn dắt gia súc.
+- invest | V-MEAN | invest là đầu tư.
+- harm | V-MEAN | harm là làm hại.
+# harvest the rice = gặt lúa, thu hoạch lúa.
+
+@ DX-Q0008 | vocab | mcq | V-MEAN | 2 | u=2 | sec=V
+The villagers were very ______. They invited us into their homes and gave us tea.
+* hospitable
+- hospital | V-FORM | hospital là bệnh viện (danh từ), không mô tả người.
+- historical | V-MEAN | historical là thuộc về lịch sử.
+- harmful | V-MEAN | harmful là có hại, ngược nghĩa câu.
+# hospitable = hiếu khách. Câu sau giải thích: mời vào nhà, mời trà.
+
+@ DX-Q0009 | vocab | mcq | V-FORM | 2 | u=3 | sec=V
+Many teenagers feel ______ before exams.
+* stressed
+- stressful | V-FORM | stressful mô tả sự việc gây căng thẳng; người cảm thấy căng thẳng là stressed.
+- stress | V-FORM | Sau feel cần tính từ; stress là danh từ hoặc động từ.
+- stressing | V-FORM | Sau feel cần tính từ chỉ cảm xúc: stressed.
+# feel + tính từ -ed (cảm xúc của người): feel stressed.
+
+@ DX-Q0010 | vocab | mcq | V-MEAN | 1 | u=4 | sec=V
+The Ede people live in long ______ houses made of wood and bamboo.
+* stilt
+- step | V-MEAN | step là bậc thang, không dùng để gọi loại nhà này.
+- stone | V-MEAN | Nhà làm bằng gỗ và tre, không phải bằng đá.
+- steel | V-MEAN | steel là thép.
+# stilt house = nhà sàn.
+
+@ DX-Q0011 | vocab | mcq | V-MEAN | 1 | u=5 | sec=V
+It is a ______ in Viet Nam to give lucky money to children at Tet.
+* custom
+- costume | V-MEAN | costume là trang phục; đọc gần giống custom.
+- customer | V-MEAN | customer là khách hàng.
+- culture | V-COLL | Không nói "a culture to do something"; phong tục là custom.
+# custom = phong tục. It is a custom to + V.
+
+@ DX-Q0012 | grammar | mcq | G-GER | 1 | u=1 | sec=G
+Nam enjoys ______ comic books in his free time.
+* reading
+- to read | G-GER | Sau enjoy dùng V-ing.
+- read | G-GER | Sau enjoy dùng V-ing.
+- reads | G-GER | Sau enjoy dùng V-ing, không chia động từ.
+# enjoy + V-ing.
+
+@ DX-Q0013 | grammar | mcq | G-GER | 2 | u=1 | sec=G
+I prefer ______ at home to going out on rainy days.
+* staying
+- to stay | G-GER | Cấu trúc prefer A to B: hai vế đều dùng V-ing (staying … to going).
+- stay | G-GER | Sau prefer trong cấu trúc prefer … to … dùng V-ing.
+- stayed | G-TENSE | Câu nói về sở thích chung, không dùng quá khứ.
+# prefer + V-ing + to + V-ing.
+
+@ DX-Q0014 | grammar | mcq | G-COMP | 2 | u=2 | sec=G
+People in the countryside live ______ than people in the city.
+* more peacefully
+- peacefuller | G-COMP | Tính từ, trạng từ dài không thêm -er; dùng more.
+- more peaceful | V-FORM | Bổ nghĩa cho động từ live cần trạng từ: peacefully.
+- most peacefully | G-COMP | Có than nên dùng so sánh hơn (more), không dùng so sánh nhất.
+# So sánh hơn của trạng từ dài: more + trạng từ + than.
+
+@ DX-Q0015 | grammar | mcq | G-COMP | 1 | u=2 | sec=G
+My grandfather gets up ______ than me.
+* earlier
+- more early | G-COMP | early là trạng từ ngắn: so sánh hơn là earlier.
+- early | G-COMP | Có than nên cần dạng so sánh hơn.
+- earliest | G-COMP | Có than nên dùng so sánh hơn, không dùng so sánh nhất.
+# early → earlier (đổi y thành i, thêm -er).
+
+@ DX-Q0016 | grammar | mcq | G-CLAUSE | 1 | u=3 | sec=G
+I wanted to go out, ______ I had to finish my homework.
+* but
+- so | G-CLAUSE | so chỉ kết quả; hai ý ở đây trái ngược nhau.
+- or | G-CLAUSE | or chỉ sự lựa chọn.
+- and | G-CLAUSE | and nối hai ý cùng chiều; ở đây hai ý trái ngược.
+# Hai ý trái ngược nối bằng but.
+
+@ DX-Q0017 | grammar | mcq | G-CLAUSE | 2 | u=3 | sec=G
+Lan felt very tired; ______, she went to bed early.
+* therefore
+- however | G-CLAUSE | however chỉ ý trái ngược; đi ngủ sớm là kết quả của việc mệt.
+- although | G-CLAUSE | although đứng đầu mệnh đề phụ, không đứng sau dấu chấm phẩy như thế này.
+- because | G-CLAUSE | because chỉ nguyên nhân; vế sau là kết quả.
+# ; therefore, + kết quả.
+
+@ DX-Q0018 | grammar | mcq | G-WH | 1 | u=4 | sec=G
+– ______ do the Hmong people celebrate their New Year? – In December.
+* When
+- Where | V-MEAN | Where hỏi nơi chốn; câu trả lời In December là thời gian.
+- Why | V-MEAN | Why hỏi lý do.
+- What | V-MEAN | What không hỏi thời điểm như câu trả lời này.
+# Câu trả lời là thời gian (In December) → hỏi bằng When.
+
+@ DX-Q0019 | grammar | mcq | G-NOUN | 1 | u=4 | sec=G
+There isn't much ______ in the fridge.
+* rice
+- eggs | G-NOUN | much đi với danh từ không đếm được; eggs đếm được.
+- apples | G-NOUN | much đi với danh từ không đếm được; apples đếm được.
+- bananas | G-NOUN | much đi với danh từ không đếm được; bananas đếm được.
+# much + danh từ không đếm được; many + danh từ đếm được số nhiều.
+
+@ DX-Q0020 | grammar | mcq | G-ART | 1 | u=5 | sec=G
+My family always has ______ big meal on New Year's Eve.
+* a
+- an | G-ART | big bắt đầu bằng phụ âm /b/ nên dùng a.
+- many | G-NOUN | many đi với danh từ số nhiều; meal ở đây số ít.
+- much | G-NOUN | much đi với danh từ không đếm được; meal đếm được.
+# a + danh từ đếm được số ít bắt đầu bằng phụ âm: a big meal.
+
+@ DX-Q0021 | grammar | mcq | G-ART | 1 | u=5 | sec=G
+______ sun rises in the east.
+* The
+- A | G-ART | Mặt trời là vật duy nhất nên dùng the.
+- An | G-ART | Mặt trời là vật duy nhất nên dùng the.
+- Some | G-ART | Mặt trời là vật duy nhất nên dùng the.
+# Dùng the với vật duy nhất: the sun, the moon, the earth.
+
+@ DX-Q0022 | reading | true_false | R-DETAIL | 1 | u=2 | sec=R | passage=DX-R1
+Hoa's parents work in the paddy fields.
+* True
+- False | R-DETAIL | Bài nói mỗi sáng bố mẹ Hoa ra đồng lúa.
+ev: my parents go to the paddy fields
+# Every morning, my parents go to the paddy fields.
+
+@ DX-Q0023 | reading | true_false | R-DETAIL | 1 | u=2 | sec=R | passage=DX-R1
+Hoa goes to school by bus.
+- True | R-DETAIL | Hoa đi học bằng xe đạp (by bike).
+* False
+ev: I go to school by bike
+# I go to school by bike.
+
+@ DX-Q0024 | reading | mcq | R-DETAIL | 1 | u=1 | sec=R | passage=DX-R1
+What does Hoa enjoy doing in her free time?
+* Helping her grandmother make bamboo baskets
+- Playing folk games | R-DETAIL | Trò chơi dân gian là việc cả nhà làm vào chiều mùng Một Tết.
+- Riding her bike in the city | R-DETAIL | Hoa đi xe đạp tới trường, không nói là sở thích.
+- Visiting her grandparents | R-DETAIL | Thăm ông bà là việc làm vào ngày đầu Tết.
+ev: I enjoy helping my grandmother make bamboo baskets
+# In my free time, I enjoy helping my grandmother make bamboo baskets.
+
+@ DX-Q0025 | reading | short_answer | R-DETAIL | 1 | u=5 | sec=R | passage=DX-R1
+What do the children receive on the first day of Tet? (Trả lời không quá 2 từ)
+= lucky money || money
+! R-DETAIL
+ev: the children receive lucky money
+# We wear new clothes, and the children receive lucky money.

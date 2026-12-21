@@ -1,0 +1,354 @@
+@ HK1-Q0001 | listening | true_false | L-DETAIL | 1 | u=4 | sec=L | passage=HK1D1-L1
+Laura stayed with a Hmong family for three nights.
+* True
+- False | L-DETAIL | Laura nói: We stayed with a Hmong family for three nights.
+ev: We stayed with a Hmong family for three nights.
+# We stayed with a Hmong family for three nights.
+
+@ HK1-Q0002 | listening | true_false | L-DETAIL | 1 | u=4 | sec=L | passage=HK1D1-L1
+Laura helped the family feed the animals in the afternoon.
+- True | L-DETAIL | Cho lợn, gà ăn là việc buổi sáng; buổi chiều Laura học thêu.
+* False
+ev: In the morning, we helped them feed the pigs and the chickens.
+# Việc cho vật nuôi ăn diễn ra vào buổi sáng (In the morning).
+
+@ HK1-Q0003 | listening | true_false | L-DETAIL | 1 | u=4 | sec=L | passage=HK1D1-L1
+Laura found embroidery easy.
+- True | L-DETAIL | Laura nói thêu khó hơn cô nghĩ (harder than I thought).
+* False
+ev: It's harder than I thought!
+# It's harder than I thought! → thêu không dễ.
+
+@ HK1-Q0004 | listening | gap_fill | L-NUM | 1 | u=4 | sec=L | passage=HK1D1-L1
+At night, the temperature was about ______ degrees. (số)
+= eight || 8
+! L-NUM
+~ eighteen | L-NUM | Bài nói eight (8), không phải eighteen (18).
+~ 18 | L-NUM | Bài nói eight (8), không phải eighteen (18).
+ev: Very cold at night, about eight degrees.
+# Very cold at night, about eight degrees.
+
+@ HK1-Q0005 | listening | gap_fill | L-DETAIL | 1 | u=4 | sec=L | passage=HK1D1-L1
+Laura is going to visit the family again next summer with her ______. (1 từ)
+= sister
+! L-DETAIL
+~ sisters | L-ENDING | Bài nói số ít: with my sister.
+ev: I'm going to visit them again next summer with my sister.
+# I'm going to visit them again next summer with my sister.
+
+@ HK1-Q0006 | pron | odd_sound | P-VOWEL | 1 | u=1 | sec=P
+Choose the word whose underlined part is pronounced differently.
+* f[oo]t
+- c[oo]l | P-VOWEL | cool đọc /kuːl/ với âm /uː/ dài.
+- sch[oo]l | P-VOWEL | school đọc /skuːl/ với âm /uː/ dài.
+- f[oo]d | P-VOWEL | food đọc /fuːd/ với âm /uː/ dài.
+# foot đọc /fʊt/ với âm /ʊ/ ngắn; ba từ còn lại có /uː/.
+
+@ HK1-Q0007 | pron | odd_sound | P-END | 2 | u=1 | sec=P
+Choose the word whose underlined part is pronounced differently.
+* play[ed]
+- watch[ed] | P-END | watched: -ed đọc /t/ vì sau âm /tʃ/ vô thanh.
+- help[ed] | P-END | helped: -ed đọc /t/ vì sau âm /p/ vô thanh.
+- cook[ed] | P-END | cooked: -ed đọc /t/ vì sau âm /k/ vô thanh.
+# played: -ed đọc /d/ vì sau nguyên âm. Ba từ còn lại đọc /t/.
+
+@ HK1-Q0008 | pron | odd_stress | P-STRESS | 2 | u=5 | sec=P
+Choose the word that has a different stress pattern from the others.
+* tradition
+- festival | P-STRESS | FES-ti-val nhấn âm tiết 1.
+- custom | P-STRESS | CUS-tom nhấn âm tiết 1.
+- family | P-STRESS | FA-mi-ly nhấn âm tiết 1.
+# tra-DI-tion nhấn âm tiết 2 (đuôi -tion nhấn ngay trước -tion); ba từ còn lại nhấn âm tiết 1.
+
+@ HK1-Q0009 | pron | odd_stress | P-STRESS | 2 | u=1 | sec=P
+Choose the word that has a different stress pattern from the others.
+* leisure
+- relax | P-STRESS | re-LAX nhấn âm tiết 2.
+- enjoy | P-STRESS | en-JOY nhấn âm tiết 2.
+- prefer | P-STRESS | pre-FER nhấn âm tiết 2.
+# LEI-sure nhấn âm tiết 1; ba động từ còn lại nhấn âm tiết 2.
+
+@ HK1-Q0010 | grammar | mcq | G-GER | 1 | u=1 | sec=V
+My brother is keen on ______ model planes.
+* making
+- make | G-GER | Sau giới từ on dùng V-ing.
+- to make | G-GER | Sau giới từ on dùng V-ing.
+- made | G-TENSE | Sau giới từ on dùng V-ing.
+# be keen on + V-ing.
+
+@ HK1-Q0011 | vocab | mcq | V-FORM | 2 | u=1 | sec=V
+Do you ______ doing DIY at the weekend?
+* fancy
+- keen | V-FORM | keen là tính từ, phải dùng be keen on.
+- fond | V-FORM | fond là tính từ, phải dùng be fond of.
+- interest | V-FORM | interest không đi trực tiếp với V-ing theo nghĩa 'thích'; dùng be interested in.
+# Do you fancy + V-ing? = Bạn có thích … không?
+
+@ HK1-Q0012 | grammar | mcq | G-COMP | 1 | u=2 | sec=V
+Life in the countryside is ______ than life in the city.
+* more peaceful
+- peacefuler | G-COMP | Tính từ dài không thêm -er; dùng more peaceful.
+- more peacefully | V-FORM | Sau is cần tính từ, không dùng trạng từ.
+- the most peaceful | G-COMP | Có than nên dùng so sánh hơn.
+# be + more + tính từ dài + than.
+
+@ HK1-Q0013 | grammar | mcq | G-COMP | 2 | u=2 | sec=V
+My cousin drives ______ than my uncle.
+* more carefully
+- more careful | V-FORM | Bổ nghĩa cho động từ drives cần trạng từ: carefully.
+- carefuller | G-COMP | Trạng từ dài dùng more, không thêm -er.
+- most carefully | G-COMP | Có than nên dùng so sánh hơn.
+# So sánh hơn của trạng từ: more carefully than.
+
+@ HK1-Q0014 | vocab | mcq | V-COLL | 2 | u=3 | sec=V
+Teenagers often face a lot of ______ from their friends to look cool.
+* peer pressure
+- peer pleasure | V-MEAN | pleasure là niềm vui, không hợp nghĩa.
+- pair pressure | V-SPELL | pair là một đôi; từ đúng là peer (bạn cùng lứa).
+- peer press | V-FORM | press là động từ; cụm đúng là peer pressure.
+# peer pressure = áp lực từ bạn bè đồng trang lứa.
+
+@ HK1-Q0015 | grammar | mcq | G-CLAUSE | 1 | u=3 | sec=V
+She studied hard, ______ she passed the exam easily.
+* so
+- but | G-CLAUSE | but chỉ ý trái ngược; đỗ dễ là kết quả của việc học chăm.
+- or | G-CLAUSE | or chỉ sự lựa chọn.
+- because | G-CLAUSE | because chỉ nguyên nhân; vế sau là kết quả.
+# Nguyên nhân, so + kết quả.
+
+@ HK1-Q0016 | vocab | mcq | V-FORM | 2 | u=4 | sec=V
+The museum has a large ______ of costumes from different ethnic groups.
+* collection
+- collect | V-FORM | Sau a large cần danh từ; collect là động từ.
+- collector | V-FORM | collector là người sưu tầm.
+- collective | V-FORM | collective là tính từ.
+# a collection of = một bộ sưu tập.
+
+@ HK1-Q0017 | grammar | mcq | G-NOUN | 1 | u=4 | sec=V
+– ______ ethnic groups are there in Viet Nam? – There are 54.
+* How many
+- How much | G-NOUN | How much hỏi số lượng danh từ không đếm được; groups đếm được.
+- How often | V-MEAN | How often hỏi mức độ thường xuyên.
+- How long | V-MEAN | How long hỏi độ dài, thời gian.
+# How many + danh từ đếm được số nhiều.
+
+@ HK1-Q0018 | grammar | mcq | G-NOUN | 1 | u=4 | sec=V
+Would you like some ______?
+* bread
+- breads | G-NOUN | bread không đếm được, không thêm -s.
+- a bread | G-NOUN | bread không đếm được, không dùng a.
+- an bread | G-ART | bread không đếm được, và an không đứng trước phụ âm.
+# some + danh từ không đếm được: some bread.
+
+@ HK1-Q0019 | grammar | mcq | G-ART | 2 | u=5 | sec=V
+She plays ______ piano very well.
+* the
+- a | G-ART | Chơi nhạc cụ dùng the: play the piano.
+- an | G-ART | Chơi nhạc cụ dùng the: play the piano.
+- no article | G-ART | Chơi nhạc cụ cần the: play the piano (khác với chơi thể thao: play football).
+# play the + nhạc cụ; play + môn thể thao (không mạo từ).
+
+@ HK1-Q0020 | grammar | mcq | G-ART | 2 | u=5 | sec=V
+We usually have ______ breakfast at half past six.
+* no article
+- a | G-ART | Trước tên bữa ăn nói chung không dùng mạo từ: have breakfast.
+- an | G-ART | Trước tên bữa ăn nói chung không dùng mạo từ: have breakfast.
+- the | G-ART | Trước tên bữa ăn nói chung không dùng mạo từ: have breakfast.
+# have breakfast / lunch / dinner (không mạo từ).
+
+@ HK1-Q0021 | vocab | mcq | V-FORM | 1 | u=5 | sec=V
+Children should ______ their grandparents.
+* respect
+- respectful | V-FORM | Sau should cần động từ; respectful là tính từ.
+- respectfully | V-FORM | respectfully là trạng từ.
+- respectable | V-FORM | respectable là tính từ (đáng kính).
+# should + động từ nguyên thể: should respect.
+
+@ HK1-Q0022 | grammar | mcq | G-COND1 | 1 | u=6 | sec=V
+If you ______ more vegetables, you will be healthier.
+* eat
+- will eat | G-COND | Mệnh đề if không dùng will.
+- ate | G-COND | ate là quá khứ; câu điều kiện loại 1 dùng hiện tại đơn.
+- eats | G-SVA | Chủ ngữ you không thêm -s.
+# If + hiện tại đơn, S + will + V.
+
+@ HK1-Q0023 | grammar | mcq | G-FUT | 1 | u=6 | sec=V
+I think people ______ online more in the future.
+* will shop
+- shop | G-TENSE | in the future cần will + V.
+- shopping | G-TENSE | Câu thiếu động từ chính; cần will shop.
+- will shops | G-GER | Sau will dùng động từ nguyên thể.
+# I think + will + V (dự đoán).
+
+@ HK1-Q0024 | grammar | mcq | G-HABIT | 1 | u=6 | sec=V
+Many young people are in the habit of ______ late at night.
+* staying up
+- stay up | G-GER | Sau giới từ of dùng V-ing.
+- to stay up | G-GER | Sau giới từ of dùng V-ing.
+- stayed up | G-TENSE | Sau giới từ of dùng V-ing.
+# be in the habit of + V-ing.
+
+@ HK1-Q0025 | vocab | mcq | V-FORM | 1 | u=6 | sec=V
+Weaving is a traditional ______ of many ethnic groups.
+* craft
+- crafty | V-FORM | crafty là tính từ (xảo quyệt), không hợp nghĩa.
+- draft | V-MEAN | draft là bản nháp.
+- graft | V-MEAN | graft là cành ghép.
+# a traditional craft = một nghề thủ công truyền thống.
+
+@ HK1-Q0026 | grammar | error_id | G-GER | 2 | u=1 | sec=E
+My father (A) enjoys (B) to work (C) in the garden (D) at weekends.
+- enjoys | G-GER | enjoys đúng: chủ ngữ My father số ít.
+* to work
+- in the garden | G-GER | Phần này đúng.
+- at weekends | G-GER | Phần này đúng.
+# enjoy + V-ing: enjoys working.
+
+@ HK1-Q0027 | grammar | error_id | G-COMP | 2 | u=2 | sec=E
+Life in the city (A) is (B) more busier (C) than life (D) in the countryside.
+- is | G-COMP | is đúng.
+* more busier
+- than life | G-COMP | Phần này đúng.
+- in the countryside | G-COMP | Phần này đúng.
+# busy là tính từ ngắn: busier, không dùng more.
+
+@ HK1-Q0028 | grammar | error_id | G-TENSE | 2 | u=3 | sec=E
+I was tired, (A) so (B) I (C) go (D) to bed early last night.
+- so | G-TENSE | so đúng: nối kết quả.
+- I | G-TENSE | I đúng.
+* go
+- to bed early | G-TENSE | Phần này đúng.
+# last night là quá khứ: went.
+
+@ HK1-Q0029 | grammar | error_id | G-NOUN | 2 | u=4 | sec=E
+How (A) much (B) students (C) are there (D) in your class?
+* much
+- students | G-NOUN | students đúng (số nhiều).
+- are there | G-NOUN | are there đúng: chủ ngữ số nhiều.
+- in your class | G-NOUN | Phần này đúng.
+# students đếm được: How many students.
+
+@ HK1-Q0030 | grammar | error_id | G-COND1 | 2 | u=6 | sec=E
+If it (A) will be (B) sunny tomorrow, we (C) will go (D) camping.
+* will be
+- sunny | G-COND | sunny đúng.
+- will go | G-COND | will go đúng: mệnh đề chính dùng will.
+- camping | G-COND | go camping đúng.
+# Mệnh đề if dùng hiện tại đơn: If it is sunny tomorrow.
+
+@ HK1-Q0031 | reading | mcq | G-GER | 2 | u=1 | sec=C | passage=HK1D1-R1
+Choose the word for blank (31).
+* surfing
+- surf | G-GER | spend time + V-ing: spend time surfing.
+- to surf | G-GER | spend time + V-ing, không dùng to V.
+- surfed | G-TENSE | spend time + V-ing.
+# spend (time) + V-ing: spend their free time surfing the Internet.
+
+@ HK1-Q0032 | reading | mcq | V-PREP | 1 | u=3 | sec=C | passage=HK1D1-R1
+Choose the word for blank (32).
+* for
+- with | V-PREP | good for something = tốt cho.
+- at | V-PREP | good at là giỏi về; ở đây cần 'tốt cho sức khỏe'.
+- to | V-PREP | good for something = tốt cho.
+# be good for = tốt cho (sức khỏe).
+
+@ HK1-Q0033 | reading | mcq | V-FORM | 2 | u=3 | sec=C | passage=HK1D1-R1
+Choose the word for blank (33).
+* outdoors
+- outdoor | V-FORM | outdoor là tính từ, đứng trước danh từ (outdoor activities).
+- indoors | V-MEAN | Câu sau gợi ý chơi thể thao, nên là ngoài trời.
+- outside of | V-PREP | outside of cần tân ngữ đi sau.
+# spend more time outdoors = dành nhiều thời gian ở ngoài trời (trạng từ).
+
+@ HK1-Q0034 | reading | mcq | V-PREP | 1 | u=3 | sec=C | passage=HK1D1-R1
+Choose the word for blank (34).
+* with
+- for | V-PREP | help someone with something.
+- in | V-PREP | help someone with something.
+- on | V-PREP | help someone with something.
+# help someone with the housework = giúp ai làm việc nhà.
+
+@ HK1-Q0035 | reading | mcq | G-COND1 | 2 | u=6 | sec=C | passage=HK1D1-R1
+Choose the word for blank (35).
+* have
+- will have | G-COND | Mệnh đề if không dùng will.
+- had | G-COND | Câu điều kiện loại 1 dùng hiện tại đơn trong mệnh đề if.
+- has | G-SVA | teenagers số nhiều nên dùng have.
+# If teenagers have a balanced lifestyle, they will feel happier.
+
+@ HK1-Q0036 | reading | mcq | R-MAIN | 1 | u=4 | sec=R | passage=HK1D1-R2
+What is the email mainly about?
+* Linh's trip to a Tay village
+- How to play the tinh | R-MAIN | Đàn tính chỉ là một chi tiết trong bài.
+- Shopping in Ha Noi | R-MAIN | Bài không nói về mua sắm ở Hà Nội.
+- Emma's family in the countryside | R-MAIN | Linh chỉ hỏi Emma ở cuối thư.
+# Cả bức thư kể về chuyến đi tới làng người Tày.
+
+@ HK1-Q0037 | reading | mcq | R-DETAIL | 1 | u=4 | sec=R | passage=HK1D1-R2
+How long did the class stay in the stilt house?
+* Two days
+- Two weeks | R-DETAIL | Bài nói two days.
+- One month | R-DETAIL | Last month là thời điểm đi, không phải thời gian ở.
+- One night | R-DETAIL | Bài nói two days.
+ev: We stayed in a stilt house for two days.
+# We stayed in a stilt house for two days.
+
+@ HK1-Q0038 | reading | true_false_ng | R-DETAIL | 1 | u=4 | sec=R | passage=HK1D1-R2
+The grandmother showed the students how to weave cloth.
+* True
+- False | R-DETAIL | Bài nói người bà chỉ cho các bạn cách dệt vải nhiều màu.
+- Not given | R-NG | Bài có thông tin này, nên không phải Không có thông tin.
+ev: The grandmother showed us how to weave colourful cloth
+# The grandmother showed us how to weave colourful cloth.
+
+@ HK1-Q0039 | reading | true_false_ng | R-DETAIL | 2 | u=4 | sec=R | passage=HK1D1-R2
+Linh found it easy to play the tinh.
+- True | R-DETAIL | Linh nói chơi đàn không dễ chút nào.
+* False
+- Not given | R-NG | Bài có nói: it was not easy at all.
+ev: I tried to play it, but it was not easy at all!
+# I tried to play it, but it was not easy at all!
+
+@ HK1-Q0040 | reading | true_false_ng | R-DETAIL | 1 | u=2 | sec=R | passage=HK1D1-R2
+There is a shopping centre in the village.
+- True | R-DETAIL | Bài nói rõ: There is no shopping centre.
+* False
+- Not given | R-NG | Bài có thông tin này: There is no shopping centre.
+ev: There is no shopping centre
+# There is no shopping centre, but there is a busy market every Sunday morning.
+
+@ HK1-Q0041 | writing | transform | G-GER | 2 | u=1 | sec=W | hint=prefers
+Nam likes playing football more than watching TV.
+= Nam prefers playing football to watching TV. || Nam prefers playing football to watching television.
+! G-GER
+~ Nam prefers playing football than watching TV. | V-PREP | prefer … to …, không dùng than.
+~ Nam prefers to play football to watching TV. | G-GER | Cấu trúc prefer … to … dùng V-ing ở cả hai vế.
+# like A more than B = prefer A (V-ing) to B (V-ing).
+
+@ HK1-Q0042 | writing | transform | G-COMP | 3 | u=2 | sec=W | hint=I … as well as
+My sister sings better than me.
+= I don't sing as well as my sister. || I do not sing as well as my sister. || I can't sing as well as my sister. || I cannot sing as well as my sister. || I don't sing as well as my sister does.
+! G-COMP
+~ I don't sing as good as my sister. | V-FORM | Bổ nghĩa cho động từ sing cần trạng từ well, không dùng good.
+# A … better than B = B doesn't … as well as A.
+
+@ HK1-Q0043 | writing | combine | G-CLAUSE | 1 | u=3 | sec=W | hint=so
+It was raining heavily. We stayed at home.
+= It was raining heavily, so we stayed at home. || It was raining heavily so we stayed at home.
+! G-CLAUSE
+~ It was raining heavily, because we stayed at home. | G-CLAUSE | because làm đảo quan hệ nguyên nhân – kết quả. Dùng so.
+# Nguyên nhân, so + kết quả.
+
+@ HK1-Q0044 | writing | transform | G-COND1 | 2 | u=6 | sec=W | hint=Unless
+If you don't study hard, you will fail the test.
+= Unless you study hard, you will fail the test. || Unless you study hard, you'll fail the test.
+! G-COND
+~ Unless you don't study hard, you will fail the test. | G-COND | unless đã mang nghĩa 'nếu không', bỏ don't.
+# If you don't + V = Unless you + V.
+
+@ HK1-Q0045 | writing | transform | G-GER | 2 | u=6 | sec=W | hint=in the habit of
+My grandparents usually go to bed early.
+= My grandparents are in the habit of going to bed early.
+! G-GER
+~ My grandparents are in the habit of go to bed early. | G-GER | Sau of dùng V-ing: going.
+# usually + V = be in the habit of + V-ing.
