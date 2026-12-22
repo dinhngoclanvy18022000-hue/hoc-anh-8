@@ -1,6 +1,6 @@
 # Tài liệu kỹ thuật – app Học Anh 8
 
-Tài liệu cho người sửa hoặc mở rộng app (chị, hoặc Claude ở các lần cập nhật sau). Phiên bản 1.0, 21/12/2026.
+Tài liệu cho người sửa hoặc mở rộng app (chị, hoặc Claude ở các lần cập nhật sau). Phiên bản 1.1, 22/12/2026.
 
 ## 1. Nguyên tắc thiết kế
 
@@ -30,7 +30,8 @@ js/
   plan.js               lịch buổi học 30 phút, đánh dấu hoạt động đã xong
   exchange.js           khối bài nộp [BAI_NOP], nhập mã kết quả JSON, báo cáo tuần, sao lưu
   report.js             nút "Báo câu này có vấn đề" và danh sách câu em báo
-  speech.js             giọng đọc, nhận dạng giọng nói, ghi âm (API có sẵn của trình duyệt)
+  speech.js             phát bản thu sẵn (ưu tiên), giọng đọc của máy (dự phòng), nhận dạng giọng nói, ghi âm
+  sound-help.js         báo khi không phát được tiếng, hướng dẫn khắc phục, nhắc mở bằng Chrome khi ở trong Zalo/Messenger
   vocabgen.js           tự tạo câu luyện từ vựng từ thẻ từ
   widgets.js            vẽ đề, ô trả lời, phần nhận xét của một câu hỏi
   player.js             làm bài từng câu, có nhận xét ngay
@@ -41,6 +42,7 @@ js/
 content/
   manifest.json         danh sách 12 unit (unit nào có "folder" là đã có nội dung), đề thi
   error-codes.json      bảng 35 mã lỗi
+  audio/                bản thu sẵn: index.json (câu → gói, vị trí byte) và các gói .mp3
   units/u06/            nội dung Unit 6: unit.json, vocab.json, questions.json, passages.json
   exams/                bài chẩn đoán, đề học kỳ
 tools/
@@ -94,7 +96,15 @@ Câu hỏi, bài đọc và đề được soạn ở dạng chữ trong `tools/
 ### Thêm đề học kỳ
 Thêm tệp vào `content/exams/` (cấu trúc như `hk1-de-1.json`: `sections` mỗi phần có `question_ids`, `halves` chia 2 lần làm), rồi khai báo trong `manifest.json` → `exams`. Id câu hỏi: đề 1 dùng `HK1-Q0001–0045`, đề 2 dùng `HK1-Q0101–0145`, đề 3 dùng `HK1-Q0201–0245`.
 
-## 5. Các con số điều chỉnh được (js/config.js)
+## 5. Bản thu sẵn (content/audio)
+
+- Mọi câu app đọc (từ vựng, câu ví dụ, bài nghe, bài đọc, hội thoại ngữ pháp, câu mẫu luyện nói và phát âm) có bản thu giọng Anh–Anh tạo bằng Kokoro v1.0 (giấy phép Apache 2.0). Hội thoại dùng giọng nam/nữ theo trường `voice` của người nói.
+- `speech.js` tra câu theo khóa `audioKey(text)` (gộp khoảng trắng). Có bản thu thì phát bản thu với tốc độ người dùng chọn; không có thì dùng giọng đọc của máy; cả hai lỗi thì `sound-help.js` hiện hướng dẫn.
+- Mỗi gói là các tệp MP3 nối liền; `index.json` ghi vị trí byte của từng câu. Gói theo nhóm (từ vựng, từng bài nghe, phần nói…) để số tệp ít, dễ tải lên GitHub.
+- Thêm hoặc sửa câu: chạy `python3 tools/nguon-soan/tao-am-thanh.py --mo-hinh <thư mục Kokoro> --cache <thư mục tạm>` (cần `pip install kokoro-onnx soundfile` và ffmpeg). Câu không đổi được lấy lại từ cache. Tên riêng hoặc từ đọc sai: thêm vào `TEXT_SUBS` / `PHONEME_SUBS` đầu tệp đó.
+- Kiểm thử `node tests/run.js` báo lỗi nếu có câu nghe nào chưa có bản thu.
+
+## 6. Các con số điều chỉnh được (js/config.js)
 
 | Hằng số | Mặc định | Ý nghĩa |
 | --- | --- | --- |
@@ -106,16 +116,16 @@ Thêm tệp vào `content/exams/` (cấu trúc như `hk1-de-1.json`: `sections` 
 | `GRAMMAR_PASS` | 0,85 | Ngưỡng qua chủ điểm ngữ pháp |
 | `UNIT_TEST_PASS` | 0,8 | Ngưỡng nhận huy hiệu unit |
 
-## 6. Dữ liệu tiến độ và trao đổi
+## 7. Dữ liệu tiến độ và trao đổi
 
 - Cấu trúc tiến độ: `defaultState()` trong `js/store.js`. Khi thêm trường mới, thêm vào đó; hàm `migrate()` tự bổ sung cho dữ liệu cũ.
 - Câu em báo có vấn đề lưu ở `state.reports`, hiện trong Góc phụ huynh và mục `cau_em_bao_co_van_de` của báo cáo tuần.
 - Khối bài nộp `[BAI_NOP v1]`, mã kết quả JSON và khối `[BAO_CAO_TUAN v1]` khớp với tài liệu `huong-dan-cham.md` trong Project. Mã kết quả được kiểm tra bằng `validateResult()` trong `js/exchange.js` (cùng quy tắc với `tools/schema/grading-result.schema.json`).
 - Tệp sao lưu: `{"app": "hoc-anh-8", "version": 1, "state": {...}}`.
 
-## 7. Giới hạn đã biết
+## 8. Giới hạn đã biết
 
-- Nhận dạng giọng nói chỉ có trên Chrome, Edge (laptop) và Chrome Android, cần mạng; kết quả là gợi ý về độ dễ hiểu, không chấm được từng âm.
-- Giọng đọc phụ thuộc máy; hội thoại dùng 2 giọng nếu máy có, nếu không thì đổi cao độ.
+- Nhận dạng giọng nói chỉ có trên Chrome, Edge (laptop) và Chrome Android, cần mạng; không chạy trong trình duyệt của Zalo/Messenger. Kết quả là gợi ý về độ dễ hiểu, không chấm được từng âm.
+- Câu chưa có bản thu (từ chạm trong bài đọc, câu thử giọng) dùng giọng đọc của máy; chất lượng phụ thuộc máy.
 - Một số máy Android không ghi âm và nhận dạng cùng lúc: app tự chuyển sang tách hai lượt (có công tắc trong Góc phụ huynh).
 - Tiến độ không tự đồng bộ giữa các máy; dùng Xuất/Nhập tệp.

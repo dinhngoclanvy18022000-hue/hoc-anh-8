@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng app Học Anh 8 (dành cho chị)
 
-App học tiếng Anh lớp 8 theo sách Tiếng Anh 8 Global Success. Phiên bản 1.0, ngày 21/12/2026.
+App học tiếng Anh lớp 8 theo sách Tiếng Anh 8 Global Success. Phiên bản 1.1, ngày 22/12/2026.
 
 ## 1. App có gì
 
@@ -8,6 +8,7 @@ App học tiếng Anh lớp 8 theo sách Tiếng Anh 8 Global Success. Phiên b�
 - **Từ vựng và gốc từ**: 30 thẻ từ Unit 6 có phiên âm, nghĩa, gốc từ (đã đối chiếu Etymonline), họ từ, ví dụ, lỗi hay gặp. Có ôn tập ngắt quãng (Leitner 5 hộp), Sổ từ và Bản đồ gốc từ.
 - **Ngữ pháp**: thì tương lai đơn và câu điều kiện loại 1, mỗi chủ điểm 5 bước, có bài kiểm tra cần đạt 85%.
 - **Phòng Đọc, Phòng Nghe, Phòng Nói, Phòng Viết**: 3 bài đọc, 3 bài nghe, luyện phát âm /br/ /pr/, đọc theo, nói 1 phút, viết câu và viết đoạn.
+- **Bản thu sẵn**: mọi bài nghe, từ vựng, câu ví dụ, câu mẫu luyện nói đều có giọng Anh–Anh thu sẵn (giọng nam và giọng nữ khác nhau trong hội thoại), nên nghe được trên mọi điện thoại, không phụ thuộc giọng đọc của máy.
 - **Kiểm tra và đề thi**: kiểm tra cuối Unit 6 (30 câu), bài chẩn đoán Unit 1–5 (25 câu), đề ôn cuối học kỳ 1 số 1 (45 câu theo cấu trúc đề trên lớp).
 - **Sổ lỗi và Tiến bộ**: mọi câu sai được gắn 1 trong 35 mã lỗi; app chọn 3 việc cần cải thiện mỗi tuần.
 - **Góc phụ huynh** (có mã PIN): chấm bài, báo cáo tuần, cài đặt, sao lưu.
@@ -38,18 +39,19 @@ Nếu chị muốn, Claude hướng dẫn từng bước qua ảnh chụp màn h
 3. Lần đầu vào Phòng Nói, trình duyệt hỏi quyền dùng micro: chọn **Cho phép**.
 
 **Điện thoại Android (dùng thêm khi cần):**
-1. Mở địa chỉ app bằng **Chrome**.
+1. Mở địa chỉ app bằng **Chrome**. Nếu chị gửi địa chỉ qua Zalo hay Messenger, đừng bấm mở ngay trong Zalo/Messenger: trong đó micro không dùng được và tiến độ lưu tách riêng. App sẽ hiện nút **Mở bằng Chrome** khi phát hiện điều này.
 2. Bấm menu **⋮** → **Thêm vào màn hình chính** (hoặc **Cài đặt ứng dụng**).
 3. Tiến độ không tự đồng bộ giữa laptop và điện thoại. Muốn chuyển: ở máy đang dùng vào Góc phụ huynh → mục **Dữ liệu tiến độ** → **Xuất ra tệp**; gửi tệp sang máy kia; ở máy kia vào Góc phụ huynh → **Nhập từ tệp**.
 
-**Lưu ý:** phần Nói cần mạng Internet (Chrome gửi âm thanh tới dịch vụ nhận dạng giọng nói của Google). Các phần khác dùng được cả khi mất mạng, sau khi đã mở app ít nhất một lần lúc có mạng.
+**Lưu ý:** phần Nói cần mạng Internet (Chrome gửi âm thanh tới dịch vụ nhận dạng giọng nói của Google). Các phần khác dùng được cả khi mất mạng, sau khi đã mở app ít nhất một lần lúc có mạng; bản thu của bài nào đã nghe một lần lúc có mạng thì nghe lại được khi mất mạng.
 
 ## 4. Việc chị làm lần đầu (5 phút)
 
 1. Mở **Góc phụ huynh**, tạo mã PIN 4–8 số (để em không vô tình vào phần chấm bài).
 2. Trong **Cài đặt học**:
    - **Ngày thi cuối học kỳ 1**: nhập khi biết ngày. Trang Hôm nay sẽ đếm ngược.
-   - **Giọng đọc**: chọn giọng tiếng Anh nghe rõ nhất (ưu tiên giọng có chữ "UK" hoặc "en-GB"). App đọc thử một câu.
+   - **Kiểm tra âm thanh**: bấm **Phát thử bản thu**. Nghe thấy câu tiếng Anh là được.
+   - **Giọng đọc**: chỉ dùng cho những câu chưa có bản thu (ví dụ từ em chạm vào trong bài đọc). Chọn giọng nghe rõ nhất, ưu tiên giọng có chữ "UK" hoặc "en-GB".
 3. Nhắc em làm **bài chẩn đoán đầu vào** (mục Kiểm tra và đề thi), khoảng 20 phút.
 
 ## 5. Mỗi tuần: vòng chấm bài (10–15 phút, chủ nhật)
@@ -81,5 +83,6 @@ Tiến độ nằm trong trình duyệt. Nếu xóa dữ liệu trình duyệt h
 ## 8. Khi gặp lỗi
 
 - Thử tải lại trang (phím F5 trên laptop, kéo xuống trên điện thoại).
+- **Không nghe thấy tiếng:** Góc phụ huynh → **Kiểm tra âm thanh** → **Phát thử bản thu**. Nếu báo "phát tốt" mà không nghe thấy gì: tăng âm lượng phương tiện (bấm nút âm lượng khi đang phát), tắt chế độ im lặng, kiểm tra tai nghe Bluetooth. Mục **Cách khắc phục khi không nghe thấy** ngay bên dưới có hướng dẫn cài giọng đọc tiếng Anh cho máy Android.
 - Mỗi buổi học có nút **Bỏ qua phần này** để em học tiếp khi một phần không chạy (ví dụ máy không có micro).
 - Chụp màn hình lỗi, gửi vào Project kèm mô tả em đang làm gì. Claude sẽ sửa và gửi bản mới.

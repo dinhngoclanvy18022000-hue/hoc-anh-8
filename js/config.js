@@ -1,6 +1,6 @@
 // Các con số điều chỉnh cách app hoạt động. Muốn đổi, chỉ cần sửa ở đây.
 
-export const APP_VERSION = '1.0.0';
+export const APP_VERSION = '1.1.0';
 export const STORAGE_VERSION = 1;
 
 // Ôn tập ngắt quãng (Leitner 5 hộp): số ngày chờ trước lần ôn tiếp theo của mỗi hộp.

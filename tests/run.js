@@ -18,6 +18,8 @@ const progress = await import('../js/progress.js');
 const vocabgen = await import('../js/vocabgen.js');
 const util = await import('../js/util.js');
 const report = await import('../js/report.js');
+const soundHelp = await import('../js/sound-help.js');
+const speech = await import('../js/speech.js');
 
 let passed = 0;
 const failures = [];
@@ -189,6 +191,43 @@ test('câu em báo có vấn đề: vào báo cáo tuần, báo lại không tr�
   report.markReportDone(q.id);
   assert.equal(report.openReports().length, 0);
   assert.ok(exchange.weeklyReport().includes('cau_em_bao_co_van_de:\n- không có'));
+});
+
+test('nhận ra trình duyệt trong Zalo, Messenger; Chrome thường thì không', () => {
+  const zalo = 'Mozilla/5.0 (Linux; Android 13; SM-A536E Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120.0.6099.230 Mobile Safari/537.36 Zalo android/12100734 ZaloTheme/light ZaloLanguage/vi';
+  const messenger = 'Mozilla/5.0 (Linux; Android 12; Redmi Note 11 Build/SKQ1.211103.001; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/119.0.6045.163 Mobile Safari/537.36 [FB_IAB/Orca-Android;FBAV/440.0.0.31.110;]';
+  const webview = 'Mozilla/5.0 (Linux; Android 14; Pixel 7; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120.0.0.0 Mobile Safari/537.36';
+  const chrome = 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36';
+  const desktop = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0';
+  assert.equal(soundHelp.inAppBrowser(zalo), 'Zalo');
+  assert.equal(soundHelp.inAppBrowser(messenger), 'Facebook/Messenger');
+  assert.equal(soundHelp.inAppBrowser(webview), 'ứng dụng khác');
+  assert.equal(soundHelp.inAppBrowser(chrome), null);
+  assert.equal(soundHelp.inAppBrowser(desktop), null);
+});
+
+test('bản thu: mọi câu app đọc đều có trong danh mục, khóa tra cứu ổn định', () => {
+  assert.equal(speech.audioKey('  Hello,\n  world  '), 'Hello, world');
+  const index = JSON.parse(readFileSync('content/audio/index.json', 'utf8'));
+  const has = (t) => Boolean(index.items[speech.audioKey(t)]);
+  const missing = [];
+  for (const c of unit.vocab) {
+    if (!has(c.word)) missing.push(c.word);
+    for (const ex of c.examples) if (!has(ex.en)) missing.push(ex.en);
+  }
+  for (const p of [...unit.passages, ...exams.flatMap((e) => e.passages || [])].filter((x) => x.kind === 'listening')) {
+    for (const l of p.lines) if (!has(l.text)) missing.push(`${p.id}: ${l.text.slice(0, 40)}`);
+  }
+  for (const t of unit.speaking) {
+    for (const it of t.items || []) if (!has(typeof it === 'string' ? it : it.question)) missing.push(t.id);
+    if (t.text && !has(t.text)) missing.push(t.id);
+  }
+  for (const s of unit.pronunciation.sentences) if (!has(s)) missing.push(s);
+  for (const pair of unit.pronunciation.pairs) for (const w of pair) if (!has(w)) missing.push(w);
+  assert.deepEqual(missing, []);
+  for (const [pack, size] of Object.entries(index.packs)) {
+    assert.equal(readFileSync(`content/audio/${pack}.mp3`).length, size, pack);
+  }
 });
 
 // ---------- Ôn tập ngắt quãng ----------

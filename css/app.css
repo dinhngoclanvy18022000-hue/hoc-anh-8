@@ -351,6 +351,7 @@ table.t .num { text-align: right; font-weight: 600; }
 .modal-back { position: fixed; inset: 0; background: rgba(10, 16, 28, 0.45); z-index: 60; display: flex; align-items: flex-start; justify-content: center; padding: 40px 16px; overflow-y: auto; }
 .modal { background: var(--surface); border-radius: 18px; max-width: 760px; width: 100%; padding: 24px; display: flex; flex-direction: column; gap: 14px; position: relative; }
 .modal .close { position: absolute; top: 12px; right: 12px; }
+.modal > h2 { padding-right: 48px; }
 .toasts { position: fixed; z-index: 80; left: 50%; transform: translateX(-50%); bottom: 24px; display: flex; flex-direction: column; gap: 8px; align-items: center; pointer-events: none; }
 @media (max-width: 760px) { .toasts { bottom: 84px; } }
 .toast { background: var(--ink); color: var(--surface); padding: 10px 16px; border-radius: 12px; font-size: 15px; box-shadow: 0 6px 20px rgba(0,0,0,0.2); max-width: 92vw; }
@@ -386,3 +387,7 @@ pre.block { margin: 0; padding: 14px 16px; border-radius: 10px; background: var(
 .radio-line { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 12px; border: 1px solid var(--border); border-radius: 10px; cursor: pointer; }
 .radio-line input { width: 18px; height: 18px; accent-color: var(--primary); }
 .radio-line:has(input:checked) { border-color: var(--primary); background: var(--primary-soft); }
+
+/* Trợ giúp âm thanh */
+.help-steps { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+.banner.inapp { margin-bottom: 16px; }

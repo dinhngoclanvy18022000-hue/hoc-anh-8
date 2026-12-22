@@ -11,6 +11,7 @@ import { pendingSubmissions, submissionBlock, allPendingBlocks, importResults, w
 import { weekSummary, currentStreak } from '../progress.js';
 import { SKILLS, SKILL_ORDER, APP_VERSION } from '../config.js';
 import { openReports, markReportDone, REPORT_REASONS } from '../report.js';
+import { soundCheck } from '../sound-help.js';
 
 let unlocked = false;
 
@@ -174,7 +175,7 @@ async function settingsCard() {
   const voiceSel = h('select', { class: 'select', id: 'set-voice' },
     h('option', { value: '' }, 'Tự chọn (ưu tiên Anh–Anh)'),
     voices.map((v) => h('option', { value: v.voiceURI, selected: v.voiceURI === s.voiceURI }, `${v.name} (${v.lang})`)));
-  voiceSel.addEventListener('change', () => { s.voiceURI = voiceSel.value || null; save(); speak('Hello! This is the voice for listening practice.'); });
+  voiceSel.addEventListener('change', () => { s.voiceURI = voiceSel.value || null; save(); speak('Hello! This is the voice for listening practice.', { tts: true }); });
   const rate = h('select', { class: 'select', id: 'set-rate' }, [[0.75, 'Chậm (0,75)'], [0.9, 'Vừa (0,9) – nên dùng'], [1, 'Bình thường (1)']].map(([v, l]) => h('option', { value: v, selected: v === s.rate }, l)));
   rate.addEventListener('change', () => { s.rate = Number(rate.value); save(); });
   const theme = h('select', { class: 'select', id: 'set-theme' }, [['auto', 'Theo máy'], ['light', 'Sáng'], ['dark', 'Tối']].map(([v, l]) => h('option', { value: v, selected: v === s.theme }, l)));
@@ -193,6 +194,7 @@ async function settingsCard() {
     field('Ngày thi cuối học kỳ 1', exam, 'Có ngày thi, trang Hôm nay sẽ đếm ngược và nhắc làm đề ôn.'),
     ttsSupported() ? field('Giọng đọc', voiceSel, voices.length ? `Máy này có ${voices.length} giọng tiếng Anh. Chọn xong app đọc thử một câu.` : 'Máy chưa có giọng tiếng Anh.') : h('p', { class: 'small muted' }, 'Trình duyệt này không có giọng đọc.'),
     field('Tốc độ đọc mặc định', rate),
+    h('div', { class: 'field' }, h('span', { class: 'label' }, 'Kiểm tra âm thanh'), soundCheck()),
     field('Giao diện', theme),
     h('div', { class: 'row', style: 'flex-wrap:nowrap;align-items:flex-start' }, h('div', { style: 'flex:1' }, h('div', { id: 'adv-label', class: 'label' }, 'Phần nâng cao (hướng thi vào 10)'), advNote), adv),
     h('div', { class: 'row', style: 'flex-wrap:nowrap;align-items:flex-start' }, h('div', { style: 'flex:1' }, h('div', { id: 'mic-label', class: 'label' }, 'Tách ghi âm và nhận dạng'), h('div', { class: 'tiny muted' }, 'Bật nếu máy Android báo lỗi micro khi luyện nói.')), micSep),

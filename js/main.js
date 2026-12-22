@@ -6,6 +6,8 @@ import { loadBase, loadUnit, loadAllUnits, loadAllExams, unitInfo } from './cont
 import { addMinutes, minutesToday } from './progress.js';
 import { DAILY_MINUTES } from './config.js';
 import { go, applyTheme } from './nav.js';
+import { stopSpeaking } from './speech.js';
+import { initSoundHelp, inAppBanner } from './sound-help.js';
 
 import * as today from './views/today.js';
 import * as session from './views/session.js';
@@ -102,12 +104,14 @@ async function route() {
   const r = ROUTES[parts[0]] || ROUTES['hom-nay'];
   if (typeof currentCleanup === 'function') { try { currentCleanup(); } catch { /* bỏ qua */ } }
   currentCleanup = null;
-  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  stopSpeaking();
   renderNav(r.nav);
   clear(mainEl);
   window.scrollTo(0, 0);
   try {
     currentCleanup = await r.view.render(mainEl, parts.slice(1), { route: parts[0], go });
+    const bar = inAppBanner();
+    if (bar) (mainEl.querySelector('.page') || mainEl).prepend(bar);
   } catch (e) {
     console.error(e);
     mainEl.replaceChildren(h('div', { class: 'page' }, h('div', { class: 'banner warn' }, icon('warn'), h('span', {}, 'Có lỗi khi mở trang này. Em thử tải lại trang nhé. Chi tiết: ' + (e.message || e)))));
@@ -145,6 +149,7 @@ async function boot() {
     return;
   }
   renderShell();
+  initSoundHelp();
   window.addEventListener('hashchange', route);
   await route();
   if (storageMode() !== 'idb') {

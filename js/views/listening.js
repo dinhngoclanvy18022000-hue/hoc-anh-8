@@ -1,4 +1,4 @@
-// Phòng Nghe: nghe bằng giọng đọc của trình duyệt, chỉnh tốc độ, nghe lại từng câu,
+// Phòng Nghe: nghe bản thu sẵn (hoặc giọng đọc của máy khi chưa có bản thu), chỉnh tốc độ, nghe lại từng câu,
 // trả lời câu hỏi, chép chính tả, rồi mới xem lời thoại và đọc theo.
 // Đường dẫn: #/nghe · #/nghe/U06-LA
 
@@ -7,7 +7,7 @@ import { state, save } from '../store.js';
 import { loadUnit } from '../content.js';
 import { go } from '../nav.js';
 import { renderPaper } from '../paper.js';
-import { speak, speakLines, stopSpeaking, ttsSupported, recognitionSupported, listen, recognitionErrorText } from '../speech.js';
+import { speak, speakLines, stopSpeaking, ttsSupported, hasRecording, preloadRecordings, recognitionSupported, listen, recognitionErrorText } from '../speech.js';
 import { compareDictation, compareSpeech } from '../grading.js';
 import { recordAttempt, commitBatch } from '../progress.js';
 import { markDone } from '../plan.js';
@@ -27,7 +27,8 @@ export async function render(main, params) {
     return () => stopSpeaking();
   }
   page.append(h('header', { class: 'page-head' }, h('span', { class: 'sub' }, `Unit ${unit.unit} – ${unit.title}`), h('h1', {}, 'Phòng Nghe')));
-  if (!ttsSupported()) page.appendChild(noVoiceBanner());
+  const firstLine = unit.passages.find((x) => x.kind === 'listening')?.lines[0]?.text;
+  if (!ttsSupported() && !(await hasRecording(firstLine))) page.appendChild(noVoiceBanner());
   for (const ps of unit.passages.filter((x) => x.kind === 'listening' && !x.id.endsWith('T'))) {
     const done = state.units[unit.unit]?.passages?.[ps.id];
     page.appendChild(h('section', { class: 'card' },
@@ -39,7 +40,13 @@ export async function render(main, params) {
 }
 
 function noVoiceBanner() {
-  return h('div', { class: 'banner warn' }, icon('warn'), h('span', {}, 'Trình duyệt này không có giọng đọc tiếng Anh. Hãy mở app bằng Chrome hoặc Edge, hoặc cài thêm giọng tiếng Anh trong cài đặt của máy.'));
+  return h('div', { class: 'banner warn' }, icon('warn'), h('span', {}, 'Bài này chưa có bản thu và trình duyệt không có giọng đọc tiếng Anh. Hãy mở app bằng Chrome hoặc Edge, hoặc cài thêm giọng tiếng Anh trong cài đặt của máy.'));
+}
+
+/** Banner chỉ hiện khi bài chưa có bản thu và máy cũng không có giọng đọc. */
+async function addVoiceBannerIfNeeded(box, p) {
+  if (ttsSupported() || (await hasRecording(p.lines[0].text))) return;
+  box.prepend(noVoiceBanner());
 }
 
 /** Khung phát bài nghe dùng chung (Phòng Nghe, đề thi). */
@@ -102,9 +109,10 @@ export function runPassage(box, unit, id, onDone) {
   const stepper = h('div', { class: 'stepper' });
   const area = h('div', { class: 'stack lg' });
   const player = audioPlayer(p);
+  addVoiceBannerIfNeeded(box, p);
+  preloadRecordings(p.lines.map((l) => l.text));
   box.append(
     h('header', { class: 'page-head' }, h('span', { class: 'sub' }, `Bài nghe ${p.level} · ${genreVi(p.genre)}`), h('h2', { lang: 'en' }, p.title)),
-    ttsSupported() ? null : noVoiceBanner(),
     stepper,
     h('section', { class: 'card' }, player.el),
     area);
